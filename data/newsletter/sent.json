@@ -186,5 +186,11 @@
     "subject": "Rupee weakened 0.59% as Indian shares slid; still 2.40% stronger over the month",
     "drafted_by": "AI (claude-opus-5-5), checked",
     "rupee_as_of": "2026-11-27"
+  },
+  "2026-11-29": {
+    "id": "em_0rm12f146t8s58axd7fddf8k2p",
+    "subject": "Rupee strengthened 2.40% over the month despite a softer week, at \u20b992.98 per US dollar",
+    "drafted_by": "AI (claude-opus-5-5), checked",
+    "rupee_as_of": "2026-11-27"
   }
 }
