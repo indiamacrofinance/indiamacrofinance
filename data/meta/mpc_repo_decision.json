@@ -17,13 +17,13 @@
   "last_period": "2026-10-01",
   "last_value": 5.5,
   "observations": 62,
-  "updated_at": "2026-11-28T20:54:27+00:00",
+  "updated_at": "2026-11-30T13:08:12+00:00",
   "fetched_from": [
     "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63403",
     "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63839"
   ],
   "raw_files": [
-    "data/raw/rbi_mpc_decisions/20261128T205425-4493cc798b.html",
-    "data/raw/rbi_mpc_decisions/20261128T205427-e3b6728f89.html"
+    "data/raw/rbi_mpc_decisions/20261130T130810-1ab1962422.html",
+    "data/raw/rbi_mpc_decisions/20261130T130812-d2da386152.html"
   ]
 }

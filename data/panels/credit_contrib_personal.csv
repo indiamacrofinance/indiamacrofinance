@@ -15,7 +15,7 @@ Credit cards,2025-06-01,0.356,2026-11-01,site calculation: change in the compone
 Credit cards,2025-07-01,0.28,2026-11-01,site calculation: change in the component over a year / parent a year earlier
 Credit cards,2025-08-01,0.217,2026-11-01,site calculation: change in the component over a year / parent a year earlier
 Credit cards,2025-09-01,0.179,2026-11-01,site calculation: change in the component over a year / parent a year earlier
-Credit cards,2025-10-01,0.383,2026-11-01,site calculation: change in the component over a year / parent a year earlier
+Credit cards,2025-10-01,0.378,2026-11-30,site calculation: change in the component over a year / parent a year earlier
 Credit cards,2025-11-01,0.123,2026-11-01,site calculation: change in the component over a year / parent a year earlier
 Credit cards,2025-12-01,0.051,2026-11-01,site calculation: change in the component over a year / parent a year earlier
 Credit cards,2026-01-01,0.074,2026-11-01,site calculation: change in the component over a year / parent a year earlier
@@ -27,11 +27,12 @@ Credit cards,2026-06-01,0.092,2026-11-01,site calculation: change in the compone
 Credit cards,2026-07-01,0.108,2026-11-01,site calculation: change in the component over a year / parent a year earlier
 Credit cards,2026-08-01,0.169,2026-11-01,site calculation: change in the component over a year / parent a year earlier
 Credit cards,2026-09-01,0.321,2026-11-01,site calculation: change in the component over a year / parent a year earlier
+Credit cards,2026-10-01,0.225,2026-11-30,site calculation: change in the component over a year / parent a year earlier
 Gold loans,2024-06-01,0.453,2026-11-01,site calculation: change in the component over a year / parent a year earlier
 Gold loans,2024-07-01,0.597,2026-11-01,site calculation: change in the component over a year / parent a year earlier
 Gold loans,2024-08-01,0.677,2026-11-01,site calculation: change in the component over a year / parent a year earlier
 Gold loans,2024-09-01,0.876,2026-11-01,site calculation: change in the component over a year / parent a year earlier
-Gold loans,2024-10-01,1.159,2026-11-01,site calculation: change in the component over a year / parent a year earlier
+Gold loans,2024-10-01,1.174,2026-11-30,site calculation: change in the component over a year / parent a year earlier
 Gold loans,2024-11-01,1.367,2026-11-01,site calculation: change in the component over a year / parent a year earlier
 Gold loans,2024-12-01,1.485,2026-11-01,site calculation: change in the component over a year / parent a year earlier
 Gold loans,2025-01-01,1.599,2026-11-01,site calculation: change in the component over a year / parent a year earlier
@@ -43,7 +44,7 @@ Gold loans,2025-06-01,2.938,2026-11-01,site calculation: change in the component
 Gold loans,2025-07-01,3.066,2026-11-01,site calculation: change in the component over a year / parent a year earlier
 Gold loans,2025-08-01,3.099,2026-11-01,site calculation: change in the component over a year / parent a year earlier
 Gold loans,2025-09-01,3.089,2026-11-01,site calculation: change in the component over a year / parent a year earlier
-Gold loans,2025-10-01,3.352,2026-11-01,site calculation: change in the component over a year / parent a year earlier
+Gold loans,2025-10-01,3.307,2026-11-30,site calculation: change in the component over a year / parent a year earlier
 Gold loans,2025-11-01,3.468,2026-11-01,site calculation: change in the component over a year / parent a year earlier
 Gold loans,2025-12-01,3.692,2026-11-01,site calculation: change in the component over a year / parent a year earlier
 Gold loans,2026-01-01,3.854,2026-11-01,site calculation: change in the component over a year / parent a year earlier
@@ -55,11 +56,12 @@ Gold loans,2026-06-01,4.219,2026-11-01,site calculation: change in the component
 Gold loans,2026-07-01,4.186,2026-11-01,site calculation: change in the component over a year / parent a year earlier
 Gold loans,2026-08-01,4.077,2026-11-01,site calculation: change in the component over a year / parent a year earlier
 Gold loans,2026-09-01,4.121,2026-11-01,site calculation: change in the component over a year / parent a year earlier
+Gold loans,2026-10-01,3.783,2026-11-30,site calculation: change in the component over a year / parent a year earlier
 Housing,2024-06-01,17.074,2026-11-01,site calculation: change in the component over a year / parent a year earlier
 Housing,2024-07-01,6.602,2026-11-01,site calculation: change in the component over a year / parent a year earlier
 Housing,2024-08-01,6.718,2026-11-01,site calculation: change in the component over a year / parent a year earlier
 Housing,2024-09-01,6.474,2026-11-01,site calculation: change in the component over a year / parent a year earlier
-Housing,2024-10-01,6.175,2026-11-01,site calculation: change in the component over a year / parent a year earlier
+Housing,2024-10-01,6.242,2026-11-30,site calculation: change in the component over a year / parent a year earlier
 Housing,2024-11-01,6.25,2026-11-01,site calculation: change in the component over a year / parent a year earlier
 Housing,2024-12-01,5.666,2026-11-01,site calculation: change in the component over a year / parent a year earlier
 Housing,2025-01-01,5.601,2026-11-01,site calculation: change in the component over a year / parent a year earlier
@@ -71,7 +73,7 @@ Housing,2025-06-01,4.881,2026-11-01,site calculation: change in the component ov
 Housing,2025-07-01,4.906,2026-11-01,site calculation: change in the component over a year / parent a year earlier
 Housing,2025-08-01,4.947,2026-11-01,site calculation: change in the component over a year / parent a year earlier
 Housing,2025-09-01,5.039,2026-11-01,site calculation: change in the component over a year / parent a year earlier
-Housing,2025-10-01,5.572,2026-11-01,site calculation: change in the component over a year / parent a year earlier
+Housing,2025-10-01,5.444,2026-11-30,site calculation: change in the component over a year / parent a year earlier
 Housing,2025-11-01,4.984,2026-11-01,site calculation: change in the component over a year / parent a year earlier
 Housing,2025-12-01,5.585,2026-11-01,site calculation: change in the component over a year / parent a year earlier
 Housing,2026-01-01,5.598,2026-11-01,site calculation: change in the component over a year / parent a year earlier
@@ -83,11 +85,12 @@ Housing,2026-06-01,5.479,2026-11-01,site calculation: change in the component ov
 Housing,2026-07-01,5.62,2026-11-01,site calculation: change in the component over a year / parent a year earlier
 Housing,2026-08-01,5.552,2026-11-01,site calculation: change in the component over a year / parent a year earlier
 Housing,2026-09-01,5.665,2026-11-01,site calculation: change in the component over a year / parent a year earlier
+Housing,2026-10-01,4.955,2026-11-30,site calculation: change in the component over a year / parent a year earlier
 Other personal loans,2024-06-01,4.81,2026-11-01,site calculation: change in the component over a year / parent a year earlier
 Other personal loans,2024-07-01,3.82,2026-11-01,site calculation: change in the component over a year / parent a year earlier
 Other personal loans,2024-08-01,3.717,2026-11-01,site calculation: change in the component over a year / parent a year earlier
 Other personal loans,2024-09-01,3.583,2026-11-01,site calculation: change in the component over a year / parent a year earlier
-Other personal loans,2024-10-01,2.76,2026-11-01,site calculation: change in the component over a year / parent a year earlier
+Other personal loans,2024-10-01,2.901,2026-11-30,site calculation: change in the component over a year / parent a year earlier
 Other personal loans,2024-11-01,2.966,2026-11-01,site calculation: change in the component over a year / parent a year earlier
 Other personal loans,2024-12-01,2.336,2026-11-01,site calculation: change in the component over a year / parent a year earlier
 Other personal loans,2025-01-01,2.2,2026-11-01,site calculation: change in the component over a year / parent a year earlier
@@ -99,7 +102,7 @@ Other personal loans,2025-06-01,1.858,2026-11-01,site calculation: change in the
 Other personal loans,2025-07-01,1.98,2026-11-01,site calculation: change in the component over a year / parent a year earlier
 Other personal loans,2025-08-01,1.977,2026-11-01,site calculation: change in the component over a year / parent a year earlier
 Other personal loans,2025-09-01,1.881,2026-11-01,site calculation: change in the component over a year / parent a year earlier
-Other personal loans,2025-10-01,2.576,2026-11-01,site calculation: change in the component over a year / parent a year earlier
+Other personal loans,2025-10-01,2.533,2026-11-30,site calculation: change in the component over a year / parent a year earlier
 Other personal loans,2025-11-01,2.3,2026-11-01,site calculation: change in the component over a year / parent a year earlier
 Other personal loans,2025-12-01,2.609,2026-11-01,site calculation: change in the component over a year / parent a year earlier
 Other personal loans,2026-01-01,2.986,2026-11-01,site calculation: change in the component over a year / parent a year earlier
@@ -111,11 +114,12 @@ Other personal loans,2026-06-01,3.581,2026-11-01,site calculation: change in the
 Other personal loans,2026-07-01,3.702,2026-11-01,site calculation: change in the component over a year / parent a year earlier
 Other personal loans,2026-08-01,3.75,2026-11-01,site calculation: change in the component over a year / parent a year earlier
 Other personal loans,2026-09-01,3.888,2026-11-01,site calculation: change in the component over a year / parent a year earlier
+Other personal loans,2026-10-01,3.412,2026-11-30,site calculation: change in the component over a year / parent a year earlier
 Others,2024-06-01,0.647,2026-11-01,site calculation: change in the component over a year / parent a year earlier
 Others,2024-07-01,0.7,2026-11-01,site calculation: change in the component over a year / parent a year earlier
 Others,2024-08-01,0.684,2026-11-01,site calculation: change in the component over a year / parent a year earlier
 Others,2024-09-01,0.639,2026-11-01,site calculation: change in the component over a year / parent a year earlier
-Others,2024-10-01,0.707,2026-11-01,site calculation: change in the component over a year / parent a year earlier
+Others,2024-10-01,0.638,2026-11-30,site calculation: change in the component over a year / parent a year earlier
 Others,2024-11-01,0.776,2026-11-01,site calculation: change in the component over a year / parent a year earlier
 Others,2024-12-01,0.837,2026-11-01,site calculation: change in the component over a year / parent a year earlier
 Others,2025-01-01,0.774,2026-11-01,site calculation: change in the component over a year / parent a year earlier
@@ -139,11 +143,12 @@ Others,2026-06-01,0.573,2026-11-01,site calculation: change in the component ove
 Others,2026-07-01,0.662,2026-11-01,site calculation: change in the component over a year / parent a year earlier
 Others,2026-08-01,1.322,2026-11-01,site calculation: change in the component over a year / parent a year earlier
 Others,2026-09-01,1.537,2026-11-01,site calculation: change in the component over a year / parent a year earlier
+Others,2026-10-01,1.36,2026-11-30,site calculation: change in the component over a year / parent a year earlier
 Vehicles,2024-06-01,1.805,2026-11-01,site calculation: change in the component over a year / parent a year earlier
 Vehicles,2024-07-01,1.557,2026-11-01,site calculation: change in the component over a year / parent a year earlier
 Vehicles,2024-08-01,1.548,2026-11-01,site calculation: change in the component over a year / parent a year earlier
 Vehicles,2024-09-01,2.72,2026-11-01,site calculation: change in the component over a year / parent a year earlier
-Vehicles,2024-10-01,1.289,2026-11-01,site calculation: change in the component over a year / parent a year earlier
+Vehicles,2024-10-01,2.483,2026-11-30,site calculation: change in the component over a year / parent a year earlier
 Vehicles,2024-11-01,1.119,2026-11-01,site calculation: change in the component over a year / parent a year earlier
 Vehicles,2024-12-01,0.96,2026-11-01,site calculation: change in the component over a year / parent a year earlier
 Vehicles,2025-01-01,1.038,2026-11-01,site calculation: change in the component over a year / parent a year earlier
@@ -155,7 +160,7 @@ Vehicles,2025-06-01,0.987,2026-11-01,site calculation: change in the component o
 Vehicles,2025-07-01,0.954,2026-11-01,site calculation: change in the component over a year / parent a year earlier
 Vehicles,2025-08-01,0.935,2026-11-01,site calculation: change in the component over a year / parent a year earlier
 Vehicles,2025-09-01,0.706,2026-11-01,site calculation: change in the component over a year / parent a year earlier
-Vehicles,2025-10-01,1.331,2026-11-01,site calculation: change in the component over a year / parent a year earlier
+Vehicles,2025-10-01,1.289,2026-11-30,site calculation: change in the component over a year / parent a year earlier
 Vehicles,2025-11-01,1.303,2026-11-01,site calculation: change in the component over a year / parent a year earlier
 Vehicles,2025-12-01,1.743,2026-11-01,site calculation: change in the component over a year / parent a year earlier
 Vehicles,2026-01-01,1.801,2026-11-01,site calculation: change in the component over a year / parent a year earlier
@@ -167,3 +172,4 @@ Vehicles,2026-06-01,1.814,2026-11-01,site calculation: change in the component o
 Vehicles,2026-07-01,1.956,2026-11-01,site calculation: change in the component over a year / parent a year earlier
 Vehicles,2026-08-01,2.052,2026-11-01,site calculation: change in the component over a year / parent a year earlier
 Vehicles,2026-09-01,1.721,2026-11-01,site calculation: change in the component over a year / parent a year earlier
+Vehicles,2026-10-01,1.391,2026-11-30,site calculation: change in the component over a year / parent a year earlier

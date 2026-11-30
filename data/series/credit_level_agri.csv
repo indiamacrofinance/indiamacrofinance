@@ -15,7 +15,7 @@ period,value,vintage,note
 2024-07-01,21.5632,2026-11-01,"RBI, as published (newest release wins)"
 2024-08-01,21.6063,2026-11-01,"RBI, as published (newest release wins)"
 2024-09-01,21.6701,2026-11-01,"RBI, as published (newest release wins)"
-2024-10-01,22.0558,2026-11-01,"RBI, as published (newest release wins)"
+2024-10-01,22.0526,2026-11-30,"RBI, as published (newest release wins)"
 2024-11-01,22.2347,2026-11-01,"RBI, as published (newest release wins)"
 2024-12-01,22.3903,2026-11-01,"RBI, as published (newest release wins)"
 2025-01-01,22.5351,2026-11-01,"RBI, as published (newest release wins)"
@@ -39,3 +39,4 @@ period,value,vintage,note
 2026-07-01,27.0665,2026-11-01,"RBI, as published (newest release wins)"
 2026-08-01,27.2511,2026-11-01,"RBI, as published (newest release wins)"
 2026-09-01,28.1924,2026-11-01,"RBI, as published (newest release wins)"
+2026-10-01,28.2462,2026-11-30,"RBI, as published (newest release wins)"
