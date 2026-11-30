@@ -14,14 +14,14 @@
   "licence": "GODL",
   "downloadable": true,
   "first_period": "2026-07-01",
-  "last_period": "2026-09-01",
-  "last_value": 155.5,
-  "observations": 3,
-  "updated_at": "2026-11-30T11:39:16+00:00",
+  "last_period": "2026-10-01",
+  "last_value": 156.7,
+  "observations": 4,
+  "updated_at": "2026-11-30T14:39:24+00:00",
   "fetched_from": [
-    "https://labourbureau.gov.in/uploads/public/notice/Press-ReleaseCPIIWSept-2026Epdf-daddd6a2961843720deae3c2b5f0a71d.pdf"
+    "https://labourbureau.gov.in/uploads/public/notice/Press-Release-CPI-IW-Oct2026Epdf-602b4f950c1e468a415f44d36a436dee.pdf"
   ],
   "raw_files": [
-    "data/raw/labourbureau_cpi_iw/20261130T113916-24240c3e0d.pdf"
+    "data/raw/labourbureau_cpi_iw/20261130T143924-20d3b6becf.pdf"
   ]
 }
