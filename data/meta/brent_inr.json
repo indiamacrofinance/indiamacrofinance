@@ -17,7 +17,7 @@
   "last_period": "2026-11-27",
   "last_value": 8867.7,
   "observations": 277,
-  "updated_at": "2026-11-30T01:31:19+00:00",
+  "updated_at": "2026-11-30T04:01:18+00:00",
   "fetched_from": [
     "derived: derived_brent_inr"
   ],
