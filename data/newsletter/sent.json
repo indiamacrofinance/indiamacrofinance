@@ -198,5 +198,11 @@
     "subject": "Rupee weakened 0.34% on the week but strengthened 2.40% over the month",
     "drafted_by": "AI (claude-opus-5-5), checked",
     "rupee_as_of": "2026-11-27"
+  },
+  "2026-12-01": {
+    "id": "em_349kttyjcg9tc81dw7qmrwrymx",
+    "subject": "Rupee strengthened 0.75% to \u20b992.29 as shares rallied and foreign investors bought",
+    "drafted_by": "AI (claude-opus-5-5), checked",
+    "rupee_as_of": "2026-11-30"
   }
 }
