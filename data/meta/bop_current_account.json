@@ -14,20 +14,22 @@
   "licence": "unverified",
   "downloadable": false,
   "first_period": "2023-04-01",
-  "last_period": "2026-04-01",
-  "last_value": -4.2,
-  "observations": 13,
-  "updated_at": "2026-12-01T03:43:16+00:00",
+  "last_period": "2026-07-01",
+  "last_value": -19.2,
+  "observations": 14,
+  "updated_at": "2026-12-01T13:08:18+00:00",
   "fetched_from": [
     "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63493",
     "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63596",
     "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63813",
-    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63974"
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63974",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64095"
   ],
   "raw_files": [
-    "data/raw/rbi_bop/20261201T034310-2a4e7faca0.html",
-    "data/raw/rbi_bop/20261201T034312-3a6eede888.html",
-    "data/raw/rbi_bop/20261201T034314-d0548f9ca4.html",
-    "data/raw/rbi_bop/20261201T034316-ec7e3f690f.html"
+    "data/raw/rbi_bop/20261201T130806-9b8380adfd.html",
+    "data/raw/rbi_bop/20261201T130809-a8ea779580.html",
+    "data/raw/rbi_bop/20261201T130812-1dc2c69746.html",
+    "data/raw/rbi_bop/20261201T130814-24e6495e1f.html",
+    "data/raw/rbi_bop/20261201T130818-a7a4646277.html"
   ]
 }
