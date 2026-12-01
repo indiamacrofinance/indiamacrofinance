@@ -17,13 +17,13 @@
   "last_period": "2026-11-01",
   "last_value": 165555.0,
   "observations": 143,
-  "updated_at": "2026-12-01T07:01:15+00:00",
+  "updated_at": "2026-12-01T08:01:22+00:00",
   "fetched_from": [
     "https://www.fpi.nsdl.co.in/web/Reports/Yearwise.aspx?RptType=6&year=2025",
     "https://www.fpi.nsdl.co.in/web/Reports/Yearwise.aspx?RptType=6&year=2026"
   ],
   "raw_files": [
-    "data/raw/nsdl_fpi/20261201T070115-3a90d64023.html",
-    "data/raw/nsdl_fpi/20261201T070115-9c5cc16ceb.html"
+    "data/raw/nsdl_fpi/20261201T080121-cc0718411a.html",
+    "data/raw/nsdl_fpi/20261201T080122-d269a997be.html"
   ]
 }
