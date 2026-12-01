@@ -17,13 +17,13 @@
   "last_period": "2026-10-01",
   "last_value": 56.3,
   "observations": 31,
-  "updated_at": "2026-12-01T07:31:36+00:00",
+  "updated_at": "2026-12-01T14:01:42+00:00",
   "fetched_from": [
     "https://cga.nic.in/writereaddata/MonthAccount/102026/DATA2627.htm",
     "https://cga.nic.in/writereaddata/MonthAccount/92026/DATA2627.htm"
   ],
   "raw_files": [
-    "data/raw/cga_monthly_accounts/20261201T073124-107637441b.htm",
-    "data/raw/cga_monthly_accounts/20261201T073127-cb714576f4.htm"
+    "data/raw/cga_monthly_accounts/20261201T140131-107637441b.htm",
+    "data/raw/cga_monthly_accounts/20261201T140133-cb714576f4.htm"
   ]
 }
