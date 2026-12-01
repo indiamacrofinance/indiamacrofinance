@@ -204,5 +204,11 @@
     "subject": "Rupee strengthened 0.75% to \u20b992.29 as shares rallied and foreign investors bought",
     "drafted_by": "AI (claude-opus-5-5), checked",
     "rupee_as_of": "2026-11-30"
+  },
+  "2026-12-02": {
+    "id": "em_6ztrqjmhh199rayd6sc4j4tpp6",
+    "subject": "Rupee weakened 0.22% as US yields rose, but is still up 2.61% on the month",
+    "drafted_by": "AI (claude-opus-5-5), checked",
+    "rupee_as_of": "2026-12-01"
   }
 }
