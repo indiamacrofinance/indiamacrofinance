@@ -17,7 +17,7 @@
   "last_period": "2026-10-01",
   "last_value": 2546.6692,
   "observations": 25,
-  "updated_at": "2026-12-02T11:45:51+00:00",
+  "updated_at": "2026-12-02T13:07:03+00:00",
   "fetched_from": [
     "https://rbidocs.rbi.org.in/rdocs/PSI/DOCs/PSI0820267825F5CFF9B845FEA55D957BE4EFC323.XLSX",
     "https://rbidocs.rbi.org.in/rdocs/PSI/DOCs/PSI0920261A41E53EAAEF41EDA7FCB4049F0055DF.XLSX",
@@ -33,17 +33,17 @@
     "https://rbidocs.rbi.org.in/rdocs/PSI/DOCs/PSINOVEMBER2025F3C36563A3A9490C8A780F848C96E32E.XLSX"
   ],
   "raw_files": [
-    "data/raw/rbi_payments/20261202T114418-2f1a8b11f0.xlsx",
-    "data/raw/rbi_payments/20261202T114424-95df8e48ee.xlsx",
-    "data/raw/rbi_payments/20261202T114427-9c180e48af.xlsx",
-    "data/raw/rbi_payments/20261202T114431-29a07f8f33.xlsx",
-    "data/raw/rbi_payments/20261202T114434-a118b38d93.xlsx",
-    "data/raw/rbi_payments/20261202T114437-706a7f275c.xlsx",
-    "data/raw/rbi_payments/20261202T114442-2d6cd43df4.xlsx",
-    "data/raw/rbi_payments/20261202T114445-196af11a2f.xlsx",
-    "data/raw/rbi_payments/20261202T114448-f93643928d.xlsx",
-    "data/raw/rbi_payments/20261202T114451-b9d09759a4.xlsx",
-    "data/raw/rbi_payments/20261202T114454-f206d6e994.xlsx",
-    "data/raw/rbi_payments/20261202T114459-4cf01c30d1.xlsx"
+    "data/raw/rbi_payments/20261202T130525-2f1a8b11f0.xlsx",
+    "data/raw/rbi_payments/20261202T130532-95df8e48ee.xlsx",
+    "data/raw/rbi_payments/20261202T130539-9c180e48af.xlsx",
+    "data/raw/rbi_payments/20261202T130543-29a07f8f33.xlsx",
+    "data/raw/rbi_payments/20261202T130547-a118b38d93.xlsx",
+    "data/raw/rbi_payments/20261202T130550-706a7f275c.xlsx",
+    "data/raw/rbi_payments/20261202T130553-2d6cd43df4.xlsx",
+    "data/raw/rbi_payments/20261202T130559-196af11a2f.xlsx",
+    "data/raw/rbi_payments/20261202T130602-f93643928d.xlsx",
+    "data/raw/rbi_payments/20261202T130605-b9d09759a4.xlsx",
+    "data/raw/rbi_payments/20261202T130608-f206d6e994.xlsx",
+    "data/raw/rbi_payments/20261202T130612-4cf01c30d1.xlsx"
   ]
 }
