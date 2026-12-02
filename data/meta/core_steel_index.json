@@ -17,11 +17,11 @@
   "last_period": "2026-10-01",
   "last_value": 141.3,
   "observations": 43,
-  "updated_at": "2026-12-02T07:31:58+00:00",
+  "updated_at": "2026-12-02T12:18:31+00:00",
   "fetched_from": [
     "https://eaindustry.nic.in/eight_core_infra/Core_Industries_2022_23_20261120.xlsx"
   ],
   "raw_files": [
-    "data/raw/oea_core_industries/20261202T073158-e88e30b43b.xlsx"
+    "data/raw/oea_core_industries/20261202T121831-e88e30b43b.xlsx"
   ]
 }
