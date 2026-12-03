@@ -17,7 +17,7 @@
   "last_period": "2026-10-01",
   "last_value": 10.1,
   "observations": 21,
-  "updated_at": "2026-12-03T07:36:53+00:00",
+  "updated_at": "2026-12-03T09:24:40+00:00",
   "fetched_from": [
     "derived: derived_import_cover"
   ],
