@@ -210,5 +210,11 @@
     "subject": "Rupee weakened 0.22% as US yields rose, but is still up 2.61% on the month",
     "drafted_by": "AI (claude-opus-5-5), checked",
     "rupee_as_of": "2026-12-01"
+  },
+  "2026-12-03": {
+    "id": "em_4vve1ycpsq85g8fa8ffm1ydkcf",
+    "subject": "Rupee weakens 0.52% to \u20b992.97 per US dollar, mostly for reasons the usual drivers miss",
+    "drafted_by": "AI (claude-opus-5-5), checked",
+    "rupee_as_of": "2026-12-02"
   }
 }
