@@ -15,13 +15,13 @@
   "downloadable": false,
   "first_period": "2022-04-08",
   "last_period": "2026-12-04",
-  "last_value": 5.25,
+  "last_value": 5.75,
   "observations": 244,
-  "updated_at": "2026-12-04T05:01:05+00:00",
+  "updated_at": "2026-12-04T06:01:02+00:00",
   "fetched_from": [
     "https://www.rbi.org.in/"
   ],
   "raw_files": [
-    "data/raw/rbi_home_rates/20261204T050105-11209133e2.html"
+    "data/raw/rbi_home_rates/20261204T060102-903a6663b3.html"
   ]
 }
