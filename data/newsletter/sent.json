@@ -216,5 +216,11 @@
     "subject": "Rupee weakens 0.52% to \u20b992.97 per US dollar, mostly for reasons the usual drivers miss",
     "drafted_by": "AI (claude-opus-5-5), checked",
     "rupee_as_of": "2026-12-02"
+  },
+  "2026-12-04": {
+    "id": "em_48cs75swjz8pp8e8ped037549p",
+    "subject": "Rupee weakened 0.50% to \u20b992.99 per US dollar; most of the move unexplained by the usual drivers",
+    "drafted_by": "AI (claude-opus-5-5), checked",
+    "rupee_as_of": "2026-12-03"
   }
 }
