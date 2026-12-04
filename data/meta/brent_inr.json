@@ -15,9 +15,9 @@
   "downloadable": false,
   "first_period": "2025-10-23",
   "last_period": "2026-12-03",
-  "last_value": 8299.34,
+  "last_value": 8630.86,
   "observations": 281,
-  "updated_at": "2026-12-04T04:56:56+00:00",
+  "updated_at": "2026-12-04T05:01:58+00:00",
   "fetched_from": [
     "derived: derived_brent_inr"
   ],
