@@ -13,7 +13,7 @@ const cell = (v) => (v === null || v === undefined ? "–" : num(v * 100, 0));  
   <h1>Union Budget {d.year}: who spends what</h1>
   <p class="lede" data-pagefind-meta="summary">Spending by each ministry and department (each "demand for grants") in the Union Budget, with last year's estimates and the latest actuals. Total spending in {d.year}: ₹{num(d.total, 2)} lakh crore.</p>
 
-  <RankedBars title="The fifteen largest demands" subtitle={`₹ lakh crore, ${d.year} Budget Estimates`} rows={top} decimals={2} source="Ministry of Finance, Expenditure Profile, Statement 3." />
+  <RankedBars title="The fifteen largest demands" subtitle={`₹ lakh crore, ${d.year} Budget Estimates`} rows={top} decimals={2} ids={["budget_demand_be"]} source="Ministry of Finance, Expenditure Profile, Statement 3." />
 
   <h2 id="all">All {d.rows.length} demands</h2>
   <p><label>Search: <input type="search" id="demand-filter" placeholder="e.g. health, railways, defence" style="width:min(320px,90%);padding:4px 6px;font:inherit" /></label></p>

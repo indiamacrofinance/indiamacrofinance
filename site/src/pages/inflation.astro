@@ -58,7 +58,7 @@ const horizonLabel = (h) => (h < 0 ? "Quarter just ended" : h === 0 ? "Current q
   <h2 id="drivers">What is driving inflation</h2>
   <div class="grid2">
     <StackedBars title="Contributions to CPI inflation" subtitle="Percentage points of the 12-month rate; dots show headline inflation as published"
-      rows={contrib} total={contribTotal} source="MoSPI; site calculations (Original) with the weights in registry/weights/cpi2024_core.yaml." />
+      rows={contrib} total={contribTotal} ids={["cpi_food_bev_index", "cpi_fuel_index", "cpi_core_index", "cpi_headline_inflation"]} source="MoSPI; site calculations (Original) with the weights in registry/weights/cpi2024_core.yaml." />
     <LineChart title="Headline, food, fuel and core" subtitle="% change on a year earlier, computed from the indices"
       lines={[{ id: "cpi_headline_index", how: "yoy", label: "Headline" }, { id: "cpi_food_bev_index", how: "yoy", label: "Food and beverages" },
               { id: "cpi_fuel_index", how: "yoy", label: "Fuel" }, { id: "cpi_core_index", how: "yoy", label: "Core" }]}
@@ -82,9 +82,9 @@ const horizonLabel = (h) => (h < 0 ? "Quarter just ended" : h === 0 ? "Current q
 
   <h2 id="diffusion">How widespread is inflation?</h2>
   <div class="grid2">
-    <StackedBars title="Whole CPI basket" subtitle="Share of the basket (by weight) whose prices rose by…" rows={diffusion.headline} yLabel="% of basket"
+    <StackedBars title="Whole CPI basket" subtitle="Share of the basket (by weight) whose prices rose by…" rows={diffusion.headline} yLabel="% of basket" ids={["cpi_diffusion_headline_below2", "cpi_diffusion_headline_2to4", "cpi_diffusion_headline_4to6", "cpi_diffusion_headline_above6"]}
       source="MoSPI; site calculations (Original), definitions as in RBI's Monetary Policy Report (Box IV.1)." />
-    <StackedBars title="CPI excluding food and fuel" subtitle="Share of the core basket (by weight) whose prices rose by…" rows={diffusion.core} yLabel="% of basket"
+    <StackedBars title="CPI excluding food and fuel" subtitle="Share of the core basket (by weight) whose prices rose by…" rows={diffusion.core} yLabel="% of basket" ids={["cpi_diffusion_core_below2", "cpi_diffusion_core_2to4", "cpi_diffusion_core_4to6", "cpi_diffusion_core_above6"]}
       source="MoSPI; site calculations (Original)." />
   </div>
   <p class="chart-sub">A diffusion index shows whether inflation is concentrated in a few items or spreading across the basket. A rising share in the higher buckets alongside rising headline inflation means price pressures are broadening; a high headline rate with few items in the higher buckets points to a handful of items, such as a food or fuel shock.</p>
@@ -100,7 +100,7 @@ const horizonLabel = (h) => (h < 0 ? "Quarter just ended" : h === 0 ? "Current q
 
   <h2 id="food-watch">Food watch</h2>
   <RankedBars title={`Food prices by item, ${period(foodLast, "M")}`} subtitle="CPI inflation, % on a year earlier, as published; dashed line = CPI food and beverages"
-    rows={foodBars} reference={latest(series("cpi_food_bev_index"), "yoy")?.value ?? null} referenceLabel="Food & beverages" decimals={1} source="MoSPI, CPI (base 2024), all India, rural + urban." />
+    rows={foodBars} reference={latest(series("cpi_food_bev_index"), "yoy")?.value ?? null} referenceLabel="Food & beverages" decimals={1} ids={["cpi_food_inflation", "cpi_food_bev_index"]} source="MoSPI, CPI (base 2024), all India, rural + urban." />
   <div class="scroll"><table class="data">
     <thead><tr><th>% y/y</th>{foodCols.map((c) => <th>{period(c, "M")}</th>)}</tr></thead>
     <tbody>{foodRows.map((r) => <tr><td>{r.entity}</td>{foodCols.map((c) => <td>{num(r.values[c], 1)}</td>)}</tr>)}</tbody>
@@ -126,7 +126,7 @@ const horizonLabel = (h) => (h < 0 ? "Quarter just ended" : h === 0 ? "Current q
 
   <h2 id="momentum">Momentum or base effect?</h2>
   <StackedBars title="Why the inflation rate changed this month" subtitle="Change in 12-month CPI inflation (dots), split into this month's price change and last year's (log points, close to percentage points)"
-    rows={momentum.rows} total={momentum.total} source="MoSPI CPI (base 2024, linked back series); site calculation (Original)." />
+    rows={momentum.rows} total={momentum.total} ids={["cpi_headline_index"]} source="MoSPI CPI (base 2024, linked back series); site calculation (Original)." />
   <p class="chart-sub">The 12-month inflation rate rises when prices go up this month (momentum) and when the same month last year saw small or falling price changes, which drop out of the comparison (base effect). In logs the split is exact: change in inflation = this month's price change − the price change in the same month a year earlier. Prices are not seasonally adjusted, so momentum can follow a seasonal pattern; the base effect from the same month carries that pattern too. Method: <a href="/methods/">Methods</a>.</p>
 
   <h2 id="cpi-table">Consumer prices, {period(latestPeriod, "M")}</h2>

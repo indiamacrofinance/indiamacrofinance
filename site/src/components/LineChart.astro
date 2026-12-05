@@ -3,6 +3,7 @@
 // client-side with Observable Plot (src/scripts/charts.js).
 import { series as load } from "../lib/data.js";
 import { t } from "../lib/i18n.js";
+import { canDownload } from "../lib/licence.js";
 
 const { title, subtitle, lines, reference = null, years = 5, yLabel = "" } = Astro.props;
 const loaded = lines.map((l) => ({ ...l, s: load(l.id) }));
@@ -15,16 +16,18 @@ const payload = loaded.map(({ s, how = "level", label, step = false, scale = 1 }
 const sources = [...new Set(loaded.map(({ s }) => s.source.agency))].join("; ");
 const bases = [...new Set(loaded.map(({ s }) => s.base_year).filter((b) => b && b !== "null"))].join("; ");
 const derived = loaded.some(({ how }) => how && how !== "level");
-const downloads = loaded.filter(({ s }) => s.downloadable).map(({ s }) => s.id);
+const downloads = [...new Set(loaded.filter(({ s }) => s.downloadable).map(({ s }) => s.id))];
+// The chart's own numbers (with transforms such as y/y growth) as one CSV, if every line may be shared.
+const csv = canDownload(loaded.map(({ s }) => s.id));
 ---
 <figure class="chart">
   <p class="chart-title">{title}</p>
   {subtitle && <p class="chart-sub">{subtitle}</p>}
-  <div class="plot" data-chart={JSON.stringify({ series: payload, reference, years, yLabel })}></div>
+  <div class="plot" data-chart={JSON.stringify({ series: payload, reference, years, yLabel })} data-download={csv ? title : undefined}></div>
   <figcaption>
     <span>{t("chart.source")}: {sources}{derived ? "; site calculations" : ""}.</span>
     {bases && <span>Base: {bases}.</span>}
-    {downloads.map((id) => <a href={`/data/${id}.csv`} download>{t("chart.download_csv")} ({id})</a>)}
+    {downloads.map((id) => <a href={`/data/${id}.csv`} download>Full series ({id})</a>)}
   </figcaption>
 </figure>
 <script>

@@ -22,7 +22,10 @@ far it got in data/backfill/rbi_wss.json. RBI's file server answered heavy downl
 captcha in October 2026, so this stays small and stops at the first non-workbook response
 (without waiting out a bot challenge, unlike this week's files; see pipelines/core/http.py).
 The ledger is written only after parse() succeeds, so files from a failed run are fetched again.
-A backfill file that cannot be parsed (older layouts) is skipped and never fails the run.
+A backfill file that cannot be parsed (older layouts) is skipped and never fails the run. Nor
+does one that cannot be downloaded: a file RBI no longer serves (404/410; the archive still
+lists 8T_14022020..., liquidity of 14 Feb 2020, which failed every run 28 Nov - 5 Dec 2026, issue
+#72) is skipped and the bookmark moves past it; any other error stops the backfill for the day.
 """
 from __future__ import annotations
 
@@ -31,6 +34,7 @@ import json
 import re
 from datetime import date, datetime, timedelta
 
+import httpx
 import pandas as pd
 
 from pipelines.core import Raw, Source
@@ -123,7 +127,7 @@ MONTH = r"(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.?"
 
 def parse_date(text: str, year: int | None = None) -> str | None:
     """'October 16, 2026' / 'Oct. 15, 2026' / ('Sep. 18', 2026) -> ISO date."""
-    m = re.search(MONTH + r"\s*(\d{1,2})(?:,\s*(\d{4}))?", str(text))
+    m = re.search(MONTH + r"\s*(\d{1,2})(?:,?\s*(\d{4}))?", str(text))
     if not m:
         return None
     y = int(m.group(3)) if m.group(3) else year
@@ -137,13 +141,29 @@ def label(row) -> str:
 
 
 def numbers(row) -> list[float]:
+    """The numeric cells of a row. Older files print some as text: "–2,327.0" (en dash as
+    minus, thousands commas)."""
     out = []
     for v in row:
+        if isinstance(v, str):
+            v = v.strip().replace("–", "-").replace("−", "-").replace(",", "")
+            if not re.fullmatch(r"-?\d+(?:\.\d+)?", v):
+                continue
         try:
             out.append(float(v))
         except (TypeError, ValueError):
             continue
     return [x for x in out if pd.notna(x)]
+
+
+def to_lakh_crore(df: pd.DataFrame) -> float:
+    """Divisor from the table's own unit to Rs lakh crore. Tables up to mid/late 2019 are in
+    "(₹ Billion)" (CDs to Jul 2019, money and bank tables to Oct 2019), later ones "(₹ Crore)".
+    Reading the old files as crore made them 100 times too small (issue #72): some failed
+    validation (M3 2018, so its history was lost) and some were published (CDs, CP, the
+    banks' year-on-year change, 2017-2019)."""
+    head = " ".join(str(v) for v in df.head(8).values.ravel() if isinstance(v, str))
+    return 1e3 if "Billion" in head else 1e5        # no unit printed: today's (crore)
 
 
 def parse_fx(df: pd.DataFrame) -> list[dict]:
@@ -162,15 +182,15 @@ def parse_fx(df: pd.DataFrame) -> list[dict]:
 def parse_banks(df: pd.DataFrame) -> list[dict]:
     as_on = next(d for d in (parse_date(v) for v in df.values.ravel() if isinstance(v, str)
                              and "as on" in v.lower()) if d)
-    rows = []
+    rows, unit = [], to_lakh_crore(df)
     for _, r in df.iterrows():
         text, nums = label(r), numbers(r)
         for key, sid in BANK_LEVELS.items():
             if text.startswith(key) and nums:
-                rows.append({"series_id": sid, "period": as_on, "value": nums[0] / 1e5})
+                rows.append({"series_id": sid, "period": as_on, "value": nums[0] / unit})
         for key, sid in BANK_YOY_CHANGE.items():
             if text.startswith(key) and len(nums) >= 6:
-                rows.append({"series_id": sid, "period": as_on, "value": nums[-1] / 1e5})
+                rows.append({"series_id": sid, "period": as_on, "value": nums[-1] / unit})
         for key, sid in BANK_GROWTH.items():
             if text.startswith(key) and nums:
                 # Last column is year-on-year growth for the current year, as published.
@@ -204,7 +224,8 @@ def parse_rates(df: pd.DataFrame) -> list[dict]:
 
 def parse_outstanding(df: pd.DataFrame, wanted: dict[str, tuple[str | None, str]]) -> list[dict]:
     """Money stock / reserve money: the level on the latest "Outstanding as on" date
-    (Rs crore -> lakh crore) and RBI's year-on-year growth (the last column)."""
+    (Rs crore or billion -> lakh crore) and RBI's year-on-year growth (the last column)."""
+    unit = to_lakh_crore(df)
     head = df.index[df.apply(lambda r: "Outstanding as on" in label(r), axis=1)][0]
     level_col = next(c for c in df.columns if "Outstanding as on" in str(df.loc[head, c]))
     # The two "Outstanding as on" columns are Mar. 31 and the latest date. Below the header:
@@ -231,7 +252,7 @@ def parse_outstanding(df: pd.DataFrame, wanted: dict[str, tuple[str | None, str]
             if text == key or text.startswith(key + " ") and key[0].isdigit():
                 nums = numbers(r)
                 if level_id and pd.notna(r[last_col]):
-                    rows.append({"series_id": level_id, "period": as_on, "value": float(r[last_col]) / 1e5})
+                    rows.append({"series_id": level_id, "period": as_on, "value": float(r[last_col]) / unit})
                 if growth_id and nums:
                     rows.append({"series_id": growth_id, "period": as_on, "value": nums[-1]})
     return rows
@@ -250,6 +271,7 @@ def parse_liquidity(df: pd.DataFrame) -> list[dict]:
     sign flipped, as the system's surplus (+) or deficit (-), in Rs lakh crore."""
     head = df.index[df.apply(lambda r: "Net Injection" in label(r), axis=1)][0]
     net_col = next(c for c in df.columns if "Net Injection" in str(df.loc[head, c]))
+    unit = to_lakh_crore(df)
     date_col = next((c for c in df.columns if str(df.loc[head, c]).strip() == "Date"), df.columns[0])
     rows = []
     for _, r in df.loc[head + 1:].iterrows():
@@ -271,24 +293,29 @@ def parse_liquidity(df: pd.DataFrame) -> list[dict]:
         else:
             v = float(v)
         rows.append({"series_id": "liquidity_surplus", "period": day,
-                     "value": round(-v / 1e5, 4)})
+                     "value": round(-v / unit, 4)})
     return rows
 
 
 def parse_paper(df: pd.DataFrame, prefix: str) -> list[dict]:
     """CD / CP: per fortnight, outstanding (Rs lakh crore) and the low and high of the rate
     range on issues during the fortnight."""
-    rows = []
+    rows, unit = [], to_lakh_crore(df)
     for _, r in df.iterrows():
         cells = [v for v in r if pd.notna(v)]
-        if len(cells) < 4 or not isinstance(cells[0], str):
+        if len(cells) < 4:
             continue
-        day = parse_date(cells[0])
+        if isinstance(cells[0], (datetime, pd.Timestamp)):     # 2018 files: Excel dates
+            day = pd.Timestamp(cells[0]).date().isoformat()
+        elif isinstance(cells[0], str):
+            day = parse_date(cells[0])
+        else:
+            continue
         rate = re.match(r"\s*(\d+(?:\.\d+)?)\s*[-–]\s*(\d+(?:\.\d+)?)", str(cells[-1]))
         out = pd.to_numeric(cells[1], errors="coerce")
         if not (day and rate) or pd.isna(out):
             continue
-        rows += [{"series_id": f"{prefix}_outstanding", "period": day, "value": round(float(out) / 1e5, 4)},
+        rows += [{"series_id": f"{prefix}_outstanding", "period": day, "value": round(float(out) / unit, 4)},
                  {"series_id": f"{prefix}_rate_low", "period": day, "value": float(rate.group(1))},
                  {"series_id": f"{prefix}_rate_high", "period": day, "value": float(rate.group(2))}]
     return rows
@@ -305,6 +332,7 @@ TITLES = {"Foreign Exchange Reserves": 2, "Scheduled Commercial Banks - Business
 
 def section_of(df: pd.DataFrame) -> int:
     text = " ".join(str(v) for v in df.head(4).values.ravel() if isinstance(v, str))
+    text = text.replace("–", "-").replace("—", "-")    # 2018 titles: "Banks – Business in India"
     for title, n in TITLES.items():
         if title in text:
             return n
@@ -362,6 +390,14 @@ class RbiWSS(Source):
                 try:   # the backfill never waits out a bot challenge: it stops for today
                     raw = fetch_raw(url, suffix=".xlsx", challenge_waits=())
                 except BotChallenge:
+                    raw = None
+                except Exception as e:  # noqa: BLE001 - old files must never fail this week's data
+                    cause = e.__cause__
+                    if isinstance(cause, httpx.HTTPStatusError) and cause.response.status_code in (404, 410):
+                        print(f"  WSS backfill: section {n} {day_of[url]} is no longer served ({url}); skipped")
+                        ledger[str(n)] = day_of[url]
+                        continue
+                    print(f"  WSS backfill: section {n} failed ({e}); stopping until the next run")
                     raw = None
                 if raw is None or not raw.content.startswith(b"PK"):
                     print(f"  WSS backfill: section {n} answered with a non-workbook; stopping until the next run")

@@ -9,7 +9,7 @@ source:
   module: pipelines/sources/siam/sales.py
 licence: show-only
 downloadable: false
-fetch: auto
+fetch: manual
 frequency: M
 unit: units
 base_year: null

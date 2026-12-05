@@ -1,11 +1,13 @@
 ---
+import { canDownload } from "../lib/licence.js";
 // Outturns, a projection path and shaded uncertainty bands (drawn by charts.js, kind "fan").
-const { title, subtitle, fan, target = null, band = null, source } = Astro.props;
+const { title, subtitle, fan, target = null, band = null, source, ids = [] } = Astro.props;
+// ids: the registry series the data come from; a CSV button only if all may be shared.
 ---
 <figure class="chart">
   <p class="chart-title">{title}</p>
   {subtitle && <p class="chart-sub">{subtitle}</p>}
-  <div class="plot" data-chart={JSON.stringify({ kind: "fan", history: fan.history, path: fan.path, target: target ?? undefined, band })}></div>
+  <div class="plot" data-chart={JSON.stringify({ kind: "fan", history: fan.history, path: fan.path, target: target ?? undefined, band })} data-download={canDownload(ids) ? title : undefined}></div>
   <figcaption><span>Source: {source}</span></figcaption>
 </figure>
 <script>

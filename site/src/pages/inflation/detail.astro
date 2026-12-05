@@ -28,6 +28,7 @@ const published = valueAt(series("cpi_headline_inflation"), "level", latestPerio
   <StackedBars title="Contributions to CPI inflation by division" subtitle="Percentage points of the 12-month rate; dots show headline inflation as published"
     rows={contrib.map(({ period, component, pp }) => ({ period, component, pp }))}
     total={series("cpi_headline_inflation").data.filter((d) => d[0] >= contrib[0].period).map((d) => [d[0], d[1]])}
+    ids={["cpi_headline_inflation", "cpi_food_bev_index", "cpi_paan_tobacco_index", "cpi_clothing_index", "cpi_housing_utilities_index", "cpi_household_goods_index", "cpi_health_index", "cpi_transport_index", "cpi_info_comm_index", "cpi_recreation_index", "cpi_education_index", "cpi_restaurants_index", "cpi_personal_care_index"]}
     source="MoSPI; division weights from RBI Bulletin Table 19(c); site calculations." />
 
   <h2>{period(latestPeriod, "M")}</h2>

@@ -1,0 +1,33 @@
+{
+  "id": "pop_15_64",
+  "title": "Population of India aged 15-64 (working age), mid-year estimate",
+  "short_title": "Population 15-64",
+  "unit": "million",
+  "frequency": "A",
+  "base_year": null,
+  "source": {
+    "agency": "World Bank",
+    "dataset": "World Development Indicators, SP.POP.1564.TO (UN World Population Prospects 2024)",
+    "url": "https://data.worldbank.org/indicator/SP.POP.1564.TO?locations=IN",
+    "module": "pipelines/sources/intl/population.py"
+  },
+  "licence": "other:CC BY 4.0 (World Bank)",
+  "downloadable": true,
+  "first_period": "1960-01-01",
+  "last_period": "2025-01-01",
+  "last_value": 1001.6963,
+  "observations": 66,
+  "updated_at": "2026-12-05T18:45:26+00:00",
+  "fetched_from": [
+    "https://api.worldbank.org/v2/country/IND/indicator/SP.POP.0014.TO?format=json&per_page=200",
+    "https://api.worldbank.org/v2/country/IND/indicator/SP.POP.1564.TO?format=json&per_page=200",
+    "https://api.worldbank.org/v2/country/IND/indicator/SP.POP.65UP.TO?format=json&per_page=200",
+    "https://api.worldbank.org/v2/country/IND/indicator/SP.POP.TOTL?format=json&per_page=200"
+  ],
+  "raw_files": [
+    "data/raw/worldbank_population/20261205T184523-2060322131.json",
+    "data/raw/worldbank_population/20261205T184524-19d1a57750.json",
+    "data/raw/worldbank_population/20261205T184525-cc33d2ee80.json",
+    "data/raw/worldbank_population/20261205T184526-13c2fa6410.json"
+  ]
+}

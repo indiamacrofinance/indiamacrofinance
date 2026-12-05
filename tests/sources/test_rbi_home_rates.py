@@ -16,3 +16,15 @@ def test_parse_snapshot(raw_from):
     assert df.loc["sensex_close", "value"] == 73598.67
     assert df.loc["nifty50_close", "value"] == 22749.75
     assert len(df) == len(SOURCE.series_ids)
+
+
+def test_same_day_rows_are_snapshots_and_raise_no_alert(raw_from):
+    # Issues #102-#105: the page changes during the day (MPC decision at 10:00, T-bill auction).
+    import pandas as pd
+    from pipelines.core.validate import revisions
+    df = SOURCE.parse([raw_from("rbi/home_rates/2026-10-28.html")]).set_index("series_id")
+    for sid in ("repo_rate", "sdf_rate", "msf_rate", "crr", "slr", "tbill_91d"):
+        assert "snapshot of RBI's home page at" in df.loc[sid, "note"], sid
+    assert "snapshot" not in df.loc["usdinr_ref", "note"]        # dated by the page itself
+    old = pd.DataFrame({"period": ["2026-12-04"], "value": [5.5], "note": [df.loc["repo_rate", "note"]]})
+    assert revisions(old, pd.DataFrame({"period": ["2026-12-04"], "value": [6.0]}), 0.1).empty

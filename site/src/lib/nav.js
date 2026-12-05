@@ -37,6 +37,8 @@ export const topics = [
     ["Latest months (PLFS)", "/jobs/#latest"],
     ["Longer run", "/jobs/#longer-run"],
     ["Formal payroll (EPFO)", "/jobs/#epfo"],
+    ["Population and the labour force", "/jobs/#population"],
+    ["How much growth comes from more workers (Analysis)", "/analysis/labour-and-growth/"],
     ["Concepts", "/jobs/#concepts"],
   ] },
   { key: "activity", label: "Activity", href: "/activity/", items: [
@@ -112,6 +114,10 @@ export const more = [
     ["A dollar sale, step by step", "/analysis/fx-intervention/#mechanics"],
     ["What the data show", "/analysis/fx-intervention/#evidence"],
     ["How much stability a dollar buys (model)", "/analysis/fx-intervention/#model"],
+    ["Population, the labour force and growth", "/analysis/labour-and-growth/"],
+    ["Where growth came from, year by year", "/analysis/labour-and-growth/#decomposition"],
+    ["Population, labour force and employment", "/analysis/labour-and-growth/#people"],
+    ["India's demographic dividend", "/analysis/labour-and-growth/#demography"],
   ] },
   { key: "tools", label: "Tools", href: "/tools/policy-rule/", items: [
     ["Policy rule for RBI", "/tools/policy-rule/"],

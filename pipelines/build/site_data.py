@@ -16,7 +16,7 @@ from datetime import date
 import pandas as pd
 import yaml
 
-from pipelines.build import bop_stress, calendar, rupee, status_map
+from pipelines.build import bop_stress, calendar, labour_growth, rupee, status_map
 from pipelines.core import registry, store
 
 OUT = store.ROOT / "site" / "src" / "data" / "generated"
@@ -885,6 +885,11 @@ def main() -> int:
     except Exception as e:     # noqa: BLE001
         print(f"  BoP stress analysis: skipped ({type(e).__name__}: {e})")
         write_json(OUT / "bop_stress.json", {"error": f"{type(e).__name__}: {e}"})
+    try:                       # Analysis: population, the labour force and growth (same rule)
+        write_json(OUT / "labour_growth.json", labour_growth.analyse())
+    except Exception as e:     # noqa: BLE001
+        print(f"  labour and growth analysis: skipped ({type(e).__name__}: {e})")
+        write_json(OUT / "labour_growth.json", {"error": f"{type(e).__name__}: {e}"})
     write_json(OUT / "rbi_projections.json", rbi_projections())
     write_json(OUT / "base_bridge.json", base_bridge())
     PUBLIC.parent.mkdir(parents=True, exist_ok=True)

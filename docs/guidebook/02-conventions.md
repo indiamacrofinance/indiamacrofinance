@@ -58,7 +58,7 @@ Apply these everywhere: data files, charts, tables, briefings.
 - Reference lines: RBI 4% target with the 2–6% band shaded on CPI charts, and zero lines on growth charts.
 - Recession or shock shading: COVID (Q1 FY21) only, unless a page spec says otherwise.
 - Colours come from `site.config.yaml` → `brand.colors`, plus a fixed categorical palette (Phase 1, in `site/src/styles/palette.ts`). Never use red/green as the only difference.
-- Every chart has **Download CSV** (if `downloadable: true`), **Download PNG**, **Copy link** and **Cite**.
+- Every chart has **Download CSV** (if `downloadable: true`), **Download PNG**, **Copy link** and **Cite**. The "Download chart data (CSV)" button saves exactly the numbers the chart is drawn from (full history, transforms applied); tables get "Download table (CSV)". Components take `ids` (the registry series behind them) and show the button only if every one is `downloadable: true` (`site/src/lib/licence.js`); built in `src/lib/csv.js` and `src/scripts/downloads.js`, tested in `site/tests/csv.test.js`. A chart or table without `ids` gets no button.
 - Default window: 5 years for monthly and quarterly data, 1 year for daily, with a selector for longer.
 
 ## Language

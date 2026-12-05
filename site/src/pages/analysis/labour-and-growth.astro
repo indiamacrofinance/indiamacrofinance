@@ -1,0 +1,143 @@
+---
+// Population, the labour force and growth (Analysis). Data: labour_growth.json, built by
+// pipelines/build/labour_growth.py from World Bank / UN population estimates, PLFS annual
+// participation and unemployment, and MoSPI real GDP (two bases, linked). Method:
+// docs/guidebook/08-original-measures.md. Page checklist: docs/guidebook/05-pages/analysis.md.
+import Base from "../../layouts/Base.astro";
+import Figure from "../../components/Figure.astro";
+import fs from "node:fs";
+import { num } from "../../lib/format.js";
+import { canDownload } from "../../lib/licence.js";
+
+const a = JSON.parse(fs.readFileSync("src/data/generated/labour_growth.json", "utf8"));
+const ok = !a.error;
+const s = ok ? a.summary : {};
+const lr = ok ? a.long_run.summary : {};
+const years = ok ? a.years : [];
+const steps = ok ? a.steps : [];
+const first = years[0] ?? {};
+const last = years.at(-1) ?? {};
+const ids = ok ? a.inputs : [];
+const dl = canDownload(ids) ? true : false;
+const pp = (v, d = 1) => (v === null || v === undefined ? "–" : `${v > 0 ? "+" : v < 0 ? "−" : ""}${num(Math.abs(v), d)}`);
+const share = (v) => (v === null || v === undefined ? "–" : `${num(v, 0)}%`);
+const demography = ok ? (s.avg.population + s.avg.working_age) : null;
+const lrDemo = ok ? (lr.avg.population + lr.avg.working_age) : null;
+const lrDemoShare = ok ? Math.round(100 * lrDemo / lr.total) : null;
+const demo = ok ? a.demography : [];
+const latestDemo = ok ? a.latest_demography : {};
+const peakIsLatest = ok && a.working_share_peak.period === latestDemo.period;
+const at = (p) => demo.find((d) => d.period === p) ?? {};
+const d1991 = at("1991-01-01");
+const covid = steps.find((x) => x.label === "2020-21");
+// Excluding the two pandemic steps (into and out of 2020-21).
+const calm = steps.filter((x) => x.label !== "2020-21" && x.label !== "2021-22");
+const avgOf = (rows, f) => (rows.length ? rows.reduce((t, x) => t + f(x), 0) / rows.length : null);
+const calmProd = avgOf(calm, (x) => x.parts.productivity);
+const calmTotal = avgOf(calm, (x) => x.total);
+const calmEmp = avgOf(calm, (x) => x.employment);
+
+const stackedSpec = ok ? { kind: "stacked", rows: a.charts.stacked, total: a.charts.total, interval: "year",
+  yLabel: "log points (≈ percentage points)" } : null;
+const longSpec = ok ? { kind: "stacked", rows: a.charts.stacked_long, total: a.charts.total_long, interval: "year",
+  yLabel: "log points (≈ percentage points)" } : null;
+const shareSpec = ok ? { kind: "lines", yLabel: "% of the population",
+  series: [{ label: "Aged 15–64", points: demo.map((d) => [d.period, d.working_share]) }] } : null;
+const growthSpec = ok ? { kind: "lines", yLabel: "% a year (log points)",
+  series: [{ label: "Total population", points: demo.filter((d) => d.pop_growth !== null).map((d) => [d.period, d.pop_growth]) },
+           { label: "Aged 15–64", points: demo.filter((d) => d.working_growth !== null).map((d) => [d.period, d.working_growth]) }] } : null;
+const peopleSpec = ok ? { kind: "lines", yLabel: "million persons",
+  series: [{ label: "Population aged 15+", points: years.map((y) => [y.period, y.adult]) },
+           { label: "Labour force", points: years.map((y) => [y.period, y.labour_force]) },
+           { label: "Employed", points: years.map((y) => [y.period, y.employed]) }] } : null;
+const tableCsv = ok ? JSON.stringify({
+  name: "Population, labour force and growth, by year",
+  header: ["year (PLFS July-June; GDP April-March)", "population_mn", "population_15plus_mn", "share_15plus_pct", "lfpr_pct", "lfpr_female_pct",
+    "unemployment_pct", "worker_population_ratio_pct", "labour_force_mn", "employed_mn", "real_gdp_lakh_crore_2022_23_prices", "gdp_per_worker_rs_lakh"],
+  rows: years.map((y) => [y.label, y.population, y.adult, y.adult_share, y.lfpr, y.lfpr_female, y.ur, y.wpr, y.labour_force, y.employed, y.gdp, y.gdp_per_worker]),
+}) : null;
+const stepsCsv = ok ? JSON.stringify({
+  name: "Contributions to real GDP growth, by year",
+  header: ["year", "real_gdp_growth_pct", "log_points_total", ...Object.values(a.labels)],
+  rows: steps.map((x) => [x.label, x.growth_pct, x.total, ...Object.keys(a.labels).map((k) => x.parts[k])]),
+}) : null;
+---
+<Base current="analysis" title="Population, the labour force and growth">
+  <p class="chart-sub"><a href="/analysis/">Analysis</a> / Population, the labour force and growth</p>
+  <h1>Population, the labour force and growth <span class="badge">Original</span></h1>
+  {!ok ? <p class="lede" data-pagefind-meta="summary">This analysis could not be built today ({a.error}).</p> : (
+  <>
+  <p class="lede" data-pagefind-meta="summary">How much of India's real GDP growth comes from having more people at work, and how much from each worker producing more? This page splits growth, year by year, into population growth, the rising share of people of working age, participation in the labour force, unemployment and output per worker. It uses MoSPI's GDP, the annual Periodic Labour Force Survey ({first.label} to {last.label}) and UN population estimates, and updates when any of them is revised.</p>
+
+  <div class="tiles">
+    <div class="tile"><div class="k">Real GDP growth, average a year</div><div class="v">{num(s.gdp_growth_avg_pct, 1)}%</div><div class="foot"><span class="p">{s.from} to {s.to}</span></div></div>
+    <div class="tile"><div class="k">From more people in work</div><div class="v">{pp(s.employment)} pp</div><div class="foot"><span class="p">a year, all four labour parts</span></div></div>
+    <div class="tile"><div class="k">From more output per worker</div><div class="v">{pp(s.avg.productivity)} pp</div><div class="foot"><span class="p">a year, PLFS workers</span></div></div>
+    <div class="tile"><div class="k">Demography alone, {lr.from} to {lr.to}</div><div class="v">{pp(lrDemo)} pp</div><div class="foot"><span class="p">a year: {lrDemoShare}% of growth</span></div></div>
+  </div>
+
+  <h2 id="answer">The short answer</h2>
+  <ul class="prose">
+    <li><b>Demography adds about {num(lrDemo, 1)} percentage points a year.</b> From {lr.from} to {lr.to} real GDP grew by {num(lr.total, 1)} log points a year on average. Population growth gave {num(lr.avg.population, 1)} of them and the rising share of people aged 15 and over another {num(lr.avg.working_age, 1)}: together about {lrDemoShare}% of growth. The other {num(lr.avg.per_working_age, 1)} points ({share(lr.share.per_working_age)}) came from more output per person of working age. This part needs no survey of jobs, only population estimates and GDP.</li>
+    <li><b>Measured employment grew {s.employment > s.total ? "faster than" : "more slowly than"} output.</b> In PLFS's annual survey, the number of people at work rose by about {num(s.added_workers, 0)} million between {s.from} and {s.to}, while the population aged 15+ grew by {num(s.added_adults, 0)} million. The difference is a jump in participation: the labour force participation rate rose from {num(first.lfpr, 1)}% to {num(last.lfpr, 1)}%, and for women from {num(first.lfpr_female, 1)}% to {num(last.lfpr_female, 1)}%. On this count, more people in work accounts for {pp(s.employment)} points a year ({share(s.employment_share)} of growth) and output per worker for {pp(s.avg.productivity)}.</li>
+    <li><b>The pandemic weighs on that average.</b> In 2020-21 GDP fell by {num(Math.abs(covid?.growth_pct ?? 0), 1)}% while measured employment kept rising, so output per worker fell by {num(Math.abs(covid?.parts.productivity ?? 0), 1)} log points that year. Leaving out the two pandemic years (2020-21 and the rebound of 2021-22), growth averaged {num(calmTotal, 1)} log points a year: {num(calmEmp, 1)} from more people in work and {pp(calmProd)} from output per worker.</li>
+    <li><b>Read the participation jump with care.</b> PLFS's usual-status measure counts anyone who did some work over the year, including helpers in household enterprises and farms, who are unpaid. Much of the rise since {first.label} is women's participation, which is real work but adds little measured output per person. So "output per worker" on this page is a floor on the gain in productivity among those who were already working, not an estimate of it.</li>
+  </ul>
+
+  <h2 id="decomposition">Where growth came from, year by year</h2>
+  <Figure title="Contributions to real GDP growth" subtitle="Log points; dots show total growth (log change in real GDP). Bars are labelled by the year each period starts (2018 = 2018-19); each PLFS year (July–June) is paired with the financial year starting three months earlier."
+    spec={stackedSpec} ids={ids} source="MoSPI national accounts (2022-23 base, linked back on the 2011-12 base); PLFS annual reports; World Bank / UN World Population Prospects; site calculations." />
+  <div class="scroll">
+    <table class="data" data-csv={dl ? stepsCsv : undefined}>
+      <thead><tr><th>Year</th><th>Real GDP growth, %</th>{Object.values(a.labels).map((l) => <th>{l}</th>)}</tr></thead>
+      <tbody>
+        {steps.map((x) => (
+          <tr><td>{x.label}</td><td>{num(x.growth_pct, 1)}</td>{Object.keys(a.labels).map((k) => <td>{pp(x.parts[k], 2)}</td>)}</tr>
+        ))}
+        <tr class="total"><td><b>Average a year</b></td><td><b>{num(s.gdp_growth_avg_pct, 1)}</b></td>{Object.keys(a.labels).map((k) => <td><b>{pp(s.avg[k], 2)}</b></td>)}</tr>
+        <tr class="memo"><td>Share of growth</td><td></td>{Object.keys(a.labels).map((k) => <td>{share(s.share[k])}</td>)}</tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="chart-sub">Contributions are changes in natural logs × 100 and add up exactly to the log change in real GDP, which is a little below the percentage growth rate (e.g. 7.0 log points ≈ 7.3%). The five parts multiply to GDP: population × share aged 15+ × participation rate × (1 − unemployment rate) × output per worker.</p>
+
+  <h2 id="people">People: population, labour force and employment</h2>
+  <Figure title="Population of working age, labour force and employment" subtitle="Million persons aged 15 and over; PLFS usual status (PS+SS), agricultural years"
+    spec={peopleSpec} ids={ids} source="World Bank / UN World Population Prospects; PLFS annual reports; site calculations." />
+  <div class="scroll">
+    <table class="data" data-csv={dl ? tableCsv : undefined}>
+      <thead><tr><th>Year</th><th>Population, mn</th><th>Aged 15+, mn</th><th>Share 15+, %</th><th>Participation, %</th><th>Women's participation, %</th><th>Unemployment, %</th><th>Labour force, mn</th><th>Employed, mn</th><th>Real GDP, ₹ lakh crore</th><th>GDP per worker, ₹ lakh</th></tr></thead>
+      <tbody>
+        {years.map((y) => (
+          <tr><td>{y.label}</td><td>{num(y.population, 0)}</td><td>{num(y.adult, 0)}</td><td>{num(y.adult_share, 1)}</td><td>{num(y.lfpr, 1)}</td><td>{num(y.lfpr_female, 1)}</td>
+            <td>{num(y.ur, 1)}</td><td>{num(y.labour_force, 0)}</td><td>{num(y.employed, 0)}</td><td>{num(y.gdp, 1)}</td><td>{num(y.gdp_per_worker, 2)}</td></tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <p class="chart-sub">Labour force = population aged 15+ × participation rate; employed = labour force × (1 − unemployment rate). PLFS publishes rates, not counts; the counts here apply its rates to UN population estimates at the middle of each survey year (1 January). Real GDP at 2022-23 prices; GDP per worker uses the financial year (April–March).</p>
+
+  <h2 id="longer-run">The longer view: demography and output per person of working age</h2>
+  <Figure title="Contributions to real GDP growth, from 2012-13" subtitle="Log points, financial years labelled by the year they start: population growth, the share aged 15+, and output per person aged 15+ (no survey of jobs needed)"
+    spec={longSpec} ids={ids} source="MoSPI national accounts (linked); World Bank / UN World Population Prospects; site calculations." />
+
+  <h2 id="demography">India's demographic dividend</h2>
+  <div class="grid2">
+    <Figure title="Share of the population aged 15–64" subtitle="%, 1 July of each year" spec={shareSpec} ids={["pop_total", "pop_15_64"]} source="World Bank / UN World Population Prospects." />
+    <Figure title="Population growth" subtitle="% a year (log points): all ages and aged 15–64" spec={growthSpec} ids={["pop_total", "pop_15_64"]} source="World Bank / UN World Population Prospects; site calculations." />
+  </div>
+  <p class="chart-sub">The share of Indians aged 15–64 rose from {num(d1991.working_share, 1)}% in 1991 to {num(latestDemo.working_share, 1)}% in {latestDemo.period.slice(0, 4)}{peakIsLatest ? ", and is still rising" : `; it peaked at ${num(a.working_share_peak.working_share, 1)}% in ${a.working_share_peak.period.slice(0, 4)}`}. The working-age population grows faster than the population as a whole ({num(latestDemo.working_growth, 2)}% against {num(latestDemo.pop_growth, 2)}% in {latestDemo.period.slice(0, 4)}): that gap is the "demographic dividend", and it narrows as the population ages. There are {num(latestDemo.dependency, 0)} children and people over 65 for every 100 people aged 15–64. Totals: <a href="/data/pop_total/">population</a>, <a href="/data/pop_15_64/">aged 15–64</a>, <a href="/data/pop_0_14/">0–14</a>, <a href="/data/pop_65plus/">65+</a>.</p>
+
+  <h2 id="method">Method and limits</h2>
+  <ul class="prose">
+    <li><b>The identity.</b> Real GDP = population × (population 15+ ÷ population) × participation rate × (1 − unemployment rate) × (GDP ÷ employed). Taking logs, growth splits into five parts with nothing left over. The first two are demography; the next two are the labour market; the last is output per worker.</li>
+    <li><b>GDP.</b> MoSPI's real GDP for financial years, the latest estimate for each year. From 2022-23 on the 2022-23 base; earlier years are carried back with the growth rates MoSPI published on the 2011-12 base, so the series has one base throughout.</li>
+    <li><b>Jobs.</b> PLFS annual reports, usual status (principal and subsidiary activity), people aged 15 and over, rural and urban. Survey years run July–June and are paired with the financial year that starts three months earlier (nine months overlap). The annual series starts in 2017-18; there is no comparable earlier survey, so the five-part split cannot go further back. The 2024 PLFS redesign moved to calendar years; this page will add them when a full comparable year is available.</li>
+    <li><b>Population.</b> India has had no census since 2011. Population by age comes from the UN's World Population Prospects (via the World Bank), which are estimates; MoSPI's own per-capita figures use the 2020 projections of the National Commission on Population's Technical Group, which differ a little.</li>
+    <li><b>What "output per worker" is not.</b> It is not total factor productivity: it includes more capital per worker, more education, and shifts from farming to industry and services. It also counts an hour of part-time help on a family farm the same as a full-time factory job.</li>
+    <li>The choices above (window, alignment, age group) are in <code>registry/analysis/labour_growth.yaml</code>; the computation is <code>pipelines/build/labour_growth.py</code>.</li>
+  </ul>
+  <p class="chart-sub">Inputs: <a href="/data/gdp_real_level_fy/">real GDP (2022-23 base)</a>, <a href="/data/gdp_real_level_fy_2011base/">real GDP (2011-12 base)</a>, <a href="/data/plfs_lfpr_usual_ay/">participation</a>, <a href="/data/plfs_lfpr_female_usual_ay/">women's participation</a>, <a href="/data/plfs_ur_usual_ay/">unemployment</a>, <a href="/data/pop_total/">population</a> and its age groups. Related: <a href="/jobs/">Jobs</a>, <a href="/growth/">Growth</a>.</p>
+  </>
+  )}
+</Base>

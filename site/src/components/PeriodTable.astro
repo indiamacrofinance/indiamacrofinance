@@ -3,6 +3,7 @@
 // Each row: { id, how = "level", label?, indent? }. Values come from generated JSON only.
 import { series as load } from "../lib/data.js";
 import { num, period } from "../lib/format.js";
+import { canDownload } from "../lib/licence.js";
 
 const { rows, n = 4, digits = 1, heading = "", freq } = Astro.props;
 const loaded = rows.map((r) => {
@@ -13,8 +14,14 @@ const loaded = rows.map((r) => {
 const f = freq ?? loaded[0].s.frequency;
 const allPeriods = [...new Set(loaded.flatMap((r) => [...r.map.keys()]))].sort();
 const cols = allPeriods.slice(-n);
+// CSV of the table with unrounded values, if every row may be shared (src/lib/licence.js).
+const csv = canDownload(loaded.map((r) => r.s.id)) ? JSON.stringify({
+  name: heading || loaded.map((r) => r.s.short_title).join(", "),
+  header: [heading || "series", "series_id", "measure", ...cols],
+  rows: loaded.map((r) => [r.label ?? r.s.short_title, r.s.id, r.how ?? "level", ...cols.map((c) => r.map.get(c) ?? null)]),
+}) : undefined;
 ---
-<div class="scroll">
+<div class="scroll" data-csv={csv}>
   <table class="data">
     <thead><tr><th>{heading}</th>{cols.map((c) => <th>{period(c, f)}</th>)}</tr></thead>
     <tbody>
@@ -27,3 +34,6 @@ const cols = allPeriods.slice(-n);
     </tbody>
   </table>
 </div>
+<script>
+  import "../scripts/downloads.js";
+</script>

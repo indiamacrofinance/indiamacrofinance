@@ -1,0 +1,44 @@
+id: pop_65plus
+title: Population of India aged 65 and over, mid-year estimate
+short_title: Population 65+
+area: jobs
+source:
+  agency: World Bank
+  dataset: World Development Indicators, SP.POP.65UP.TO (UN World Population Prospects 2024)
+  url: https://data.worldbank.org/indicator/SP.POP.65UP.TO?locations=IN
+  module: pipelines/sources/intl/population.py
+licence: other:CC BY 4.0 (World Bank)
+downloadable: true
+fetch: auto
+frequency: A
+unit: million
+base_year: null
+seasonal_adjustment: none
+transforms:
+- level
+release:
+  calendar: none
+  rule: the World Bank updates WDI a few times a year; the UN revises WPP every two years
+  lag_days: 400
+validation:
+  range:
+  - 5
+  - 300
+  revision_alert: 2
+pages:
+- page: jobs
+  section: population
+- page: analysis
+  section: labour-growth
+original: false
+discontinued: null
+owner: ''
+verified_against:
+- url: https://population.un.org/wpp/
+  checked_on: '2026-12-06'
+  by: claude (build session)
+  result: 2025 total 1,463.9 million, as in UN WPP 2024 for India; 0-14 + 15-64 + 65+ add up to the total
+    in every year 1960-2025 (checked in the parser).
+notes: 'Million persons, 1 July of the year (period = 1 January). Model estimates: India has had no census
+  since 2011. MoSPI''s per-capita figures use the 2020 Technical Group projections instead, which differ
+  somewhat.'

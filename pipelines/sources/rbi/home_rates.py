@@ -11,6 +11,10 @@ Period conventions:
 - exchange rates: the date in "(As at 1.00pm of <date>)";
 - G-sec yields, Sensex, Nifty: the date in the "# as on" / "* as on" footnote;
 - T-bills: the cut-off at the last auction, recorded against the read date.
+Rows recorded against the read date are a "snapshot ... at HH:MM IST": the page changes during
+the day (the MPC decision at 10:00 on 4 Dec 2026; the Wednesday T-bill auction result on
+2 Dec), so a later run that day can replace the value. pipelines/core/validate.py treats a
+snapshot like a provisional value and raises no revision alert for it (issues #102-#105).
 """
 from __future__ import annotations
 
@@ -67,7 +71,9 @@ class RbiHomeRates(Source):
 
     def parse(self, raws: list[Raw]) -> pd.DataFrame:
         text = page_text(raws[0].content)
-        read_date = raws[0].fetched_at.astimezone(ZoneInfo("Asia/Kolkata")).date().isoformat()
+        read_at = raws[0].fetched_at.astimezone(ZoneInfo("Asia/Kolkata"))
+        read_date = read_at.date().isoformat()
+        snap = f"snapshot of RBI's home page at {read_at:%H:%M} IST"
 
         fx = re.search(r"As at 1\.00\s*pm of ([A-Za-z]+ \d{1,2}, \d{4})", text)
         markets = re.search(r"Government Securities Market.*?# \| as on \| ([A-Za-z]+ \d{1,2}, \d{4})", text)
@@ -78,14 +84,14 @@ class RbiHomeRates(Source):
         bench_name, bench_yield = ten_year_benchmark(text, int(mkt_date[:4]))
 
         rows = [
-            ("repo_rate", read_date, _value(text, "Policy Repo Rate"), ""),
-            ("sdf_rate", read_date, _value(text, "Standing Deposit Facility Rate"), ""),
-            ("msf_rate", read_date, _value(text, "Marginal Standing Facility Rate"), ""),
-            ("crr", read_date, _value(text, "CRR"), ""),
-            ("slr", read_date, _value(text, "SLR"), ""),
+            ("repo_rate", read_date, _value(text, "Policy Repo Rate"), snap),
+            ("sdf_rate", read_date, _value(text, "Standing Deposit Facility Rate"), snap),
+            ("msf_rate", read_date, _value(text, "Marginal Standing Facility Rate"), snap),
+            ("crr", read_date, _value(text, "CRR"), snap),
+            ("slr", read_date, _value(text, "SLR"), snap),
             ("usdinr_ref", fx_date, _value(text, "INR / 1 USD"), "FBIL reference rate via RBI"),
             ("gsec_10y_yield", mkt_date, bench_yield, f"benchmark {bench_name}"),
-            ("tbill_91d", read_date, _value(text, "91 day T-bills"), "cut-off at the last auction"),
+            ("tbill_91d", read_date, _value(text, "91 day T-bills"), f"cut-off at the last auction; {snap}"),
             ("sensex_close", eq_date, _value(text, "S&P BSE Sensex"), ""),
             ("nifty50_close", eq_date, _value(text, "Nifty 50"), ""),
         ]

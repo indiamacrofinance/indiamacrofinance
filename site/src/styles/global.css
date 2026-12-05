@@ -149,3 +149,8 @@ h2[id] { scroll-margin-top: 72px; }
 .correction ul { margin: 0; padding-left: 18px; }
 
 .muted { color: var(--muted); font-size: 0.9em; }
+/* "Download CSV" under charts and tables (src/scripts/downloads.js) */
+.dl-csv { font: inherit; font-family: "Inter", system-ui, sans-serif; font-size: 0.75rem; color: var(--primary); background: none; border: 1px solid var(--rule); border-radius: 4px; padding: 1px 8px; cursor: pointer; }
+.dl-csv:hover, .dl-csv:focus-visible { border-color: var(--primary); }
+.dl-row { margin: 4px 0 0; }
+@media print { .dl-csv, .dl-row { display: none; } }

@@ -27,6 +27,7 @@ def test_parse_date():
     assert parse_date("Outstanding as on Oct. 15, 2026") == "2026-10-15"
     assert parse_date("Sep. 18", 2026) == "2026-09-18"
     assert parse_date("Sept. 18", 2026) == "2026-09-18"
+    assert parse_date("Outstanding as on Sep. 27 2019") == "2019-09-27"     # no comma (2019 files)
 
 
 def test_money_and_liquidity(raw_from):
@@ -141,3 +142,51 @@ def test_backfill_stops_on_bot_challenge_and_ledger_waits_for_parse(monkeypatch,
     assert json.loads(ledger.read_text()) == before
     src.parse([raw_from("rbi/wss/2026-10-23.s2.xlsx")])
     assert json.loads(ledger.read_text())["2"] == "2025-12-19"
+
+
+def test_backfill_skips_a_file_rbi_no_longer_serves(monkeypatch, tmp_path, raw_from):
+    # Issue #72: 8T_14022020... (liquidity, 14 Feb 2020) is listed but answers 404; every run
+    # 28 Nov - 5 Dec 2026 failed all 32 WSS series on it.
+    import json
+
+    import httpx
+    from pipelines.sources.rbi import wss
+    ledger = tmp_path / "rbi_wss.json"
+    ledger.write_text(json.dumps({str(n): "2026-01-01" for n in wss.TRICKLE}))
+    monkeypatch.setattr(wss, "LEDGER", ledger)
+    links = [f"https://rbidocs.rbi.org.in/rdocs/Wss/DOCs/8T_{d}2025AB.XLSX" for d in ("1912", "1212", "0512")]
+    good = raw_from("rbi/wss/2026-10-23.s2.xlsx")
+
+    def fetch(url, suffix, challenge_waits):
+        if "1212" in url:
+            req = httpx.Request("GET", url)
+            err = httpx.HTTPStatusError("404", request=req, response=httpx.Response(404, request=req))
+            raise RuntimeError(f"GET {url} failed: {err}") from err
+        if "0512" in url:
+            raise RuntimeError(f"GET {url} failed: timed out")   # transient: stop for today
+        return good
+    monkeypatch.setattr(wss, "fetch_raw", fetch)
+    src = wss.RbiWSS()
+    src.backfill_urls = set()
+    got = src.trickle({n: (links, 0) for n in wss.SECTION})
+    assert len(got) == 1                                   # 19 Dec fetched; 12 Dec skipped; 5 Dec stops
+    assert src.pending_ledger["2"] == "2025-12-12"         # moved past the missing file, not past 5 Dec
+
+
+def test_old_tables_in_billion(raw_from):
+    # Issue #72: tables to mid/late 2019 are in Rs billion. Read as crore they came out 100x
+    # too small (M3 failed validation; CDs, CP and the banks' y/y change were published).
+    from pipelines.sources.rbi.wss import SOURCE
+
+    def one(name):
+        return SOURCE.parse([raw_from(f"rbi/wss/{name}.xlsx")]).set_index(["series_id", "period"]).value
+    m3 = one("2019-01-25.s7")
+    assert m3["m3", "2019-01-04"] == pytest.approx(147.7263)           # Rs 1,47,726.3 billion
+    cd = one("2018-06-29.s13")                                          # Excel dates in this layout
+    assert cd["cd_outstanding", "2018-05-11"] == pytest.approx(2.0406)  # Rs 2,040.6 billion
+    assert cd["cd_rate_high", "2018-05-25"] == 8.5
+    banks = one("2018-06-29.s3")
+    assert 100 < banks["scb_deposits", "2018-06-08"] < 130             # lakh crore, not 1.1
+    assert 5 < banks["scb_deposits_yoy_change", "2018-06-08"] < 15
+    # Crore-era file unchanged.
+    assert 1 < one("2019-09-27.s13").xs("cd_outstanding").iloc[0] < 4

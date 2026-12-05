@@ -5,8 +5,9 @@
 // boundary rules a hand-drawn outline could break). Rendered as SVG at build time; each tile
 // links to the state's page.
 import { num } from "../lib/format.js";
+import { canDownload } from "../lib/licence.js";
 
-const { title, subtitle, panel, period, reference, source, unit = "%", decimals = 1 } = Astro.props;
+const { title, subtitle, panel, period, reference, source, unit = "%", decimals = 1, ids = [panel.id] } = Astro.props;
 
 // [code, column, row] by canonical name (registry/states.yaml).
 const GRID = {
@@ -44,6 +45,13 @@ const tiles = panel.rows.filter((r) => GRID[r.entity]).map((r) => {
 });
 const missing = panel.rows.filter((r) => !GRID[r.entity]).map((r) => r.entity);
 const W = 9 * (S + G), H = 9 * (S + G);
+// Every state's value for the period shown, plus all India, as CSV (if the panel may be shared).
+const csv = canDownload(ids) ? JSON.stringify({
+  name: title, header: ["state", period, "gap_from_all_india"],
+  rows: [...panel.rows.map((r) => [r.entity, r.values[period] ?? null,
+          r.values[period] == null ? null : Math.round((r.values[period] - reference) * 1e6) / 1e6]),
+         ["All India", reference, 0]],
+}) : undefined;
 ---
 <figure class="chart tilemap">
   <p class="chart-title">{title}</p>
@@ -67,6 +75,7 @@ const W = 9 * (S + G), H = 9 * (S + G);
       <li><span style="background:#fff;border:1px solid #ccc"></span>no data</li>
     </ul>
   </div>
+  <div data-csv={csv}></div>
   <figcaption><span>Source: {source}</span>{missing.length > 0 && <span>Not on the map: {missing.join(", ")}</span>}<span>Tiles are placed roughly by location; sizes are equal. Click a tile for the state's page.</span></figcaption>
 </figure>
 <style>
@@ -80,3 +89,6 @@ const W = 9 * (S + G), H = 9 * (S + G);
   .tm-key li { display: flex; align-items: center; gap: 8px; margin: 4px 0; }
   .tm-key span { display: inline-block; width: 14px; height: 14px; border-radius: 2px; }
 </style>
+<script>
+  import "../scripts/downloads.js";
+</script>

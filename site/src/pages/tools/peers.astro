@@ -32,7 +32,7 @@ const show = ["India", "China", "Indonesia", "Brazil", "South Africa", "Mexico"]
   </table></div>
   <p class="chart-sub">Real policy rate = policy rate minus the latest 12-month CPI inflation (site calculation); it looks backward, not at expected inflation. Rows are sorted by it.</p>
 
-  <RankedBars title="Real policy rates" subtitle={`Policy rate minus CPI inflation, percentage points, ${period(ref, "M")}`} rows={bars} source="BIS; site calculation." />
+  <RankedBars title="Real policy rates" subtitle={`Policy rate minus CPI inflation, percentage points, ${period(ref, "M")}`} rows={bars} ids={[policy.id, cpi.id]} source="BIS; site calculation." />
 
   <div class="grid2">
     <PanelLines title="Policy rates" subtitle="%, end of month" panel={policy} entities={show} years={5} source="BIS central bank policy rates." />

@@ -26,7 +26,7 @@ release:
 validation:
   range:
   - -30
-  - 40
+  - 160
   revision_alert: 25
 pages:
 - page: analysis
@@ -37,6 +37,12 @@ original: false
 discontinued: null
 owner: ''
 verified_against:
+- url: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64095
+  checked_on: '2026-12-05'
+  by: claude (issue #89)
+  result: 'Jul-Sep 2026 read against Table 1 of the 1 Dec 2026 BoP release and Statement II
+    (BOPS01122026_2.xlsx): NRI deposits net 122.8 (credit 150.6, debit 27.7). An exceptional quarter (reserves rose 74.9), so the range was
+    widened from the official value, not to force a pass.'
 - url: https://rbidocs.rbi.org.in/rdocs/content/docs/BOPS01092026_2.xlsx
   checked_on: '2026-11-03'
   by: claude (build session)

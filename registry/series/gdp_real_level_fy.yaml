@@ -1,0 +1,41 @@
+id: gdp_real_level_fy
+title: Real GDP, financial year (constant 2022-23 prices)
+short_title: Real GDP (FY)
+area: growth
+source:
+  agency: MoSPI (NSO)
+  dataset: National Accounts Statistics, annual GDP at constant prices (eSankhyiki API, indicator 5)
+  url: https://esankhyiki.mospi.gov.in/
+  module: pipelines/sources/mospi/nas_levels_fy.py
+licence: GODL
+downloadable: true
+fetch: auto
+frequency: A
+unit: inr_lakh_crore
+base_year: 2022-23
+seasonal_adjustment: none
+transforms:
+- level
+release:
+  calendar: mospi
+  rule: First Advance Estimates early January, Second Advance end-February, Provisional end-May; revisions
+    each year
+  lag_days: 120
+validation:
+  range:
+  - 150
+  - 2000
+  revision_alert: 3
+pages:
+- page: analysis
+  section: labour-growth
+original: false
+discontinued: null
+owner: ''
+verified_against:
+- url: https://www.mospi.gov.in/press-release
+  checked_on: '2026-12-06'
+  by: claude (build session)
+  result: 2023-24/2022-23 = 7.3% and 2024-25/2023-24 = 7.2%, MoSPI's published growth on the 2022-23 base
+    (gdp_real_growth_fy).
+notes: Rs lakh crore. Latest estimate for each year (stage in the note). Base 2022-23, from 2022-23.

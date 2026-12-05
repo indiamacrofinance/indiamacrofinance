@@ -61,7 +61,7 @@ const qproj = JSON.parse(fs.readFileSync("src/data/generated/quarterly_projectio
   <p class="chart-sub">Computed from MoSPI's quarterly levels on the 2022-23 base (site calculations), so they can differ from published growth rates by rounding. GDP also includes change in stocks, valuables and discrepancies, which are not shown.</p>
 
   <StackedBars title="Contributions to real GDP growth" subtitle="Percentage points of the year-on-year growth rate; dots show growth computed from the same quarterly levels"
-    rows={contrib.rows} total={contrib.total} interval="3 months" source="MoSPI national accounts (base 2022-23); site calculations." />
+    rows={contrib.rows} total={contrib.total} interval="3 months" ids={["gdp_real_level", "pfce_real_level", "gfce_real_level", "gfcf_real_level", "exports_real_level", "imports_real_level"]} source="MoSPI national accounts (base 2022-23); site calculations." />
   <p class="chart-sub">Contribution = change in the component over four quarters ÷ GDP four quarters earlier; imports subtract from GDP. "Other" is what the spending components do not explain: change in stocks, valuables and the statistical discrepancy. It was {num(other.pp, 1)} percentage points in {period(other.period, "Q")}, which is large: read growth by component with that in mind.</p>
 
   <h2 id="nominal-real">Nominal and real</h2>
