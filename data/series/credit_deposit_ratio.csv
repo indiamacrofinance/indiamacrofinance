@@ -1,4 +1,9 @@
 period,value,vintage,note
+2019-08-02,76.34,2026-12-05,site calculation: bank credit / aggregate deposits
+2019-08-16,76.36,2026-12-05,site calculation: bank credit / aggregate deposits
+2019-08-30,75.75,2026-12-05,site calculation: bank credit / aggregate deposits
+2019-09-13,76.25,2026-12-05,site calculation: bank credit / aggregate deposits
+2019-09-27,75.71,2026-12-05,site calculation: bank credit / aggregate deposits
 2019-10-25,75.81,2026-11-18,site calculation: bank credit / aggregate deposits
 2019-11-08,75.76,2026-11-18,site calculation: bank credit / aggregate deposits
 2019-11-22,76.09,2026-11-18,site calculation: bank credit / aggregate deposits
@@ -174,3 +179,4 @@ period,value,vintage,note
 2026-09-30,80.98,2026-10-29,site calculation: bank credit / aggregate deposits
 2026-10-15,81.59,2026-10-29,site calculation: bank credit / aggregate deposits
 2026-10-31,82.06,2026-11-13,site calculation: bank credit / aggregate deposits
+2026-11-15,82.4,2026-12-05,site calculation: bank credit / aggregate deposits
