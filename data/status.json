@@ -28,22 +28,22 @@
     "last_period": "2026-10-01"
   },
   "auto_2w_sales": {
-    "last_attempt": "2026-12-05T20:06:27+00:00",
-    "last_success": "2026-12-05T20:06:27+00:00",
+    "last_attempt": "2026-12-05T20:26:28+00:00",
+    "last_success": "2026-12-05T20:26:28+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-10-01"
   },
   "auto_3w_sales": {
-    "last_attempt": "2026-12-05T20:06:27+00:00",
-    "last_success": "2026-12-05T20:06:27+00:00",
+    "last_attempt": "2026-12-05T20:26:28+00:00",
+    "last_success": "2026-12-05T20:26:28+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-10-01"
   },
   "auto_pv_sales": {
-    "last_attempt": "2026-12-05T20:06:27+00:00",
-    "last_success": "2026-12-05T20:06:27+00:00",
+    "last_attempt": "2026-12-05T20:26:28+00:00",
+    "last_success": "2026-12-05T20:26:28+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-10-01"
@@ -287,8 +287,8 @@
     "last_period": "2026-07-01"
   },
   "brent_inr": {
-    "last_attempt": "2026-12-05T09:37:20+00:00",
-    "last_success": "2026-12-05T09:37:20+00:00",
+    "last_attempt": "2026-12-05T20:26:28+00:00",
+    "last_success": "2026-12-05T20:26:28+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-12-04"
@@ -742,288 +742,288 @@
     "last_period": "2026-11-30"
   },
   "cpi_clothing_index": {
-    "last_attempt": "2026-11-30T14:32:28+00:00",
-    "last_success": "2026-11-30T14:32:28+00:00",
+    "last_attempt": "2026-12-05T20:21:44+00:00",
+    "last_success": "2026-12-05T20:21:44+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-10-01"
   },
   "cpi_core_index": {
-    "last_attempt": "2026-11-30T14:40:25+00:00",
-    "last_success": "2026-11-30T14:40:25+00:00",
+    "last_attempt": "2026-12-05T20:26:28+00:00",
+    "last_success": "2026-12-05T20:26:28+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-10-01"
   },
   "cpi_diffusion_core_2to4": {
-    "last_attempt": "2026-11-30T14:40:25+00:00",
-    "last_success": "2026-11-30T14:40:25+00:00",
+    "last_attempt": "2026-12-05T20:26:28+00:00",
+    "last_success": "2026-12-05T20:26:28+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-10-01"
   },
   "cpi_diffusion_core_4to6": {
-    "last_attempt": "2026-11-30T14:40:25+00:00",
-    "last_success": "2026-11-30T14:40:25+00:00",
+    "last_attempt": "2026-12-05T20:26:28+00:00",
+    "last_success": "2026-12-05T20:26:28+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-10-01"
   },
   "cpi_diffusion_core_above6": {
-    "last_attempt": "2026-11-30T14:40:25+00:00",
-    "last_success": "2026-11-30T14:40:25+00:00",
+    "last_attempt": "2026-12-05T20:26:28+00:00",
+    "last_success": "2026-12-05T20:26:28+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-10-01"
   },
   "cpi_diffusion_core_below2": {
-    "last_attempt": "2026-11-30T14:40:25+00:00",
-    "last_success": "2026-11-30T14:40:25+00:00",
+    "last_attempt": "2026-12-05T20:26:28+00:00",
+    "last_success": "2026-12-05T20:26:28+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-10-01"
   },
   "cpi_diffusion_headline_2to4": {
-    "last_attempt": "2026-11-30T14:40:25+00:00",
-    "last_success": "2026-11-30T14:40:25+00:00",
+    "last_attempt": "2026-12-05T20:26:28+00:00",
+    "last_success": "2026-12-05T20:26:28+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-10-01"
   },
   "cpi_diffusion_headline_4to6": {
-    "last_attempt": "2026-11-30T14:40:25+00:00",
-    "last_success": "2026-11-30T14:40:25+00:00",
+    "last_attempt": "2026-12-05T20:26:28+00:00",
+    "last_success": "2026-12-05T20:26:28+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-10-01"
   },
   "cpi_diffusion_headline_above6": {
-    "last_attempt": "2026-11-30T14:40:25+00:00",
-    "last_success": "2026-11-30T14:40:25+00:00",
+    "last_attempt": "2026-12-05T20:26:28+00:00",
+    "last_success": "2026-12-05T20:26:28+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-10-01"
   },
   "cpi_diffusion_headline_below2": {
-    "last_attempt": "2026-11-30T14:40:25+00:00",
-    "last_success": "2026-11-30T14:40:25+00:00",
+    "last_attempt": "2026-12-05T20:26:28+00:00",
+    "last_success": "2026-12-05T20:26:28+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-10-01"
   },
   "cpi_education_index": {
-    "last_attempt": "2026-11-30T14:32:28+00:00",
-    "last_success": "2026-11-30T14:32:28+00:00",
+    "last_attempt": "2026-12-05T20:21:45+00:00",
+    "last_success": "2026-12-05T20:21:45+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-10-01"
   },
   "cpi_elec_gas_fuels_index": {
-    "last_attempt": "2026-11-30T14:32:28+00:00",
-    "last_success": "2026-11-30T14:32:28+00:00",
+    "last_attempt": "2026-12-05T20:21:44+00:00",
+    "last_success": "2026-12-05T20:21:44+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-10-01"
   },
   "cpi_ex_food_fuel_pm_inflation": {
-    "last_attempt": "2026-11-30T14:40:25+00:00",
-    "last_success": "2026-11-30T14:40:25+00:00",
+    "last_attempt": "2026-12-05T20:26:28+00:00",
+    "last_success": "2026-12-05T20:26:28+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-10-01"
   },
   "cpi_food_bev_index": {
-    "last_attempt": "2026-11-30T14:32:28+00:00",
-    "last_success": "2026-11-30T14:32:28+00:00",
+    "last_attempt": "2026-12-05T20:21:44+00:00",
+    "last_success": "2026-12-05T20:21:44+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-10-01"
   },
   "cpi_food_inflation": {
-    "last_attempt": "2026-11-30T14:34:53+00:00",
-    "last_success": "2026-11-30T14:34:53+00:00",
+    "last_attempt": "2026-12-05T20:22:58+00:00",
+    "last_success": "2026-12-05T20:22:58+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-10-01"
   },
   "cpi_fuel_index": {
-    "last_attempt": "2026-11-30T14:40:25+00:00",
-    "last_success": "2026-11-30T14:40:25+00:00",
+    "last_attempt": "2026-12-05T20:26:28+00:00",
+    "last_success": "2026-12-05T20:26:28+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-10-01"
   },
   "cpi_goods_inflation": {
-    "last_attempt": "2026-11-30T14:40:25+00:00",
-    "last_success": "2026-11-30T14:40:25+00:00",
+    "last_attempt": "2026-12-05T20:26:28+00:00",
+    "last_success": "2026-12-05T20:26:28+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-10-01"
   },
   "cpi_headline_index": {
-    "last_attempt": "2026-11-30T14:32:28+00:00",
-    "last_success": "2026-11-30T14:32:28+00:00",
+    "last_attempt": "2026-12-05T20:21:44+00:00",
+    "last_success": "2026-12-05T20:21:44+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-10-01"
   },
   "cpi_headline_inflation": {
-    "last_attempt": "2026-11-30T14:32:28+00:00",
-    "last_success": "2026-11-30T14:32:28+00:00",
+    "last_attempt": "2026-12-05T20:21:45+00:00",
+    "last_success": "2026-12-05T20:21:45+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-10-01"
   },
   "cpi_health_index": {
-    "last_attempt": "2026-11-30T14:32:28+00:00",
-    "last_success": "2026-11-30T14:32:28+00:00",
+    "last_attempt": "2026-12-05T20:21:44+00:00",
+    "last_success": "2026-12-05T20:21:44+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-10-01"
   },
   "cpi_household_goods_index": {
-    "last_attempt": "2026-11-30T14:32:28+00:00",
-    "last_success": "2026-11-30T14:32:28+00:00",
+    "last_attempt": "2026-12-05T20:21:44+00:00",
+    "last_success": "2026-12-05T20:21:44+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-10-01"
   },
   "cpi_housing_utilities_index": {
-    "last_attempt": "2026-11-30T14:32:28+00:00",
-    "last_success": "2026-11-30T14:32:28+00:00",
+    "last_attempt": "2026-12-05T20:21:44+00:00",
+    "last_success": "2026-12-05T20:21:44+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-10-01"
   },
   "cpi_info_comm_index": {
-    "last_attempt": "2026-11-30T14:32:28+00:00",
-    "last_success": "2026-11-30T14:32:28+00:00",
+    "last_attempt": "2026-12-05T20:21:44+00:00",
+    "last_success": "2026-12-05T20:21:44+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-10-01"
   },
   "cpi_item_index": {
-    "last_attempt": "2026-11-30T14:40:25+00:00",
-    "last_success": "2026-11-30T14:40:25+00:00",
+    "last_attempt": "2026-12-05T20:23:20+00:00",
+    "last_success": "2026-12-05T20:23:20+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-10-01"
   },
   "cpi_item_inflation": {
-    "last_attempt": "2026-11-30T14:40:25+00:00",
-    "last_success": "2026-11-30T14:40:25+00:00",
+    "last_attempt": "2026-12-05T20:23:21+00:00",
+    "last_success": "2026-12-05T20:23:21+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-10-01"
   },
   "cpi_iw_index": {
-    "last_attempt": "2026-11-30T14:39:24+00:00",
-    "last_success": "2026-11-30T14:39:24+00:00",
+    "last_attempt": "2026-12-05T20:20:59+00:00",
+    "last_success": "2026-12-05T20:20:59+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-10-01"
   },
   "cpi_iw_inflation": {
-    "last_attempt": "2026-11-30T14:39:24+00:00",
-    "last_success": "2026-11-30T14:39:24+00:00",
+    "last_attempt": "2026-12-05T20:20:59+00:00",
+    "last_success": "2026-12-05T20:20:59+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-10-01"
   },
   "cpi_paan_tobacco_index": {
-    "last_attempt": "2026-11-30T14:32:28+00:00",
-    "last_success": "2026-11-30T14:32:28+00:00",
+    "last_attempt": "2026-12-05T20:21:44+00:00",
+    "last_success": "2026-12-05T20:21:44+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-10-01"
   },
   "cpi_personal_care_index": {
-    "last_attempt": "2026-11-30T14:32:28+00:00",
-    "last_success": "2026-11-30T14:32:28+00:00",
+    "last_attempt": "2026-12-05T20:21:45+00:00",
+    "last_success": "2026-12-05T20:21:45+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-10-01"
   },
   "cpi_precious_metals_contribution": {
-    "last_attempt": "2026-11-30T14:40:25+00:00",
-    "last_success": "2026-11-30T14:40:25+00:00",
+    "last_attempt": "2026-12-05T20:26:28+00:00",
+    "last_success": "2026-12-05T20:26:28+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-10-01"
   },
   "cpi_recreation_index": {
-    "last_attempt": "2026-11-30T14:32:28+00:00",
-    "last_success": "2026-11-30T14:32:28+00:00",
+    "last_attempt": "2026-12-05T20:21:44+00:00",
+    "last_success": "2026-12-05T20:21:44+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-10-01"
   },
   "cpi_restaurants_index": {
-    "last_attempt": "2026-11-30T14:32:28+00:00",
-    "last_success": "2026-11-30T14:32:28+00:00",
+    "last_attempt": "2026-12-05T20:21:45+00:00",
+    "last_success": "2026-12-05T20:21:45+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-10-01"
   },
   "cpi_rural_index": {
-    "last_attempt": "2026-11-30T14:32:28+00:00",
-    "last_success": "2026-11-30T14:32:28+00:00",
+    "last_attempt": "2026-12-05T20:21:44+00:00",
+    "last_success": "2026-12-05T20:21:44+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-10-01"
   },
   "cpi_services_inflation": {
-    "last_attempt": "2026-11-30T14:40:25+00:00",
-    "last_success": "2026-11-30T14:40:25+00:00",
+    "last_attempt": "2026-12-05T20:26:28+00:00",
+    "last_success": "2026-12-05T20:26:28+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-10-01"
   },
   "cpi_transport_index": {
-    "last_attempt": "2026-11-30T14:32:28+00:00",
-    "last_success": "2026-11-30T14:32:28+00:00",
+    "last_attempt": "2026-12-05T20:21:44+00:00",
+    "last_success": "2026-12-05T20:21:44+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-10-01"
   },
   "cpi_trimmed_mean_10": {
-    "last_attempt": "2026-11-30T14:40:25+00:00",
-    "last_success": "2026-11-30T14:40:25+00:00",
+    "last_attempt": "2026-12-05T20:26:28+00:00",
+    "last_success": "2026-12-05T20:26:28+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-10-01"
   },
   "cpi_trimmed_mean_25": {
-    "last_attempt": "2026-11-30T14:40:25+00:00",
-    "last_success": "2026-11-30T14:40:25+00:00",
+    "last_attempt": "2026-12-05T20:26:28+00:00",
+    "last_success": "2026-12-05T20:26:28+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-10-01"
   },
   "cpi_trimmed_mean_5": {
-    "last_attempt": "2026-11-30T14:40:25+00:00",
-    "last_success": "2026-11-30T14:40:25+00:00",
+    "last_attempt": "2026-12-05T20:26:28+00:00",
+    "last_success": "2026-12-05T20:26:28+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-10-01"
   },
   "cpi_urban_index": {
-    "last_attempt": "2026-11-30T14:32:28+00:00",
-    "last_success": "2026-11-30T14:32:28+00:00",
+    "last_attempt": "2026-12-05T20:21:44+00:00",
+    "last_success": "2026-12-05T20:21:44+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-10-01"
   },
   "cpi_vehicle_fuels_index": {
-    "last_attempt": "2026-11-30T14:32:28+00:00",
-    "last_success": "2026-11-30T14:32:28+00:00",
+    "last_attempt": "2026-12-05T20:21:44+00:00",
+    "last_success": "2026-12-05T20:21:44+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-10-01"
   },
   "cpi_weighted_median": {
-    "last_attempt": "2026-11-30T14:40:25+00:00",
-    "last_success": "2026-11-30T14:40:25+00:00",
+    "last_attempt": "2026-12-05T20:26:28+00:00",
+    "last_success": "2026-12-05T20:26:28+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-10-01"
@@ -1043,43 +1043,43 @@
     "last_period": "2026-10-01"
   },
   "credit_contrib_industry": {
-    "last_attempt": "2026-12-05T20:05:19+00:00",
-    "last_success": "2026-12-05T20:05:19+00:00",
+    "last_attempt": "2026-12-05T20:26:28+00:00",
+    "last_success": "2026-12-05T20:26:28+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-10-01"
   },
   "credit_contrib_personal": {
-    "last_attempt": "2026-12-05T20:05:19+00:00",
-    "last_success": "2026-12-05T20:05:19+00:00",
+    "last_attempt": "2026-12-05T20:26:28+00:00",
+    "last_success": "2026-12-05T20:26:28+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-10-01"
   },
   "credit_contrib_sectors": {
-    "last_attempt": "2026-12-05T20:05:19+00:00",
-    "last_success": "2026-12-05T20:05:19+00:00",
+    "last_attempt": "2026-12-05T20:26:28+00:00",
+    "last_success": "2026-12-05T20:26:28+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-10-01"
   },
   "credit_contrib_services": {
-    "last_attempt": "2026-12-05T20:05:19+00:00",
-    "last_success": "2026-12-05T20:05:19+00:00",
+    "last_attempt": "2026-12-05T20:26:28+00:00",
+    "last_success": "2026-12-05T20:26:28+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-10-01"
   },
   "credit_deposit_gap": {
-    "last_attempt": "2026-12-05T20:05:19+00:00",
-    "last_success": "2026-12-05T20:05:19+00:00",
+    "last_attempt": "2026-12-05T20:26:28+00:00",
+    "last_success": "2026-12-05T20:26:28+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-11-15"
   },
   "credit_deposit_ratio": {
-    "last_attempt": "2026-12-05T20:05:19+00:00",
-    "last_success": "2026-12-05T20:05:19+00:00",
+    "last_attempt": "2026-12-05T20:26:28+00:00",
+    "last_success": "2026-12-05T20:26:28+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-11-15"
@@ -1281,8 +1281,8 @@
     "last_period": "2026-09-01"
   },
   "epfo_net_payroll": {
-    "last_attempt": "2026-11-06T06:12:55+00:00",
-    "last_success": "2026-11-06T06:12:55+00:00",
+    "last_attempt": "2026-12-05T20:19:39+00:00",
+    "last_success": "2026-12-05T20:19:39+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2025-07-01"
@@ -1302,8 +1302,8 @@
     "last_period": "2026-10-01"
   },
   "exports_real_level": {
-    "last_attempt": "2026-11-30T14:36:31+00:00",
-    "last_success": "2026-11-30T14:36:31+00:00",
+    "last_attempt": "2026-12-05T20:24:50+00:00",
+    "last_success": "2026-12-05T20:24:50+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-07-01"
@@ -1393,64 +1393,78 @@
     "last_period": "2026-11-27"
   },
   "gdp_nominal_growth": {
-    "last_attempt": "2026-11-30T14:36:31+00:00",
-    "last_success": "2026-11-30T14:36:31+00:00",
+    "last_attempt": "2026-12-05T20:24:50+00:00",
+    "last_success": "2026-12-05T20:24:50+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-07-01"
   },
   "gdp_nominal_growth_fy": {
-    "last_attempt": "2026-11-30T14:36:38+00:00",
-    "last_success": "2026-11-30T14:36:38+00:00",
+    "last_attempt": "2026-12-05T20:24:53+00:00",
+    "last_success": "2026-12-05T20:24:53+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2025-04-01"
   },
   "gdp_nominal_level": {
-    "last_attempt": "2026-11-30T14:36:31+00:00",
-    "last_success": "2026-11-30T14:36:31+00:00",
+    "last_attempt": "2026-12-05T20:24:50+00:00",
+    "last_success": "2026-12-05T20:24:50+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-07-01"
   },
   "gdp_real_growth": {
-    "last_attempt": "2026-11-30T14:36:31+00:00",
-    "last_success": "2026-11-30T14:36:31+00:00",
+    "last_attempt": "2026-12-05T20:24:50+00:00",
+    "last_success": "2026-12-05T20:24:50+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-07-01"
   },
   "gdp_real_growth_2011base": {
-    "last_attempt": "2026-11-30T14:36:33+00:00",
-    "last_success": "2026-11-30T14:36:33+00:00",
+    "last_attempt": "2026-12-05T20:25:01+00:00",
+    "last_success": "2026-12-05T20:25:01+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2025-07-01"
   },
   "gdp_real_growth_fy": {
-    "last_attempt": "2026-11-30T14:36:38+00:00",
-    "last_success": "2026-11-30T14:36:38+00:00",
+    "last_attempt": "2026-12-05T20:24:53+00:00",
+    "last_success": "2026-12-05T20:24:53+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2025-04-01"
   },
   "gdp_real_level": {
-    "last_attempt": "2026-11-30T14:36:31+00:00",
-    "last_success": "2026-11-30T14:36:31+00:00",
+    "last_attempt": "2026-12-05T20:24:50+00:00",
+    "last_success": "2026-12-05T20:24:50+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-07-01"
   },
+  "gdp_real_level_fy": {
+    "last_attempt": "2026-12-05T20:25:00+00:00",
+    "last_success": "2026-12-05T20:25:00+00:00",
+    "stale": false,
+    "last_error": null,
+    "last_period": "2025-04-01"
+  },
+  "gdp_real_level_fy_2011base": {
+    "last_attempt": "2026-12-05T20:25:00+00:00",
+    "last_success": "2026-12-05T20:25:00+00:00",
+    "stale": false,
+    "last_error": null,
+    "last_period": "2025-04-01"
+  },
   "gfce_real_level": {
-    "last_attempt": "2026-11-30T14:36:31+00:00",
-    "last_success": "2026-11-30T14:36:31+00:00",
+    "last_attempt": "2026-12-05T20:24:50+00:00",
+    "last_success": "2026-12-05T20:24:50+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-07-01"
   },
   "gfcf_real_level": {
-    "last_attempt": "2026-11-30T14:36:31+00:00",
-    "last_success": "2026-11-30T14:36:31+00:00",
+    "last_attempt": "2026-12-05T20:24:50+00:00",
+    "last_success": "2026-12-05T20:24:50+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-07-01"
@@ -1505,8 +1519,8 @@
     "last_period": "2026-12-03"
   },
   "gsec_par_10y": {
-    "last_attempt": "2026-12-05T09:37:20+00:00",
-    "last_success": "2026-12-05T09:37:20+00:00",
+    "last_attempt": "2026-12-05T20:26:28+00:00",
+    "last_success": "2026-12-05T20:26:28+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-11-27"
@@ -1554,78 +1568,78 @@
     "last_period": "2026-10-01"
   },
   "gva_agri_growth": {
-    "last_attempt": "2026-11-30T14:36:31+00:00",
-    "last_success": "2026-11-30T14:36:31+00:00",
+    "last_attempt": "2026-12-05T20:24:50+00:00",
+    "last_success": "2026-12-05T20:24:50+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-07-01"
   },
   "gva_construction_growth": {
-    "last_attempt": "2026-11-30T14:36:31+00:00",
-    "last_success": "2026-11-30T14:36:31+00:00",
+    "last_attempt": "2026-12-05T20:24:50+00:00",
+    "last_success": "2026-12-05T20:24:50+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-07-01"
   },
   "gva_finance_growth": {
-    "last_attempt": "2026-11-30T14:36:31+00:00",
-    "last_success": "2026-11-30T14:36:31+00:00",
+    "last_attempt": "2026-12-05T20:24:50+00:00",
+    "last_success": "2026-12-05T20:24:50+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-07-01"
   },
   "gva_mfg_growth": {
-    "last_attempt": "2026-11-30T14:36:31+00:00",
-    "last_success": "2026-11-30T14:36:31+00:00",
+    "last_attempt": "2026-12-05T20:24:50+00:00",
+    "last_success": "2026-12-05T20:24:50+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-07-01"
   },
   "gva_mining_growth": {
-    "last_attempt": "2026-11-30T14:36:31+00:00",
-    "last_success": "2026-11-30T14:36:31+00:00",
+    "last_attempt": "2026-12-05T20:24:50+00:00",
+    "last_success": "2026-12-05T20:24:50+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-07-01"
   },
   "gva_public_growth": {
-    "last_attempt": "2026-11-30T14:36:31+00:00",
-    "last_success": "2026-11-30T14:36:31+00:00",
+    "last_attempt": "2026-12-05T20:24:50+00:00",
+    "last_success": "2026-12-05T20:24:50+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-07-01"
   },
   "gva_real_growth": {
-    "last_attempt": "2026-11-30T14:36:31+00:00",
-    "last_success": "2026-11-30T14:36:31+00:00",
+    "last_attempt": "2026-12-05T20:24:50+00:00",
+    "last_success": "2026-12-05T20:24:50+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-07-01"
   },
   "gva_real_growth_fy": {
-    "last_attempt": "2026-11-30T14:36:38+00:00",
-    "last_success": "2026-11-30T14:36:38+00:00",
+    "last_attempt": "2026-12-05T20:24:53+00:00",
+    "last_success": "2026-12-05T20:24:53+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2025-04-01"
   },
   "gva_sector_growth_fy": {
-    "last_attempt": "2026-11-30T14:36:43+00:00",
-    "last_success": "2026-11-30T14:36:43+00:00",
+    "last_attempt": "2026-12-05T20:24:55+00:00",
+    "last_success": "2026-12-05T20:24:55+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2025-04-01"
   },
   "gva_trade_growth": {
-    "last_attempt": "2026-11-30T14:36:31+00:00",
-    "last_success": "2026-11-30T14:36:31+00:00",
+    "last_attempt": "2026-12-05T20:24:50+00:00",
+    "last_success": "2026-12-05T20:24:50+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-07-01"
   },
   "gva_utilities_growth": {
-    "last_attempt": "2026-11-30T14:36:31+00:00",
-    "last_success": "2026-11-30T14:36:31+00:00",
+    "last_attempt": "2026-12-05T20:24:50+00:00",
+    "last_success": "2026-12-05T20:24:50+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-07-01"
@@ -1652,99 +1666,99 @@
     "last_period": "2026-11-01"
   },
   "iip_capital_goods_index": {
-    "last_attempt": "2026-11-30T14:35:50+00:00",
-    "last_success": "2026-11-30T14:35:50+00:00",
+    "last_attempt": "2026-12-05T20:24:27+00:00",
+    "last_success": "2026-12-05T20:24:27+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-10-01"
   },
   "iip_consumer_durables_index": {
-    "last_attempt": "2026-11-30T14:35:50+00:00",
-    "last_success": "2026-11-30T14:35:50+00:00",
+    "last_attempt": "2026-12-05T20:24:27+00:00",
+    "last_success": "2026-12-05T20:24:27+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-10-01"
   },
   "iip_consumer_nondurables_index": {
-    "last_attempt": "2026-11-30T14:35:50+00:00",
-    "last_success": "2026-11-30T14:35:50+00:00",
+    "last_attempt": "2026-12-05T20:24:27+00:00",
+    "last_success": "2026-12-05T20:24:27+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-10-01"
   },
   "iip_electricity_index": {
-    "last_attempt": "2026-11-30T14:35:50+00:00",
-    "last_success": "2026-11-30T14:35:50+00:00",
+    "last_attempt": "2026-12-05T20:24:27+00:00",
+    "last_success": "2026-12-05T20:24:27+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-10-01"
   },
   "iip_general_growth": {
-    "last_attempt": "2026-11-30T14:35:50+00:00",
-    "last_success": "2026-11-30T14:35:50+00:00",
+    "last_attempt": "2026-12-05T20:24:27+00:00",
+    "last_success": "2026-12-05T20:24:27+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-10-01"
   },
   "iip_general_index": {
-    "last_attempt": "2026-11-30T14:35:50+00:00",
-    "last_success": "2026-11-30T14:35:50+00:00",
+    "last_attempt": "2026-12-05T20:24:27+00:00",
+    "last_success": "2026-12-05T20:24:27+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-10-01"
   },
   "iip_infra_construction_index": {
-    "last_attempt": "2026-11-30T14:35:50+00:00",
-    "last_success": "2026-11-30T14:35:50+00:00",
+    "last_attempt": "2026-12-05T20:24:27+00:00",
+    "last_success": "2026-12-05T20:24:27+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-10-01"
   },
   "iip_intermediate_goods_index": {
-    "last_attempt": "2026-11-30T14:35:50+00:00",
-    "last_success": "2026-11-30T14:35:50+00:00",
+    "last_attempt": "2026-12-05T20:24:27+00:00",
+    "last_success": "2026-12-05T20:24:27+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-10-01"
   },
   "iip_manufacturing_index": {
-    "last_attempt": "2026-11-30T14:35:50+00:00",
-    "last_success": "2026-11-30T14:35:50+00:00",
+    "last_attempt": "2026-12-05T20:24:27+00:00",
+    "last_success": "2026-12-05T20:24:27+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-10-01"
   },
   "iip_mining_index": {
-    "last_attempt": "2026-11-30T14:35:50+00:00",
-    "last_success": "2026-11-30T14:35:50+00:00",
+    "last_attempt": "2026-12-05T20:24:27+00:00",
+    "last_success": "2026-12-05T20:24:27+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-10-01"
   },
   "iip_primary_goods_index": {
-    "last_attempt": "2026-11-30T14:35:50+00:00",
-    "last_success": "2026-11-30T14:35:50+00:00",
+    "last_attempt": "2026-12-05T20:24:27+00:00",
+    "last_success": "2026-12-05T20:24:27+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-10-01"
   },
   "import_cover_months": {
-    "last_attempt": "2026-12-05T16:35:38+00:00",
-    "last_success": "2026-12-05T16:35:38+00:00",
+    "last_attempt": "2026-12-05T20:26:28+00:00",
+    "last_success": "2026-12-05T20:26:28+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-10-01"
   },
   "imports_real_level": {
-    "last_attempt": "2026-11-30T14:36:31+00:00",
-    "last_success": "2026-11-30T14:36:31+00:00",
+    "last_attempt": "2026-12-05T20:24:50+00:00",
+    "last_success": "2026-12-05T20:24:50+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-07-01"
   },
   "incremental_credit_deposit_ratio": {
-    "last_attempt": "2026-12-05T20:05:19+00:00",
-    "last_success": "2026-12-05T20:05:19+00:00",
+    "last_attempt": "2026-12-05T20:26:28+00:00",
+    "last_success": "2026-12-05T20:26:28+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-11-15"
@@ -1932,137 +1946,165 @@
     "last_period": "2026-10-01"
   },
   "pfce_real_level": {
-    "last_attempt": "2026-11-30T14:36:31+00:00",
-    "last_success": "2026-11-30T14:36:31+00:00",
+    "last_attempt": "2026-12-05T20:24:50+00:00",
+    "last_success": "2026-12-05T20:24:50+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-07-01"
   },
   "plfs_lfpr_female_monthly": {
-    "last_attempt": "2026-11-30T14:38:28+00:00",
-    "last_success": "2026-11-30T14:38:28+00:00",
+    "last_attempt": "2026-12-05T20:25:57+00:00",
+    "last_success": "2026-12-05T20:25:57+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-10-01"
   },
   "plfs_lfpr_female_usual_ay": {
-    "last_attempt": "2026-11-30T14:38:28+00:00",
-    "last_success": "2026-11-30T14:38:28+00:00",
+    "last_attempt": "2026-12-05T20:25:57+00:00",
+    "last_success": "2026-12-05T20:25:57+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2023-07-01"
   },
   "plfs_lfpr_monthly": {
-    "last_attempt": "2026-11-30T14:38:28+00:00",
-    "last_success": "2026-11-30T14:38:28+00:00",
+    "last_attempt": "2026-12-05T20:25:57+00:00",
+    "last_success": "2026-12-05T20:25:57+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-10-01"
   },
   "plfs_lfpr_quarterly_urban": {
-    "last_attempt": "2026-11-30T14:38:28+00:00",
-    "last_success": "2026-11-30T14:38:28+00:00",
+    "last_attempt": "2026-12-05T20:25:57+00:00",
+    "last_success": "2026-12-05T20:25:57+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-07-01"
   },
   "plfs_lfpr_usual_ay": {
-    "last_attempt": "2026-11-30T14:38:28+00:00",
-    "last_success": "2026-11-30T14:38:28+00:00",
+    "last_attempt": "2026-12-05T20:25:57+00:00",
+    "last_success": "2026-12-05T20:25:57+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2023-07-01"
   },
   "plfs_ur_female_monthly": {
-    "last_attempt": "2026-11-30T14:38:28+00:00",
-    "last_success": "2026-11-30T14:38:28+00:00",
+    "last_attempt": "2026-12-05T20:25:57+00:00",
+    "last_success": "2026-12-05T20:25:57+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-10-01"
   },
   "plfs_ur_monthly": {
-    "last_attempt": "2026-11-30T14:38:28+00:00",
-    "last_success": "2026-11-30T14:38:28+00:00",
+    "last_attempt": "2026-12-05T20:25:57+00:00",
+    "last_success": "2026-12-05T20:25:57+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-10-01"
   },
   "plfs_ur_quarterly_urban": {
-    "last_attempt": "2026-11-30T14:38:28+00:00",
-    "last_success": "2026-11-30T14:38:28+00:00",
+    "last_attempt": "2026-12-05T20:25:57+00:00",
+    "last_success": "2026-12-05T20:25:57+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-07-01"
   },
   "plfs_ur_rural_monthly": {
-    "last_attempt": "2026-11-30T14:38:28+00:00",
-    "last_success": "2026-11-30T14:38:28+00:00",
+    "last_attempt": "2026-12-05T20:25:57+00:00",
+    "last_success": "2026-12-05T20:25:57+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-10-01"
   },
   "plfs_ur_urban_monthly": {
-    "last_attempt": "2026-11-30T14:38:28+00:00",
-    "last_success": "2026-11-30T14:38:28+00:00",
+    "last_attempt": "2026-12-05T20:25:57+00:00",
+    "last_success": "2026-12-05T20:25:57+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-10-01"
   },
   "plfs_ur_usual_ay": {
-    "last_attempt": "2026-11-30T14:38:28+00:00",
-    "last_success": "2026-11-30T14:38:28+00:00",
+    "last_attempt": "2026-12-05T20:25:57+00:00",
+    "last_success": "2026-12-05T20:25:57+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2023-07-01"
   },
   "plfs_ur_usual_cy": {
-    "last_attempt": "2026-11-30T14:38:28+00:00",
-    "last_success": "2026-11-30T14:38:28+00:00",
+    "last_attempt": "2026-12-05T20:25:57+00:00",
+    "last_success": "2026-12-05T20:25:57+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2025-01-01"
   },
   "plfs_ur_youth_monthly": {
-    "last_attempt": "2026-11-30T14:38:28+00:00",
-    "last_success": "2026-11-30T14:38:28+00:00",
+    "last_attempt": "2026-12-05T20:25:57+00:00",
+    "last_success": "2026-12-05T20:25:57+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-10-01"
   },
   "plfs_wpr_monthly": {
-    "last_attempt": "2026-11-30T14:38:28+00:00",
-    "last_success": "2026-11-30T14:38:28+00:00",
+    "last_attempt": "2026-12-05T20:25:57+00:00",
+    "last_success": "2026-12-05T20:25:57+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-10-01"
   },
-  "power_energy_met": {
-    "last_attempt": "2026-11-06T06:13:10+00:00",
-    "last_success": "2026-11-06T06:13:10+00:00",
+  "pop_0_14": {
+    "last_attempt": "2026-12-05T20:20:57+00:00",
+    "last_success": "2026-12-05T20:20:57+00:00",
     "stale": false,
     "last_error": null,
-    "last_period": "2026-11-05"
+    "last_period": "2025-01-01"
+  },
+  "pop_15_64": {
+    "last_attempt": "2026-12-05T20:20:57+00:00",
+    "last_success": "2026-12-05T20:20:57+00:00",
+    "stale": false,
+    "last_error": null,
+    "last_period": "2025-01-01"
+  },
+  "pop_65plus": {
+    "last_attempt": "2026-12-05T20:20:57+00:00",
+    "last_success": "2026-12-05T20:20:57+00:00",
+    "stale": false,
+    "last_error": null,
+    "last_period": "2025-01-01"
+  },
+  "pop_total": {
+    "last_attempt": "2026-12-05T20:20:57+00:00",
+    "last_success": "2026-12-05T20:20:57+00:00",
+    "stale": false,
+    "last_error": null,
+    "last_period": "2025-01-01"
+  },
+  "power_energy_met": {
+    "last_attempt": "2026-12-05T20:20:53+00:00",
+    "last_success": "2026-12-05T20:20:53+00:00",
+    "stale": false,
+    "last_error": null,
+    "last_period": "2026-12-04"
   },
   "power_peak_demand": {
-    "last_attempt": "2026-11-06T06:13:10+00:00",
-    "last_success": "2026-11-06T06:13:10+00:00",
+    "last_attempt": "2026-12-05T20:20:53+00:00",
+    "last_success": "2026-12-05T20:20:53+00:00",
     "stale": false,
     "last_error": null,
-    "last_period": "2026-11-05"
+    "last_period": "2026-12-04"
   },
   "power_solar_gen": {
-    "last_attempt": "2026-11-06T06:13:10+00:00",
-    "last_success": "2026-11-06T06:13:10+00:00",
+    "last_attempt": "2026-12-05T20:20:53+00:00",
+    "last_success": "2026-12-05T20:20:53+00:00",
     "stale": false,
     "last_error": null,
-    "last_period": "2026-11-05"
+    "last_period": "2026-12-04"
   },
   "power_wind_gen": {
-    "last_attempt": "2026-11-06T06:13:10+00:00",
-    "last_success": "2026-11-06T06:13:10+00:00",
+    "last_attempt": "2026-12-05T20:20:53+00:00",
+    "last_success": "2026-12-05T20:20:53+00:00",
     "stale": false,
     "last_error": null,
-    "last_period": "2026-11-05"
+    "last_period": "2026-12-04"
   },
   "rbi_fx_forward_book": {
     "last_attempt": "2026-12-05T20:02:39+00:00",
@@ -2107,8 +2149,8 @@
     "last_period": "2026-11-01"
   },
   "real_repo_rate": {
-    "last_attempt": "2026-12-05T20:05:19+00:00",
-    "last_success": "2026-12-05T20:05:19+00:00",
+    "last_attempt": "2026-12-05T20:26:28+00:00",
+    "last_success": "2026-12-05T20:26:28+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-10-01"
@@ -2317,24 +2359,24 @@
     "last_period": "2026-10-01"
   },
   "state_cpi_index": {
-    "last_attempt": "2026-11-30T14:39:18+00:00",
-    "last_success": "2026-11-30T14:39:18+00:00",
+    "last_attempt": "2026-12-05T20:26:23+00:00",
+    "last_success": "2026-12-05T20:26:23+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-10-01"
   },
   "state_cpi_inflation": {
-    "last_attempt": "2026-11-30T14:39:18+00:00",
-    "last_success": "2026-11-30T14:39:18+00:00",
+    "last_attempt": "2026-12-05T20:26:23+00:00",
+    "last_success": "2026-12-05T20:26:23+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-10-01"
   },
   "state_debt_pct_gsdp": {
-    "last_attempt": "2026-12-05T20:05:19+00:00",
+    "last_attempt": "2026-12-05T20:26:28+00:00",
     "stale": false,
     "last_error": null,
-    "last_success": "2026-12-05T20:05:19+00:00",
+    "last_success": "2026-12-05T20:26:28+00:00",
     "last_period": "2025-04-01"
   },
   "state_gfd": {
@@ -2345,8 +2387,8 @@
     "last_period": "2025-04-01"
   },
   "state_gfd_pct_gsdp": {
-    "last_attempt": "2026-12-05T20:05:19+00:00",
-    "last_success": "2026-12-05T20:05:19+00:00",
+    "last_attempt": "2026-12-05T20:26:28+00:00",
+    "last_success": "2026-12-05T20:26:28+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2025-04-01"
@@ -2359,8 +2401,8 @@
     "last_period": "2025-04-01"
   },
   "state_gsdp_growth": {
-    "last_attempt": "2026-11-30T14:39:18+00:00",
-    "last_success": "2026-11-30T14:39:18+00:00",
+    "last_attempt": "2026-12-05T20:26:23+00:00",
+    "last_success": "2026-12-05T20:26:23+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2025-04-01"
@@ -2373,15 +2415,15 @@
     "last_period": "2025-04-01"
   },
   "state_interest_pct_gsdp": {
-    "last_attempt": "2026-12-05T20:05:19+00:00",
-    "last_success": "2026-12-05T20:05:19+00:00",
+    "last_attempt": "2026-12-05T20:26:28+00:00",
+    "last_success": "2026-12-05T20:26:28+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2025-04-01"
   },
   "state_lfpr_cy": {
-    "last_attempt": "2026-11-30T14:39:18+00:00",
-    "last_success": "2026-11-30T14:39:18+00:00",
+    "last_attempt": "2026-12-05T20:26:23+00:00",
+    "last_success": "2026-12-05T20:26:23+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2025-01-01"
@@ -2401,8 +2443,8 @@
     "last_period": "2025-04-01"
   },
   "state_ur_cy": {
-    "last_attempt": "2026-11-30T14:39:18+00:00",
-    "last_success": "2026-11-30T14:39:18+00:00",
+    "last_attempt": "2026-12-05T20:26:23+00:00",
+    "last_success": "2026-12-05T20:26:23+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2025-01-01"
@@ -2443,8 +2485,8 @@
     "last_period": "2026-11-27"
   },
   "term_spread_10y_repo": {
-    "last_attempt": "2026-12-05T09:37:20+00:00",
-    "last_success": "2026-12-05T09:37:20+00:00",
+    "last_attempt": "2026-12-05T20:26:28+00:00",
+    "last_success": "2026-12-05T20:26:28+00:00",
     "stale": false,
     "last_error": null,
     "last_period": "2026-11-27"

@@ -17,11 +17,11 @@
   "last_period": "2026-10-01",
   "last_value": 6.09,
   "observations": 6,
-  "updated_at": "2026-11-30T14:39:24+00:00",
+  "updated_at": "2026-12-05T20:20:59+00:00",
   "fetched_from": [
     "https://labourbureau.gov.in/uploads/public/notice/Press-Release-CPI-IW-Oct2026Epdf-602b4f950c1e468a415f44d36a436dee.pdf"
   ],
   "raw_files": [
-    "data/raw/labourbureau_cpi_iw/20261130T143924-20d3b6becf.pdf"
+    "data/raw/labourbureau_cpi_iw/20261205T202059-20d3b6becf.pdf"
   ]
 }
