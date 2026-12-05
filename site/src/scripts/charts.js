@@ -1,5 +1,6 @@
 // Draws every [data-chart] element with Observable Plot. House style: 02-conventions.md.
 import * as Plot from "@observablehq/plot";
+import "./downloads.js";
 
 const css = getComputedStyle(document.documentElement);
 // Brand colours first, then muted distinguishable hues for charts with many components.
@@ -14,8 +15,8 @@ function drawStacked(el, spec) {
   ];
   if (spec.total) {
     const tot = spec.total.map(([d, v]) => ({ date: new Date(d), value: v }));
-    // Centre the dots on the month bars.
-    const halfDays = spec.interval === "3 months" ? 45 : spec.interval === "week" ? 2.5 : 15;
+    // Centre the dots on the bars (month, quarter, week or year).
+    const halfDays = spec.interval === "year" ? 182 : spec.interval === "3 months" ? 45 : spec.interval === "week" ? 2.5 : 15;
     const mid = tot.map((r) => ({ ...r, date: new Date(r.date.getTime() + halfDays * 864e5) }));
     marks.push(Plot.dot(mid, { x: "date", y: "value", fill: "currentColor", r: 3.5 }));
     marks.push(Plot.text(mid, { x: "date", y: "value", text: (d) => d.value.toFixed(2), dy: -9, fontSize: 10 }));
@@ -24,7 +25,7 @@ function drawStacked(el, spec) {
   el.replaceChildren(Plot.plot({
     width, height: Math.max(240, Math.min(340, width * 0.55)),
     style: { fontFamily: "Inter, system-ui, sans-serif", fontSize: "11px", background: "transparent" },
-    x: { type: "utc" }, y: { grid: true, label: spec.yLabel ?? "percentage points" },
+    x: { type: "utc", ...(spec.interval === "year" ? { ticks: "year", tickFormat: "%Y" } : {}) }, y: { grid: true, label: spec.yLabel ?? "percentage points" },
     color: { domain: [...new Set(rows.map((r) => r.component))], range: palette, legend: spec.legend ?? true },
     marks,
   }));

@@ -1,6 +1,8 @@
 ---
+import { canDownload } from "../lib/licence.js";
 // Lines for chosen entities of a panel JSON (e.g. countries), drawn by charts.js like LineChart.
-const { title, subtitle, panel, entities, years = 5, reference = null, source } = Astro.props;
+const { title, subtitle, panel, entities, years = 5, reference = null, source, ids = [panel.id] } = Astro.props;
+// ids: the registry series the data come from; a CSV button only if all may be shared.
 const series = entities.map((e) => {
   const row = panel.rows.find((r) => r.entity === e);
   return { label: e, curve: "linear", points: panel.periods.filter((p) => row?.values[p] != null).map((p) => [p, row.values[p]]) };
@@ -9,7 +11,7 @@ const series = entities.map((e) => {
 <figure class="chart">
   <p class="chart-title">{title}</p>
   {subtitle && <p class="chart-sub">{subtitle}</p>}
-  <div class="plot" data-chart={JSON.stringify({ series, years, reference })}></div>
+  <div class="plot" data-chart={JSON.stringify({ series, years, reference })} data-download={canDownload(ids) ? title : undefined}></div>
   <figcaption><span>Source: {source}</span></figcaption>
 </figure>
 <script>

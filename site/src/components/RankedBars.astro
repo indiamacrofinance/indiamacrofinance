@@ -1,11 +1,13 @@
 ---
+import { canDownload } from "../lib/licence.js";
 // Ranked horizontal bars across entities (states), from a panel JSON; drawn by charts.js.
-const { title, subtitle, rows, reference = null, referenceLabel = "All India", source, decimals = 1 } = Astro.props;
+const { title, subtitle, rows, reference = null, referenceLabel = "All India", source, decimals = 1, ids = [] } = Astro.props;
+// ids: the registry series the data come from; a CSV button only if all may be shared.
 ---
 <figure class="chart">
   <p class="chart-title">{title}</p>
   {subtitle && <p class="chart-sub">{subtitle}</p>}
-  <div class="plot" data-chart={JSON.stringify({ kind: "hbar", rows, reference, referenceLabel, decimals })}></div>
+  <div class="plot" data-chart={JSON.stringify({ kind: "hbar", rows, reference, referenceLabel, decimals })} data-download={canDownload(ids) ? title : undefined}></div>
   <figcaption><span>Source: {source}</span></figcaption>
 </figure>
 <script>

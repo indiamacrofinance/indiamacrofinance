@@ -3,6 +3,7 @@
 // Rows: { id, how = "level", label?, fmt? }. Values come from generated JSON only.
 import { series as load } from "../lib/data.js";
 import { byFmt, num, period, signed } from "../lib/format.js";
+import { canDownload } from "../lib/licence.js";
 
 const { rows, heading = "" } = Astro.props;
 const items = rows.map((r) => {
@@ -13,9 +14,14 @@ const items = rows.map((r) => {
   const ch = how === "level" ? s.changes : null;
   return { ...r, s, p, v, ytd: ch?.ytd ?? null, kind: ch?.kind };
 });
+const csv = canDownload(items.map((r) => r.id)) ? JSON.stringify({
+  name: heading || "latest values",
+  header: [heading || "series", "series_id", "measure", "latest", "as_of", "ytd_change"],
+  rows: items.map((r) => [r.label ?? r.s.short_title, r.id, r.how ?? "level", r.v, r.p, r.ytd]),
+}) : undefined;
 const fmtV = (r) => r.fmt ? byFmt(r.v, r.fmt) : r.s.unit === "percent" || (r.how ?? "level") !== "level" ? `${num(r.v, 2)}%` : num(r.v, 2);
 ---
-<div class="scroll">
+<div class="scroll" data-csv={csv}>
   <table class="data">
     <thead><tr><th>{heading}</th><th>Latest</th><th>As of</th><th>YTD change</th></tr></thead>
     <tbody>
@@ -30,3 +36,6 @@ const fmtV = (r) => r.fmt ? byFmt(r.v, r.fmt) : r.s.unit === "percent" || (r.how
     </tbody>
   </table>
 </div>
+<script>
+  import "../scripts/downloads.js";
+</script>

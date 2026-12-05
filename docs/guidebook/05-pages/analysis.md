@@ -30,6 +30,18 @@ that follows it (Tables 1-4, Figures 1-3). Two pages built from one analysis (`p
 - [x] **How much stability a dollar buys** (`#model`): the BoP identity, ∂e/∂FXI = −1/(∂FA/∂e + ∂CA/∂e), and an interactive linear model (reader sets both slopes, a shift in financial flows, e* and the target)
 - [x] **What public data cannot tell us** (`#limits`)
 
+## Analysis 2: Population, the labour force and growth
+
+### /analysis/labour-and-growth/ "Population, the labour force and growth"
+Asked for by a reader: "how much of India's rapid real GDP growth is driven by the rapid growth of its labor force". Built 2026-12-06.
+- [x] Tiles: average real GDP growth over the PLFS years; contribution of more people in work; of output per worker; of demography alone over the longer run
+- [x] **The short answer** (`#answer`): four findings, every number from `labour_growth.json`, including the pandemic and the caveat on PLFS's participation jump
+- [x] **Where growth came from, year by year** (`#decomposition`): stacked bars of the five-part log decomposition (population, share aged 15+, participation, unemployment, output per worker) with total dots; table with averages and shares; CSV
+- [x] **People** (`#people`): population 15+, labour force and employed (million); table of every input by year; CSV
+- [x] **The longer view** (`#longer-run`): from 2012-13, population, share 15+ and output per person aged 15+ (no PLFS needed)
+- [x] **India's demographic dividend** (`#demography`): share aged 15-64 since 1960; population and working-age growth
+- [x] **Method and limits** (`#method`), links to every input series
+
 ## Must NOT include
 - Quotes from, links to, or the circulation of private reference material an analysis replicates (decision 0006). Credit the authors and institution instead, and say the numbers are our own computation of public data
 - Facts from outside our series and official releases presented as findings (AGENTS.md rule 5). Published estimates used as model *assumptions* are fine if cited and labelled as such (e.g. the starting slopes of the intervention model)
@@ -37,7 +49,9 @@ that follows it (Tables 1-4, Figures 1-3). Two pages built from one analysis (`p
 - Typed numbers in prose: every number comes from the generated JSON
 
 ## Series
-bop_bpm6_current_account, bop_bpm6_goods_services, bop_bpm6_primary_income, bop_bpm6_secondary_income,
+Analysis 2: pop_total, pop_0_14, pop_15_64, pop_65plus, plfs_lfpr_usual_ay, plfs_lfpr_female_usual_ay, plfs_ur_usual_ay, gdp_real_level_fy, gdp_real_level_fy_2011base.
+
+Analysis 1: bop_bpm6_current_account, bop_bpm6_goods_services, bop_bpm6_primary_income, bop_bpm6_secondary_income,
 bop_bpm6_capital_account, bop_bpm6_fdi_in_india, bop_bpm6_odi, bop_bpm6_portfolio, bop_bpm6_derivatives,
 bop_bpm6_derivatives_receipts, bop_bpm6_derivatives_payments, bop_bpm6_other_investment,
 bop_bpm6_reserve_assets, bop_bpm6_errors_omissions, bop_bpm5_current_account, bop_bpm5_capital_account,

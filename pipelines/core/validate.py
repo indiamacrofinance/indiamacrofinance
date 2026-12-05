@@ -67,10 +67,22 @@ def validate(series_id: str, new: pd.DataFrame, spec: dict, *, panel: bool = Fal
     return problems
 
 
+def is_provisional(note: str) -> bool:
+    """A value its source marked as not final: a live FX quote, a Yahoo futures/US bar stored
+    before the New York session closed (pipelines/sources/yahoo/markets.py), or a same-day
+    snapshot of a page that changes during the day (pipelines/sources/rbi/home_rates.py)."""
+    note = str(note).lower()
+    return any(w in note for w in ("provisional", "live quote", "snapshot"))
+
+
 def revisions(old: pd.DataFrame, new: pd.DataFrame, threshold_pct: float) -> pd.DataFrame:
-    """Rows whose stored value changed by more than threshold_pct percent."""
+    """Rows whose stored value changed by more than threshold_pct percent. A stored value
+    marked provisional (`note`, if given) is expected to change, so it never alerts."""
     if old.empty:
         return old.iloc[0:0]
+    if "note" in old.columns:
+        final = ~old["note"].map(is_provisional).astype(bool)
+        old = old.loc[final, ["period", "value"]]
     m = old.merge(new, on="period", suffixes=("_old", "_new"))
     changed = m[m["value_old"] != m["value_new"]].copy()
     base = changed["value_old"].abs().where(changed["value_old"] != 0, 1)

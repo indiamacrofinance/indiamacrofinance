@@ -18,7 +18,7 @@ For CPI, GDP, IIP, PLFS, the MPC decision and trade, follow `playbooks/release-d
 
 ## Revisions
 
-Revisions are normal (GDP, IIP, EPFO revise often). The pipeline stores every vintage. Revisions above a series' `revision_alert` open a `large-revision` issue. Confirm against the press release and close it. Don't "fix" revisions by hand.
+Revisions are normal (GDP, IIP, EPFO revise often). The pipeline stores every vintage. Revisions above a series' `revision_alert` open a `large-revision` issue. Confirm against the press release and close it. Don't "fix" revisions by hand. A stored value whose note says it is provisional, a live quote or a snapshot (`core/validate.is_provisional`: Yahoo's still-open New York bars, RBI home-page rates read during the day) is expected to change, so replacing it opens no issue; the next final value still does.
 
 ## A published value looks wrong
 

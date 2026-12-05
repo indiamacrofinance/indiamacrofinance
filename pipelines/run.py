@@ -116,7 +116,7 @@ def run_source(src: Source) -> list[dict]:
             continue
         old = store.load_series(sid)
         merged, revised = store.upsert(sid, new, vintage)
-        big = revisions(old[["period", "value"]].astype({"value": float}),
+        big = revisions(old[["period", "value", "note"]].astype({"value": float}),
                         new[["period", "value"]], spec["validation"]["revision_alert"])
         store.write_series(sid, merged, revised)
         shown = store.published(sid, merged)

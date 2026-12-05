@@ -1,0 +1,42 @@
+id: gdp_real_level_fy_2011base
+title: Real GDP, financial year (constant 2011-12 prices, old base)
+short_title: Real GDP (FY, old base)
+area: growth
+source:
+  agency: MoSPI (NSO)
+  dataset: National Accounts Statistics, annual GDP at constant prices (eSankhyiki API, indicator 5)
+  url: https://esankhyiki.mospi.gov.in/
+  module: pipelines/sources/mospi/nas_levels_fy.py
+licence: GODL
+downloadable: true
+fetch: auto
+frequency: A
+unit: inr_lakh_crore
+base_year: 2011-12
+seasonal_adjustment: none
+transforms:
+- level
+release:
+  calendar: mospi
+  rule: First Advance Estimates early January, Second Advance end-February, Provisional end-May; revisions
+    each year
+  lag_days: 120
+validation:
+  range:
+  - 50
+  - 600
+  revision_alert: 3
+pages:
+- page: analysis
+  section: labour-growth
+original: false
+discontinued: '2026-03-31'
+owner: ''
+verified_against:
+- url: https://www.mospi.gov.in/press-release
+  checked_on: '2026-12-06'
+  by: claude (build session)
+  result: 2023-24 FRE Rs 176.51 lakh crore and 2024-25 PE Rs 187.97 lakh crore match MoSPI's Provisional
+    Estimates press note of 30 May 2025.
+notes: Rs lakh crore. Latest estimate MoSPI published on the 2011-12 base for each year (stage in the
+  note). Superseded by the 2022-23 base; kept to link history (pipelines/build/labour_growth.py).

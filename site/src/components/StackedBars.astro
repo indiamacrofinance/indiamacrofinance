@@ -1,13 +1,15 @@
 ---
+import { canDownload } from "../lib/licence.js";
 // Stacked bars of components with an optional total line (e.g. contributions to CPI inflation).
 // Rows come from generated JSON; drawn client-side by src/scripts/charts.js.
 import { t } from "../lib/i18n.js";
-const { title, subtitle, rows, total = null, source, interval = "month", yLabel = null, legend = true } = Astro.props;
+const { title, subtitle, rows, total = null, source, interval = "month", yLabel = null, legend = true, ids = [] } = Astro.props;
+// ids: the registry series the data come from; a CSV button only if all may be shared.
 ---
 <figure class="chart">
   <p class="chart-title">{title}</p>
   {subtitle && <p class="chart-sub">{subtitle}</p>}
-  <div class="plot" data-chart={JSON.stringify({ kind: "stacked", rows, total, interval, yLabel: yLabel ?? undefined, legend })}></div>
+  <div class="plot" data-chart={JSON.stringify({ kind: "stacked", rows, total, interval, yLabel: yLabel ?? undefined, legend })} data-download={canDownload(ids) ? title : undefined}></div>
   <figcaption><span>{t("chart.source")}: {source}</span></figcaption>
 </figure>
 <script>

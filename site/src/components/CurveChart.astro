@@ -1,12 +1,14 @@
 ---
+import { canDownload } from "../lib/licence.js";
 // Yield curve: one line per date, x = tenor (log scale). Data from yield_curve.json (site_data.py).
 import { t } from "../lib/i18n.js";
-const { title, subtitle, curves, source } = Astro.props;
+const { title, subtitle, curves, source, ids = [] } = Astro.props;
+// ids: the registry series the data come from; a CSV button only if all may be shared.
 ---
 <figure class="chart">
   <p class="chart-title">{title}</p>
   {subtitle && <p class="chart-sub">{subtitle}</p>}
-  <div class="plot" data-chart={JSON.stringify({ kind: "curve", curves })}></div>
+  <div class="plot" data-chart={JSON.stringify({ kind: "curve", curves })} data-download={canDownload(ids) ? title : undefined}></div>
   <figcaption><span>{t("chart.source")}: {source}.</span></figcaption>
 </figure>
 <script>

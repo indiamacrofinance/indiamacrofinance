@@ -1,0 +1,19 @@
+# Choices behind the "Population, the labour force and growth" analysis
+# (pipelines/build/labour_growth.py, /analysis/labour-and-growth/). Change them here, not in code.
+
+# PLFS annual (usual status, 15+) is published for agricultural years (July-June) from 2017-18.
+# Each agricultural year is paired with the financial year that starts three months earlier
+# (2017-18 PLFS with 2017-18 GDP): nine of their twelve months overlap.
+plfs_first_year: "2017-07-01"
+
+# Population is a 1 July estimate. It is interpolated to the middle of the period it is paired
+# with: 1 January for a PLFS agricultural year (weight 0.5 on 1 July of each year), 1 October
+# for a financial year (0.75 on the year it starts, 0.25 on the next).
+weight_next_july_ay: 0.5
+weight_next_july_fy: 0.25
+
+# The longer view (demography and output per working-age person only, no PLFS) starts here.
+long_run_first_fy: "2012-04-01"
+
+# "Working age" for the decomposition is 15 and over, the age group PLFS reports for, so
+# participation and employment rates apply to the same people.

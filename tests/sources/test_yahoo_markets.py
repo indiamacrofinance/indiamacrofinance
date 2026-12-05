@@ -71,3 +71,56 @@ def test_weekend_bars_dropped_except_indian_indices():
         assert list(df[df.series_id == sid].period) == ["2026-11-13"], sid
     # Indian exchanges do trade on some weekends (Muhurat trading, Sun 8 Nov 2026).
     assert list(df[df.series_id == "nifty50_close"].period) == ["2026-11-13", "2026-11-14", "2026-11-15"]
+
+
+def test_futures_and_us_bars_provisional_until_new_york_midnight():
+    # Issues #65/#67/#68. Fri 4 Dec 2026 07:01 IST = Thu 3 Dec 20:31 in New York: Yahoo's
+    # 3 Dec bar is still live (it later moved 89.37 -> 92.94). It is stored (the morning email
+    # needs it) but marked provisional; 2 Dec is final.
+    rows = [["2026-12-02", 95.33], ["2026-12-03", 90.36], ["2026-12-04", 91.0]]
+    early = datetime(2026, 12, 4, 1, 31, tzinfo=timezone.utc)
+    df = SOURCE.parse([raw("BZ=F", rows, early), raw("DX-Y.NYB", rows, early)]).set_index("period")
+    assert "2026-12-04" not in df.index                       # today (IST): never
+    assert set(df.loc["2026-12-02", "note"]) == {"Yahoo Finance close"}
+    assert all("provisional" in n for n in df.loc["2026-12-03", "note"])
+    # 10:31 IST = 00:01 in New York: Yahoo had not always finalised the bar yet (26 Nov).
+    df = SOURCE.parse([raw("GC=F", rows, datetime(2026, 12, 4, 5, 1, tzinfo=timezone.utc))])
+    assert "provisional" in df.set_index("period").loc["2026-12-03", "note"]
+    # 12:31 IST = 02:01 in New York: final.
+    df = SOURCE.parse([raw("BZ=F", rows, datetime(2026, 12, 4, 7, 1, tzinfo=timezone.utc))])
+    assert df.set_index("period").loc["2026-12-03", "note"] == "Yahoo Finance close"
+
+
+def test_provisional_values_raise_no_revision_alert():
+    import pandas as pd
+    from pipelines.core.validate import revisions
+    old = pd.DataFrame({"period": ["2026-12-02", "2026-12-03"], "value": [92.57, 89.37],
+                        "note": ["Yahoo Finance close", "Yahoo Finance, provisional: New York session still open"]})
+    new = pd.DataFrame({"period": ["2026-12-02", "2026-12-03"], "value": [95.33, 92.94]})
+    assert list(revisions(old, new, 1.0).period) == ["2026-12-02"]     # a final value still alerts
+    assert len(revisions(old.drop(columns="note"), new, 1.0)) == 2    # no notes: as before
+
+
+def test_fx_ecb_outage_keeps_stored_days(monkeypatch):
+    # Issues #88/#106: on 4 Dec 2026 the ECB API returned 503. Days already stored keep their
+    # refereed value instead of flipping back to Yahoo's bad closes; new days are still added.
+    import pandas as pd
+    from pipelines.sources.yahoo import markets
+    monkeypatch.setattr(markets, "load_series", lambda sid, **kw: pd.DataFrame(
+        {"period": ["2026-11-04", "2026-12-03"], "value": [18140.0, 18396.0]}))
+    t = datetime(2026, 12, 4, 6, 1, tzinfo=timezone.utc)    # 11:31 IST
+    rows = [["2026-11-04", 17536.1], ["2026-12-03", 18396.0], ["2026-12-04", 18403.0]]
+    body = json.dumps({"ticker": "IDR=X", "period": "1mo", "rows": rows,
+                       "hourly_last": [], "ecb": None}).encode()
+    df = SOURCE.parse([Raw(body, "yfinance:IDR=X", t, "x", ".json")])
+    assert list(df.period) == ["2026-12-04"]        # today's live quote only
+    monkeypatch.setattr(markets, "load_series", lambda sid, **kw: pd.DataFrame({"period": []}))
+    df = SOURCE.parse([Raw(body, "yfinance:IDR=X", t, "x", ".json")])
+    assert list(df.period) == ["2026-11-04", "2026-12-03", "2026-12-04"]   # new days still flow
+
+
+def test_revisions_of_a_new_series_with_notes():
+    import pandas as pd
+    from pipelines.core.validate import revisions
+    empty = pd.DataFrame(columns=["period", "value", "note"]).astype({"value": float})
+    assert revisions(empty, pd.DataFrame({"period": ["2025-01-01"], "value": [1.0]}), 1.0).empty

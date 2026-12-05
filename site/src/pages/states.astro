@@ -35,20 +35,20 @@ const entities = [...new Set([...cpi.rows, ...ur.rows, ...gsdp.rows].map((r) => 
 
   <div class="grid2">
     <RankedBars title={`CPI inflation by state, ${period(cpi.ref_period, "M")}`} subtitle="% change on a year earlier, as published; dashed line = all India"
-      rows={bars(cpi, cpi.ref_period)} reference={cpiAllIndia} decimals={2} source="MoSPI, CPI (base 2024)." />
+      rows={bars(cpi, cpi.ref_period)} reference={cpiAllIndia} decimals={2} ids={[cpi.id, "cpi_headline_inflation"]} source="MoSPI, CPI (base 2024)." />
     <RankedBars title={`Unemployment rate by state, ${ur.ref_period.slice(0, 4)}`} subtitle="% of the labour force, 15+, usual status, calendar year; dashed line = all India"
-      rows={bars(ur, ur.ref_period)} reference={urAllIndia} source="MoSPI, PLFS annual report." />
+      rows={bars(ur, ur.ref_period)} reference={urAllIndia} ids={[ur.id, "plfs_ur_usual_cy"]} source="MoSPI, PLFS annual report." />
   </div>
   <RankedBars title={`Real GSDP growth by state, ${fyLabel(gsdp.ref_period)}`} subtitle="% change on the previous year, constant 2011-12 prices (latest year with at least twenty states reporting)"
-    rows={bars(gsdp, gsdp.ref_period)} source="MoSPI, state domestic product (base 2011-12)." />
+    rows={bars(gsdp, gsdp.ref_period)} ids={[gsdp.id]} source="MoSPI, state domestic product (base 2011-12)." />
   <p class="chart-sub">Small states and union territories have small survey samples, so their unemployment rates move a lot from year to year. State GDP is still on the 2011-12 base and is reported late by many states; the latest year shown is the most recent one with at least twenty states.</p>
 
   <h2 id="finances">State government finances</h2>
   <div class="grid2">
     <RankedBars title={`Fiscal deficit, ${fyLabel(fin)} (${stageOf(gfd, fin)})`} subtitle="Gross fiscal deficit, % of GSDP; minus = surplus"
-      rows={bars(gfd, fin)} decimals={1} source="RBI, Handbook of Statistics on Indian States; site calculation." />
+      rows={bars(gfd, fin)} decimals={1} ids={[gfd.id]} source="RBI, Handbook of Statistics on Indian States; site calculation." />
     <RankedBars title={`Outstanding liabilities, end-March ${Number(fin.slice(0, 4)) + 1}`} subtitle="% of GSDP"
-      rows={bars(debt, fin)} decimals={1} source="RBI, Handbook of Statistics on Indian States; site calculation." />
+      rows={bars(debt, fin)} decimals={1} ids={[debt.id]} source="RBI, Handbook of Statistics on Indian States; site calculation." />
   </div>
   <div class="scroll"><table class="data">
     <thead><tr><th>State / UT</th>{finYears.map((p) => <th>Fiscal deficit {fyLabel(p)}<br /><span class="chart-sub">{stageOf(gfd, p)}</span></th>)}

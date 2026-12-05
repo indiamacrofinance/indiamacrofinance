@@ -2,6 +2,13 @@
 import Base from "../layouts/Base.astro";
 import LineChart from "../components/LineChart.astro";
 import PeriodTable from "../components/PeriodTable.astro";
+import fs from "node:fs";
+import { num } from "../lib/format.js";
+// Population and labour-force counts: labour_growth.json (pipelines/build/labour_growth.py).
+const lg = JSON.parse(fs.readFileSync("src/data/generated/labour_growth.json", "utf8"));
+const lgOk = !lg.error;
+const ly = lgOk ? lg.years.at(-1) : null;
+const fy = lgOk ? lg.years[0] : null;
 ---
 <Base current="jobs" title="Jobs">
   <h1>Jobs</h1>
@@ -38,6 +45,20 @@ import PeriodTable from "../components/PeriodTable.astro";
   <LineChart title="EPFO net payroll additions" subtitle="Lakh members a month: new subscribers, minus exits, plus those who rejoined"
     lines={[{ id: "epfo_net_payroll", label: "Net payroll" }]} reference={{ target: 0 }} years={6} />
   <p class="chart-sub">This counts people joining the Employees' Provident Fund, which covers formal jobs. A rise can mean new jobs or existing jobs being brought into the scheme, so it is not a count of total employment. Figures are provisional and revised for months afterwards; each month shows the newest report that prints it. <b>EPFO has posted no payroll report since September 2025</b> (covering up to July 2025), so this series is not current. Source: EPFO, Net Payroll Data.</p>
+
+  <h2 id="population">Population and the labour force</h2>
+  <div class="grid2">
+    <LineChart title="Population of India" subtitle="Million persons, mid-year estimates, by age"
+      lines={[{ id: "pop_15_64", label: "Aged 15–64" }, { id: "pop_0_14", label: "Aged 0–14" }, { id: "pop_65plus", label: "Aged 65+" }]} years={65} />
+    <LineChart title="Total population" subtitle="Million persons, mid-year estimates (UN World Population Prospects)"
+      lines={[{ id: "pop_total", label: "Population" }]} years={65} />
+  </div>
+  <PeriodTable heading="Million persons, 1 July" n={6} freq="A" rows={[
+    { id: "pop_total", label: "Population" }, { id: "pop_0_14", label: "Aged 0–14", indent: true },
+    { id: "pop_15_64", label: "Aged 15–64", indent: true }, { id: "pop_65plus", label: "Aged 65+", indent: true },
+  ]} />
+  {lgOk && <p class="chart-sub">Applying PLFS's rates to these estimates, India's labour force (people aged 15+ working or seeking work, usual status) was about {num(ly.labour_force, 0)} million in {ly.label}, up from {num(fy.labour_force, 0)} million in {fy.label}, and {num(ly.employed, 0)} million people were employed. How much of GDP growth this explains: <a href="/analysis/labour-and-growth/">Population, the labour force and growth</a>.</p>}
+  <p class="chart-sub">India has had no census since 2011: these are the UN Population Division's estimates (World Population Prospects, via the World Bank), which MoSPI does not use for its own per-capita figures.</p>
 
   <h2 id="concepts">Concepts</h2>
   <p><b>Current weekly status (CWS)</b> classifies a person by what they did in the 7 days before the survey: employed if they worked at least one hour on any day, unemployed if they sought or were available for work but did not work. It responds faster to changes than the annual <b>usual status</b> measure (activity over the past 365 days), and gives a higher unemployment rate, so the two should not be compared directly. <b>LFPR</b> is the share of the population in the labour force; <b>WPR</b> is the share employed.</p>

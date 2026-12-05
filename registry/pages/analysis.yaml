@@ -22,3 +22,8 @@ sections:
     series: [bop_bpm5_banking_capital, bop_bpm5_current_account, bop_bpm5_capital_account, rbi_fx_net_purchase,
              rbi_fx_purchases, rbi_fx_sales, rbi_fx_forward_book, bop_bpm5_bank_assets, bop_bpm5_nri_deposits,
              bop_bpm5_errors_omissions, bop_bpm5_reserves_change]
+  - id: labour-growth
+    kind: stacked
+    note: "/analysis/labour-and-growth/ (pipelines/build/labour_growth.py -> labour_growth.json)"
+    series: [pop_total, pop_0_14, pop_15_64, pop_65plus, plfs_lfpr_usual_ay, plfs_lfpr_female_usual_ay, plfs_ur_usual_ay,
+             gdp_real_level_fy, gdp_real_level_fy_2011base]
