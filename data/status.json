@@ -28,24 +28,24 @@
     "last_period": "2026-10-01"
   },
   "auto_2w_sales": {
-    "last_attempt": "2026-12-05T16:34:01+00:00",
-    "last_success": "2026-11-28T14:03:17+00:00",
-    "stale": true,
-    "last_error": "RuntimeError: GET https://www.siam.in/news-&-updates/press-releases failed: timed out",
+    "last_attempt": "2026-12-05T20:06:27+00:00",
+    "last_success": "2026-12-05T20:06:27+00:00",
+    "stale": false,
+    "last_error": null,
     "last_period": "2026-10-01"
   },
   "auto_3w_sales": {
-    "last_attempt": "2026-12-05T16:34:01+00:00",
-    "last_success": "2026-11-28T14:03:17+00:00",
-    "stale": true,
-    "last_error": "RuntimeError: GET https://www.siam.in/news-&-updates/press-releases failed: timed out",
+    "last_attempt": "2026-12-05T20:06:27+00:00",
+    "last_success": "2026-12-05T20:06:27+00:00",
+    "stale": false,
+    "last_error": null,
     "last_period": "2026-10-01"
   },
   "auto_pv_sales": {
-    "last_attempt": "2026-12-05T16:34:01+00:00",
-    "last_success": "2026-11-28T14:03:17+00:00",
-    "stale": true,
-    "last_error": "RuntimeError: GET https://www.siam.in/news-&-updates/press-releases failed: timed out",
+    "last_attempt": "2026-12-05T20:06:27+00:00",
+    "last_success": "2026-12-05T20:06:27+00:00",
+    "stale": false,
+    "last_error": null,
     "last_period": "2026-10-01"
   },
   "bop_bpm5_bank_assets": {
