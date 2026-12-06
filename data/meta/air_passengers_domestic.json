@@ -17,7 +17,7 @@
   "last_period": "2026-10-01",
   "last_value": 26.95,
   "observations": 20,
-  "updated_at": "2026-12-06T07:39:00+00:00",
+  "updated_at": "2026-12-06T16:39:17+00:00",
   "fetched_from": [
     "https://www.aai.aero/sites/default/files/traffic-news/TRApr2k26.pdf",
     "https://www.aai.aero/sites/default/files/traffic-news/TRAug2k26.pdf",
@@ -31,15 +31,15 @@
     "https://www.aai.aero/sites/default/files/traffic-news/TRjul2k26.pdf"
   ],
   "raw_files": [
-    "data/raw/aai_traffic/20261206T073820-6bf84cab69.pdf",
-    "data/raw/aai_traffic/20261206T073825-2467bef0ee.pdf",
-    "data/raw/aai_traffic/20261206T073830-d0d8b07d19.pdf",
-    "data/raw/aai_traffic/20261206T073833-84ff72bd2d.pdf",
-    "data/raw/aai_traffic/20261206T073837-ad09b7711b.pdf",
-    "data/raw/aai_traffic/20261206T073843-bd60aa9d1e.pdf",
-    "data/raw/aai_traffic/20261206T073846-c073c40b27.pdf",
-    "data/raw/aai_traffic/20261206T073849-959dc4b4e9.pdf",
-    "data/raw/aai_traffic/20261206T073854-0d1fc670a4.pdf",
-    "data/raw/aai_traffic/20261206T073858-4f01cc9dee.pdf"
+    "data/raw/aai_traffic/20261206T163833-6bf84cab69.pdf",
+    "data/raw/aai_traffic/20261206T163842-2467bef0ee.pdf",
+    "data/raw/aai_traffic/20261206T163847-d0d8b07d19.pdf",
+    "data/raw/aai_traffic/20261206T163850-84ff72bd2d.pdf",
+    "data/raw/aai_traffic/20261206T163854-ad09b7711b.pdf",
+    "data/raw/aai_traffic/20261206T163858-bd60aa9d1e.pdf",
+    "data/raw/aai_traffic/20261206T163902-c073c40b27.pdf",
+    "data/raw/aai_traffic/20261206T163905-959dc4b4e9.pdf",
+    "data/raw/aai_traffic/20261206T163908-0d1fc670a4.pdf",
+    "data/raw/aai_traffic/20261206T163915-4f01cc9dee.pdf"
   ]
 }
