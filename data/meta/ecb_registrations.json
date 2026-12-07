@@ -14,18 +14,18 @@
   "licence": "unverified",
   "downloadable": false,
   "first_period": "2024-04-01",
-  "last_period": "2026-09-01",
-  "last_value": 7.045,
-  "observations": 30,
-  "updated_at": "2026-12-05T21:16:53+00:00",
+  "last_period": "2026-10-01",
+  "last_value": 2.841,
+  "observations": 31,
+  "updated_at": "2026-12-07T13:07:50+00:00",
   "fetched_from": [
-    "https://www.rbi.org.in/Scripts/ECBUserView.aspx?Id=274",
     "https://www.rbi.org.in/Scripts/ECBUserView.aspx?Id=275",
-    "https://www.rbi.org.in/Scripts/ECBUserView.aspx?Id=276"
+    "https://www.rbi.org.in/Scripts/ECBUserView.aspx?Id=276",
+    "https://www.rbi.org.in/Scripts/ECBUserView.aspx?Id=277"
   ],
   "raw_files": [
-    "data/raw/rbi_ecb/20261205T211648-2ab426f221.html",
-    "data/raw/rbi_ecb/20261205T211650-808d8ce52c.html",
-    "data/raw/rbi_ecb/20261205T211652-c7485138a6.html"
+    "data/raw/rbi_ecb/20261207T130745-f59d79ffec.html",
+    "data/raw/rbi_ecb/20261207T130747-81530da171.html",
+    "data/raw/rbi_ecb/20261207T130750-3f4ec1de17.html"
   ]
 }
