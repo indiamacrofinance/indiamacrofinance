@@ -17,13 +17,13 @@
   "last_period": "2026-10-01",
   "last_value": 40.7473,
   "observations": 100,
-  "updated_at": "2026-12-07T07:38:12+00:00",
+  "updated_at": "2026-12-07T14:02:30+00:00",
   "fetched_from": [
     "https://tutorial.gst.gov.in/offlineutilities/gst_statistics/ewb-data-2025-26.xlsx",
     "https://tutorial.gst.gov.in/offlineutilities/gst_statistics/ewb-data-2026-27.xlsx"
   ],
   "raw_files": [
-    "data/raw/gst_ewaybills/20261207T073811-0071a702c0.xlsx",
-    "data/raw/gst_ewaybills/20261207T073812-dc9e83c8e4.xlsx"
+    "data/raw/gst_ewaybills/20261207T140228-0071a702c0.xlsx",
+    "data/raw/gst_ewaybills/20261207T140230-dc9e83c8e4.xlsx"
   ]
 }

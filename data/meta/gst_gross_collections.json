@@ -17,11 +17,11 @@
   "last_period": "2026-10-01",
   "last_value": 2.3129,
   "observations": 30,
-  "updated_at": "2026-12-07T07:31:22+00:00",
+  "updated_at": "2026-12-07T14:01:25+00:00",
   "fetched_from": [
     "https://tutorial.gst.gov.in/offlineutilities/gst_statistics/Gross_Net_Tax_collection.xlsx"
   ],
   "raw_files": [
-    "data/raw/gst_collections/20261207T073121-e1dade27d4.xlsx"
+    "data/raw/gst_collections/20261207T140125-e1dade27d4.xlsx"
   ]
 }
