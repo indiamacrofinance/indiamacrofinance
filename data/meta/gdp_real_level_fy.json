@@ -17,15 +17,15 @@
   "last_period": "2025-04-01",
   "last_value": 324.701,
   "observations": 4,
-  "updated_at": "2026-12-08T14:36:31+00:00",
+  "updated_at": "2026-12-08T22:35:25+00:00",
   "fetched_from": [
     "https://api.mospi.gov.in/api/nas/getNASData?indicator_code=5&frequency_code=Annually&base_year=2011-12&limit=100&page=1&Format=JSON",
     "https://api.mospi.gov.in/api/nas/getNASData?indicator_code=5&frequency_code=Annually&base_year=2011-12&limit=100&page=2&Format=JSON",
     "https://api.mospi.gov.in/api/nas/getNASData?indicator_code=5&frequency_code=Annually&base_year=2022-23&limit=100&page=1&Format=JSON"
   ],
   "raw_files": [
-    "data/raw/mospi_nas_levels_fy/20261208T143626-03818ec9dc.json",
-    "data/raw/mospi_nas_levels_fy/20261208T143629-f90bf6b541.json",
-    "data/raw/mospi_nas_levels_fy/20261208T143631-3d54810fa8.json"
+    "data/raw/mospi_nas_levels_fy/20261208T223520-03818ec9dc.json",
+    "data/raw/mospi_nas_levels_fy/20261208T223522-f90bf6b541.json",
+    "data/raw/mospi_nas_levels_fy/20261208T223525-3d54810fa8.json"
   ]
 }
