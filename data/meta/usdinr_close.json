@@ -15,9 +15,9 @@
   "downloadable": false,
   "first_period": "2016-11-02",
   "last_period": "2026-12-08",
-  "last_value": 92.5325,
+  "last_value": 92.5075,
   "observations": 2627,
-  "updated_at": "2026-12-08T05:01:36+00:00",
+  "updated_at": "2026-12-08T06:01:33+00:00",
   "fetched_from": [
     "yfinance:BZ=F?period=1mo",
     "yfinance:CNY=X?period=1mo",
@@ -33,17 +33,17 @@
     "yfinance:^VIX?period=1mo"
   ],
   "raw_files": [
-    "data/raw/yahoo_markets/20261208T050056-3444fbdc7c.json",
-    "data/raw/yahoo_markets/20261208T050056-cf21738c73.json",
-    "data/raw/yahoo_markets/20261208T050056-caac02cde7.json",
-    "data/raw/yahoo_markets/20261208T050056-953eea3815.json",
-    "data/raw/yahoo_markets/20261208T050056-147b97420d.json",
-    "data/raw/yahoo_markets/20261208T050104-73ec34cd87.json",
-    "data/raw/yahoo_markets/20261208T050112-39573fdcdf.json",
-    "data/raw/yahoo_markets/20261208T050120-f63254c0f0.json",
-    "data/raw/yahoo_markets/20261208T050135-20ac61f79b.json",
-    "data/raw/yahoo_markets/20261208T050135-32bf96cc1d.json",
-    "data/raw/yahoo_markets/20261208T050135-a04a1e4bdb.json",
-    "data/raw/yahoo_markets/20261208T050136-7ef6beab84.json"
+    "data/raw/yahoo_markets/20261208T060058-752c7c8a91.json",
+    "data/raw/yahoo_markets/20261208T060059-cbeea24482.json",
+    "data/raw/yahoo_markets/20261208T060059-d5ed6adcb8.json",
+    "data/raw/yahoo_markets/20261208T060059-2a29c4f348.json",
+    "data/raw/yahoo_markets/20261208T060059-7378ed7b0e.json",
+    "data/raw/yahoo_markets/20261208T060107-faa7ee20ad.json",
+    "data/raw/yahoo_markets/20261208T060115-e588114128.json",
+    "data/raw/yahoo_markets/20261208T060124-ffbbca9582.json",
+    "data/raw/yahoo_markets/20261208T060133-e2d8c6ea45.json",
+    "data/raw/yahoo_markets/20261208T060133-c69a97bfdc.json",
+    "data/raw/yahoo_markets/20261208T060133-a04a1e4bdb.json",
+    "data/raw/yahoo_markets/20261208T060133-7ef6beab84.json"
   ]
 }
