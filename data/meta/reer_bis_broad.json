@@ -17,11 +17,11 @@
   "last_period": "2026-10-01",
   "last_value": 91.28,
   "observations": 262,
-  "updated_at": "2026-12-07T14:03:26+00:00",
+  "updated_at": "2026-12-08T07:33:24+00:00",
   "fetched_from": [
     "https://stats.bis.org/api/v1/data/WS_EER/M.R+N.B.IN/all?format=csv&startPeriod=2005-01"
   ],
   "raw_files": [
-    "data/raw/bis_eer/20261207T140326-c6efcfa3f1.csv"
+    "data/raw/bis_eer/20261208T073324-c6efcfa3f1.csv"
   ]
 }
