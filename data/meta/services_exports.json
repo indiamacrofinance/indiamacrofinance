@@ -17,7 +17,7 @@
   "last_period": "2026-09-01",
   "last_value": 39.305,
   "observations": 15,
-  "updated_at": "2026-12-09T00:03:19+00:00",
+  "updated_at": "2026-12-09T13:07:29+00:00",
   "fetched_from": [
     "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=62307",
     "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=62470",
@@ -31,15 +31,15 @@
     "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64082"
   ],
   "raw_files": [
-    "data/raw/rbi_services_trade/20261209T000259-6a276d60cb.html",
-    "data/raw/rbi_services_trade/20261209T000301-66ff20520b.html",
-    "data/raw/rbi_services_trade/20261209T000303-ea4866fb94.html",
-    "data/raw/rbi_services_trade/20261209T000306-d46f07165d.html",
-    "data/raw/rbi_services_trade/20261209T000308-d4d27bb069.html",
-    "data/raw/rbi_services_trade/20261209T000311-6e0ec70461.html",
-    "data/raw/rbi_services_trade/20261209T000313-c3ee66bcc8.html",
-    "data/raw/rbi_services_trade/20261209T000315-d9a00206dc.html",
-    "data/raw/rbi_services_trade/20261209T000317-407e50c9d9.html",
-    "data/raw/rbi_services_trade/20261209T000319-67e56f83f3.html"
+    "data/raw/rbi_services_trade/20261209T130709-efd7fc50a6.html",
+    "data/raw/rbi_services_trade/20261209T130711-8574979c0d.html",
+    "data/raw/rbi_services_trade/20261209T130713-27053d1fcf.html",
+    "data/raw/rbi_services_trade/20261209T130716-876101b20a.html",
+    "data/raw/rbi_services_trade/20261209T130718-10f03852eb.html",
+    "data/raw/rbi_services_trade/20261209T130720-a9a067b055.html",
+    "data/raw/rbi_services_trade/20261209T130722-2a9826485e.html",
+    "data/raw/rbi_services_trade/20261209T130725-343fe7ddb0.html",
+    "data/raw/rbi_services_trade/20261209T130727-c34b7608ce.html",
+    "data/raw/rbi_services_trade/20261209T130729-748f510e2f.html"
   ]
 }

@@ -13,11 +13,11 @@
   },
   "licence": "unverified",
   "downloadable": false,
-  "first_period": "2018-10-26",
+  "first_period": "2018-08-17",
   "last_period": "2026-11-15",
   "last_value": 82.4,
-  "observations": 201,
-  "updated_at": "2026-12-09T00:05:14+00:00",
+  "observations": 206,
+  "updated_at": "2026-12-09T13:09:31+00:00",
   "fetched_from": [
     "derived: derived_credit_deposit"
   ],
