@@ -14,18 +14,18 @@
   "licence": "unverified",
   "downloadable": false,
   "first_period": "2019-04-01",
-  "last_period": "2026-10-01",
-  "last_value": 32993.64,
-  "observations": 91,
-  "updated_at": "2026-12-08T14:03:47+00:00",
+  "last_period": "2026-11-01",
+  "last_value": 6929.26,
+  "observations": 92,
+  "updated_at": "2026-12-10T07:33:49+00:00",
   "fetched_from": [
-    "https://portal.amfiindia.com/spages/amaug2026repo.xls",
+    "https://portal.amfiindia.com/spages/amnov2026repo.xls",
     "https://portal.amfiindia.com/spages/amoct2026repo.xls",
     "https://portal.amfiindia.com/spages/amsep2026repo.xls"
   ],
   "raw_files": [
-    "data/raw/amfi_monthly/20261208T140340-de3efc47d8.xls",
-    "data/raw/amfi_monthly/20261208T140344-b1daaaf1a8.xls",
-    "data/raw/amfi_monthly/20261208T140347-70f3aa61da.xls"
+    "data/raw/amfi_monthly/20261210T073343-b9949f2331.xls",
+    "data/raw/amfi_monthly/20261210T073346-de3efc47d8.xls",
+    "data/raw/amfi_monthly/20261210T073349-b1daaaf1a8.xls"
   ]
 }
