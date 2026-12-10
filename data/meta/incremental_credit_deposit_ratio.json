@@ -16,8 +16,8 @@
   "first_period": "2017-09-29",
   "last_period": "2026-11-15",
   "last_value": 94.6,
-  "observations": 209,
-  "updated_at": "2026-12-09T13:09:31+00:00",
+  "observations": 214,
+  "updated_at": "2026-12-10T04:06:41+00:00",
   "fetched_from": [
     "derived: derived_credit_deposit"
   ],
