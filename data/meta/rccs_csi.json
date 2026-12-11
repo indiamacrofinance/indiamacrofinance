@@ -17,7 +17,7 @@
   "last_period": "2026-11-01",
   "last_value": 91.6,
   "observations": 7,
-  "updated_at": "2026-12-11T06:34:15+00:00",
+  "updated_at": "2026-12-11T13:08:34+00:00",
   "fetched_from": [
     "https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/RCCS04122026_ENEA9C37592FD84129A770EB277E1B4B6E.PDF#RCCS#2026-12-01",
     "https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/RCCS071020264B428D82C1C242AC8CBD903EA4EC0838.PDF#RCCS#2026-10-01",
@@ -26,10 +26,10 @@
     "https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/UCCS07102026_EE923A054EEC146889D904D07F2DB5B43.PDF#UCCS#2026-10-01"
   ],
   "raw_files": [
-    "data/raw/rbi_surveys/20261211T063338-bb22376081.pdf",
-    "data/raw/rbi_surveys/20261211T063341-f3aafa80e7.pdf",
-    "data/raw/rbi_surveys/20261211T063407-b7efa92049.pdf",
-    "data/raw/rbi_surveys/20261211T063409-c155fe8723.pdf",
-    "data/raw/rbi_surveys/20261211T063412-b35e9177fc.pdf"
+    "data/raw/rbi_surveys/20261211T130759-bb22376081.pdf",
+    "data/raw/rbi_surveys/20261211T130802-f3aafa80e7.pdf",
+    "data/raw/rbi_surveys/20261211T130826-b7efa92049.pdf",
+    "data/raw/rbi_surveys/20261211T130829-c155fe8723.pdf",
+    "data/raw/rbi_surveys/20261211T130831-b35e9177fc.pdf"
   ]
 }
