@@ -14,14 +14,14 @@
   "licence": "unverified",
   "downloadable": false,
   "first_period": "2026-10-30",
-  "last_period": "2026-12-10",
-  "last_value": 67.47,
-  "observations": 28,
-  "updated_at": "2026-12-11T11:01:33+00:00",
+  "last_period": "2026-12-11",
+  "last_value": 39.29,
+  "observations": 29,
+  "updated_at": "2026-12-11T12:01:31+00:00",
   "fetched_from": [
     "https://www.fpi.nsdl.co.in/web/Reports/Latest.aspx"
   ],
   "raw_files": [
-    "data/raw/nsdl_fpi_daily/20261211T110133-97869ec723.html"
+    "data/raw/nsdl_fpi_daily/20261211T120131-aafc147bc9.html"
   ]
 }
