@@ -17,7 +17,7 @@
   "last_period": "2026-07-01",
   "last_value": 11.8,
   "observations": 58,
-  "updated_at": "2026-12-11T14:36:24+00:00",
+  "updated_at": "2026-12-12T04:28:12+00:00",
   "fetched_from": [
     "https://api.mospi.gov.in/api/nas/getNASData?series=Current&frequency_code=Quarterly&base_year=2011-12&indicator_code=21&limit=100&page=1&Format=JSON",
     "https://api.mospi.gov.in/api/nas/getNASData?series=Current&frequency_code=Quarterly&base_year=2011-12&indicator_code=21&limit=100&page=2&Format=JSON",
@@ -37,21 +37,21 @@
     "https://api.mospi.gov.in/api/nas/getNASData?series=Current&frequency_code=Quarterly&base_year=2022-23&indicator_code=9&limit=100&page=1&Format=JSON"
   ],
   "raw_files": [
-    "data/raw/mospi_nas/20261211T143545-415f8f0d28.json",
-    "data/raw/mospi_nas/20261211T143548-4f9c0390fc.json",
-    "data/raw/mospi_nas/20261211T143550-ee027d9998.json",
-    "data/raw/mospi_nas/20261211T143553-a2d99ddf6e.json",
-    "data/raw/mospi_nas/20261211T143556-11d19e4c63.json",
-    "data/raw/mospi_nas/20261211T143559-53a72f23b0.json",
-    "data/raw/mospi_nas/20261211T143602-0b0c938171.json",
-    "data/raw/mospi_nas/20261211T143605-3da1826e8a.json",
-    "data/raw/mospi_nas/20261211T143608-7f00d75f6b.json",
-    "data/raw/mospi_nas/20261211T143610-bc46b4f398.json",
-    "data/raw/mospi_nas/20261211T143612-30fb5ad68e.json",
-    "data/raw/mospi_nas/20261211T143614-86758b7531.json",
-    "data/raw/mospi_nas/20261211T143617-d1adc85752.json",
-    "data/raw/mospi_nas/20261211T143619-e873088e7b.json",
-    "data/raw/mospi_nas/20261211T143621-06a11e76d1.json",
-    "data/raw/mospi_nas/20261211T143624-074fb89391.json"
+    "data/raw/mospi_nas/20261212T042733-415f8f0d28.json",
+    "data/raw/mospi_nas/20261212T042736-4f9c0390fc.json",
+    "data/raw/mospi_nas/20261212T042739-ee027d9998.json",
+    "data/raw/mospi_nas/20261212T042741-a2d99ddf6e.json",
+    "data/raw/mospi_nas/20261212T042744-11d19e4c63.json",
+    "data/raw/mospi_nas/20261212T042747-53a72f23b0.json",
+    "data/raw/mospi_nas/20261212T042750-0b0c938171.json",
+    "data/raw/mospi_nas/20261212T042753-3da1826e8a.json",
+    "data/raw/mospi_nas/20261212T042756-7f00d75f6b.json",
+    "data/raw/mospi_nas/20261212T042758-bc46b4f398.json",
+    "data/raw/mospi_nas/20261212T042800-30fb5ad68e.json",
+    "data/raw/mospi_nas/20261212T042803-86758b7531.json",
+    "data/raw/mospi_nas/20261212T042805-d1adc85752.json",
+    "data/raw/mospi_nas/20261212T042807-e873088e7b.json",
+    "data/raw/mospi_nas/20261212T042810-06a11e76d1.json",
+    "data/raw/mospi_nas/20261212T042812-074fb89391.json"
   ]
 }
