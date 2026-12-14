@@ -247,7 +247,10 @@ def parse_outstanding(df: pd.DataFrame, wanted: dict[str, tuple[str | None, str]
         raise ValueError(f"no 'Outstanding as on' date in {cell!r}")
     rows = []
     for _, r in df.loc[date_row + 1:].iterrows():
-        text = label(r)
+        # The row's label is its first text cell. Older files print negative numbers as text
+        # ("–1,615.2"), so joining every text cell gave "M3 –1,615.2 –1.3 ..." and missed the
+        # M3 row whenever a variation was negative (32 fortnights of 2017-2020 lost).
+        text = next((v.strip() for v in r if isinstance(v, str)), "")
         for key, (level_id, growth_id) in wanted.items():
             if text == key or text.startswith(key + " ") and key[0].isdigit():
                 nums = numbers(r)

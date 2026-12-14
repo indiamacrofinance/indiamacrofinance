@@ -31,8 +31,16 @@ pages:
 original: false
 discontinued: null
 owner: ''
-verified_against: []
-notes: '% change on a year earlier as RBI publishes it (Statement 1), for the last
-  reporting day of the month. Includes the effect of a non-bank merging into a bank
-  where RBI notes it. Each release also gives the rate a year earlier; the newest
-  release wins.'
+verified_against:
+- url: https://rbidocs.rbi.org.in/rdocs/content/docs/SIBC30112026EN.xlsx
+  checked_on: '2026-12-14'
+  by: claude (fix session)
+  result: Statement 1 row 4.7 gives Rs 661,866 cr on 1 Nov 2024 and Rs 735,763 cr on 31 Oct 2025,
+    y/y 11.16%, matching the stored values. The release has no footnote on the restatement
+    (issues #86, #87).
+notes: >-
+  % change on a year earlier as RBI publishes it (Statement 1), for the last reporting day of
+  the month. Includes the effect of a non-bank merging into a bank where RBI notes it. Each
+  release also gives the rate a year earlier; the newest release wins. From the release of 30
+  Oct 2026, RBI restates vehicle loans upward for earlier dates without a footnote; growth
+  rates are unaffected, as each compares two levels from the same release.

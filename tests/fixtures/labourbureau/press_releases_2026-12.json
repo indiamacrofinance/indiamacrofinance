@@ -1,0 +1,116 @@
+{
+ "success": true,
+ "statusCode": 200,
+ "message": "Content fetched successfully.",
+ "data": {
+  "items": [
+   {
+    "id": "1931f17c-758b-4dfb-9413-bee52ced3c4f",
+    "slug": "press-note-cpi-al-rl-for-october-2026-base-year-2019-100",
+    "contentType": "document",
+    "category": "Press Release",
+    "title": "Press Note CPI- AL/RL for October 2026 (BASE YEAR: 2019=100)",
+    "summary": null,
+    "fields": {
+     "scheme": "cpi-al-rl",
+     "mediaUuid": "ce23965d-71bf-499e-a1aa-ad065228eb84",
+     "fileSize": 430971,
+     "fileSizeLabel": "421 KB",
+     "downloadCount": 138,
+     "mimeType": "application/pdf",
+     "fileName": "English-Press-Release-for-CPI---AL-RL-Base-2019-100-October (2).pdf"
+    },
+    "seo": {},
+    "publishedAt": 1796716303,
+    "lastUpdatedAt": 1796716303,
+    "isFeatured": false
+   },
+   {
+    "id": "96631514-a3b5-49eb-8256-d13227422815",
+    "slug": "press-note-cpi-iw-for-october-2026-base-year-2016-100",
+    "contentType": "document",
+    "category": "Press Release",
+    "title": "Press Note CPI- IW for October 2026 (BASE YEAR: 2016=100)",
+    "summary": null,
+    "fields": {
+     "scheme": "cpi-iw",
+     "mediaUuid": "13bc4c99-0947-4252-bbe1-4b90c77cf4ff",
+     "fileSize": 621414,
+     "fileSizeLabel": "607 KB",
+     "downloadCount": 348,
+     "mimeType": "application/pdf",
+     "fileName": "Press-Release-CPI-IW-Oct2026 (2).pdf"
+    },
+    "seo": {},
+    "publishedAt": 1796716215,
+    "lastUpdatedAt": 1796716215,
+    "isFeatured": false
+   },
+   {
+    "id": "e284b630-3ad0-4126-abf0-af7a617ed92b",
+    "slug": "detailed-note-revision-of-base-year-of-consumer-price-index-for-agricultural-labourers-rural-labourers",
+    "contentType": "document",
+    "category": "Press Release",
+    "title": "Detailed Note Revision of Base Year of Consumer Price Index for Agricultural Labourers & Rural Labourers",
+    "summary": null,
+    "fields": {
+     "scheme": "cpi-al-rl",
+     "mediaUuid": "5537e890-8ac7-4904-aa85-c19dd62df6db",
+     "fileSize": 956111,
+     "fileSizeLabel": "934 KB",
+     "downloadCount": 371,
+     "mimeType": "application/pdf",
+     "fileName": "Detailed-Note-for-CPI---AL--RL-Base-2019-100-July-25pdf-6ca95dbdad61e03ca919d7862d859b4d.pdf"
+    },
+    "seo": {},
+    "publishedAt": 1791531054,
+    "lastUpdatedAt": 1791531054,
+    "isFeatured": false
+   },
+   {
+    "id": "90529519-1e6c-413a-9e65-afc4df01cc30",
+    "slug": "linking-factor-monthly-index-letter-of-cpi-iw-new-series-on-base-2016-100-sep-2020",
+    "contentType": "document",
+    "category": "Press Release",
+    "title": "Linking Factor & Monthly Index Letter of CPI-IW New Series on Base 2016=100 [Sep-2020]",
+    "summary": null,
+    "fields": {
+     "scheme": "cpi-iw",
+     "mediaUuid": "cee79179-e4e1-4841-806f-eb5dc73e5823",
+     "fileSize": 575892,
+     "fileSizeLabel": "562 KB",
+     "downloadCount": 522,
+     "mimeType": "application/pdf",
+     "fileName": "MIL_CPI_IW_SEP_2020_EH.pdf"
+    },
+    "seo": {},
+    "publishedAt": 1791531030,
+    "lastUpdatedAt": 1791531030,
+    "isFeatured": false
+   }
+  ],
+  "categories": [
+   "Act and Policy",
+   "All India Survey",
+   "Base Updation",
+   "Citizen Charter",
+   "Labour Statistics Act",
+   "Parliament Question",
+   "Press Release",
+   "Publication",
+   "Quarterly RTI Return",
+   "Recruitment",
+   "RTI Manual",
+   "Socio-Economic Survey",
+   "Suo-Moto Disclosure",
+   "Third Party Evaluation",
+   "Wage Rate Index",
+   "What's New"
+  ],
+  "total": 4,
+  "page": 0,
+  "size": 100,
+  "lang": "en"
+ },
+ "serverTime": 1797244529
+}
