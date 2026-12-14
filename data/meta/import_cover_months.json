@@ -14,10 +14,10 @@
   "licence": "unverified",
   "downloadable": false,
   "first_period": "2025-02-01",
-  "last_period": "2026-10-01",
-  "last_value": 10.1,
-  "observations": 21,
-  "updated_at": "2026-12-14T07:34:25+00:00",
+  "last_period": "2026-11-01",
+  "last_value": 9.6,
+  "observations": 22,
+  "updated_at": "2026-12-14T14:04:25+00:00",
   "fetched_from": [
     "derived: derived_import_cover"
   ],
