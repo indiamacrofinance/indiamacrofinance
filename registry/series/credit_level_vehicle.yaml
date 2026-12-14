@@ -31,6 +31,18 @@ pages:
 original: false
 discontinued: null
 owner: ''
-verified_against: []
-notes: Rs lakh crore outstanding, RBI Statement 1 row '4.7. Vehicle Loans'; the month,
-  a year earlier and two years earlier from each release (newest release wins).
+verified_against:
+- url: https://rbidocs.rbi.org.in/rdocs/content/docs/SIBC30112026EN.xlsx
+  checked_on: '2026-12-14'
+  by: claude (fix session)
+  result: Statement 1 row 4.7 gives Rs 661,866 cr on 1 Nov 2024 and Rs 735,763 cr on 31 Oct 2025,
+    y/y 11.16%, matching the stored values. The release has no footnote on the restatement
+    (issues #86, #87).
+notes: >-
+  Rs lakh crore outstanding, RBI Statement 1 row '4.7. Vehicle Loans'; the month, a year earlier
+  and two years earlier from each release (newest release wins). Break in the series: from the
+  release of 30 Oct 2026, RBI restates vehicle loans upward for earlier dates (31 Mar 2026: 7.72
+  lakh crore, against 7.39 in earlier releases) without a footnote. Sep and Oct of 2024 and 2025
+  come from the new releases, the months around them from older ones, so month-to-month moves
+  into and out of those months are not comparable. Year-on-year comparisons are, as each pair
+  comes from one release.
