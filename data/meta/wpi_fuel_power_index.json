@@ -14,14 +14,14 @@
   "licence": "GODL",
   "downloadable": true,
   "first_period": "2023-04-01",
-  "last_period": "2026-10-01",
-  "last_value": 115.7,
-  "observations": 43,
-  "updated_at": "2026-12-13T23:00:57+00:00",
+  "last_period": "2026-11-01",
+  "last_value": 116.0,
+  "observations": 44,
+  "updated_at": "2026-12-14T07:31:55+00:00",
   "fetched_from": [
-    "https://eaindustry.nic.in/indx_download_2223/wpi_monthly_index_202611.xlsx"
+    "https://eaindustry.nic.in/indx_download_2223/wpi_monthly_index_202612.xlsx"
   ],
   "raw_files": [
-    "data/raw/oea_wpi/20261213T230057-f2db7a0684.xlsx"
+    "data/raw/oea_wpi/20261214T073155-afe2fd14b4.xlsx"
   ]
 }
