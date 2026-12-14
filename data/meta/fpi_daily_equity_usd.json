@@ -17,11 +17,11 @@
   "last_period": "2026-12-11",
   "last_value": 753.6,
   "observations": 29,
-  "updated_at": "2026-12-14T04:01:53+00:00",
+  "updated_at": "2026-12-14T05:02:37+00:00",
   "fetched_from": [
     "https://www.fpi.nsdl.co.in/web/Reports/Latest.aspx"
   ],
   "raw_files": [
-    "data/raw/nsdl_fpi_daily/20261214T040153-a9dc3995fd.html"
+    "data/raw/nsdl_fpi_daily/20261214T050237-6fd55991c9.html"
   ]
 }
