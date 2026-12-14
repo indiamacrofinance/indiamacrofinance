@@ -40,3 +40,19 @@ def test_aai_split_digits(raw_from):
     df = AAI.parse([raw_from("aai/TRApr2k26.pdf")])
     assert at(df, "air_passengers_international", "2026-04-01") == 5.56
     assert at(df, "air_freight_total", "2026-04-01") == 347.56
+
+
+def test_aai_report_names_and_months():
+    """Since Dec 2026 AAI's page no longer links the reports; names are tried (issue #136)."""
+    from datetime import date
+    from pipelines.sources.aai.traffic import candidate_names, months_to_try
+    # Every name AAI used in 2026 is among the candidates for its month.
+    for month, name in [("2026-01-01", "TRJan2k26_0.pdf"), ("2026-03-01", "TRMar2k26_2.pdf"),
+                        ("2026-07-01", "TRjul2k26.pdf"), ("2026-09-01", "TRSep2k_26.pdf"),
+                        ("2026-10-01", "TROct2k26.pdf"), ("2025-12-01", "TRDec2k25.pdf")]:
+        assert name in candidate_names(month)
+    assert candidate_names("2026-03-01").index("TRMar2k26_2.pdf") < candidate_names("2026-03-01").index("TRMar2k26.pdf")
+    # From the latest month held through last month, across a year end.
+    assert months_to_try("2026-10-01", date(2026, 12, 14)) == ["2026-10-01", "2026-11-01"]
+    assert months_to_try("2026-11-01", date(2027, 1, 20)) == ["2026-11-01", "2026-12-01"]
+    assert len(months_to_try(None, date(2026, 12, 14))) == 12

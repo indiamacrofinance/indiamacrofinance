@@ -22,7 +22,9 @@ release:
   lag_days: 14
 validation:
   range:
-  - -20
+  # Demonetisation (Nov 2016) took currency with the public down 20.8% y/y by 31 Mar 2017
+  # (RBI WSS); the backfill reaches that fortnight, so the floor sits below it (issue #135).
+  - -25
   - 60
   revision_alert: 1
 pages:
@@ -31,5 +33,12 @@ pages:
 original: false
 discontinued: null
 owner: ''
-verified_against: []
+verified_against:
+- url: https://rbidocs.rbi.org.in/rdocs/Wss/DOCs/6T_2804201775278A8B1C8C4970807039E197E06EE8.XLSX
+  checked_on: '2026-12-14'
+  by: claude (fix session)
+  result: WSS of 28 Apr 2017 prints currency with the public at Rs 12,637.1 bn on 31 Mar 2017 and
+    -19.6% y/y on 14 Apr 2017, matching the stored -19.6; the -20.8% for 31 Mar 2017 that failed the
+    old [-20, 60] range is the demonetisation trough, not a parser error. Sep-Oct 2017 values
+    (-10.9, -9.8) replace 2016's growth column read by the old parser (issue #134).
 notes: RBI's published year-on-year growth; a component of M3.

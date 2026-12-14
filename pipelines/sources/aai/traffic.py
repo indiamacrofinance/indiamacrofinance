@@ -1,16 +1,22 @@
 """Air traffic at Indian airports, monthly, from the Airports Authority of India.
 
-The "Traffic News" page (https://www.aai.aero/en/business-opportunities/aai-traffic-news)
-links a two-page PDF report per month ("TR<Mon>2k<yy>.pdf"; names vary). Page 1 has a
+Each month AAI uploads a two-page PDF report to
+  https://www.aai.aero/sites/default/files/traffic-news/TR<Mon>2k<yy>.pdf
+with names that vary ("TRjul2k26.pdf", "TRMar2k26_2.pdf", "TRSep2k_26.pdf"). Until Dec 2026 the
+"Traffic News" page linked them; the site is now a JavaScript app whose listing comes from a
+signed, encrypted API (issue #136), so the files are found by trying those name patterns for
+each month from the latest report held onwards. A name that does not exist answers with the
+app's HTML page (status 200), so only a PDF counts. If AAI stops uploading there, the series
+shows as overdue on the status page and needs a person (runbook). Page 1 has a
 bilingual table for the month, this year vs the same month last year:
     AIR TRAFFIC REPORT–SEPTEMBER, 2026
     Passengers (in million)
     अंतर्राष्ट्रीय International 6.10 6.37 -4.2
     घरेलू Domestic 24.00 25.61 -6.3
     Freight(in '000 ton) ... कु ल Total 372.27 332.10 12.1
-followed by the same table for April-to-date, which is skipped. Only the current calendar
-year's reports are linked, so each report's year-earlier column fills the year before.
-A month's own report wins over the year-earlier column of the next year's report.
+followed by the same table for April-to-date, which is skipped. Each report's year-earlier
+column fills the year before. A month's own report wins over the year-earlier column of the
+next year's report.
 
 Series: air_passengers_domestic, air_passengers_international (million),
 air_freight_total ('000 tonnes).
@@ -19,15 +25,35 @@ from __future__ import annotations
 
 import io
 import re
-from datetime import datetime
+from datetime import date, datetime
 
 import pandas as pd
 import pdfplumber
 
 from pipelines.core import Raw, Source
-from pipelines.core.http import fetch_raw, get
+from pipelines.core.http import fetch_raw
+from pipelines.core.store import load_series
 
 PAGE = "https://www.aai.aero/en/business-opportunities/aai-traffic-news"
+FILES = "https://www.aai.aero/sites/default/files/traffic-news/"
+OWN_NOTE = "AAI monthly report"
+
+
+def candidate_names(month: str) -> list[str]:
+    """File names AAI has used for a month's report, most recent re-upload first (Drupal adds
+    _0, _1, ... when a name is taken): 'TRMar2k26_2.pdf', 'TRjul2k26.pdf', 'TRSep2k_26.pdf'."""
+    d = date.fromisoformat(month)
+    mons = [d.strftime("%b"), d.strftime("%b").lower()] + (["Sept"] if d.month == 9 else [])
+    years = [f"2k{d.year % 100:02d}", f"2k_{d.year % 100:02d}"]
+    return [f"TR{m}{y}{s}.pdf" for s in ("_2", "_1", "_0", "") for m in mons for y in years]
+
+
+def months_to_try(latest_own: str | None, today: date) -> list[str]:
+    """The latest month with its own report (fetched again, so a run always has data and
+    picks up a re-upload) through last month."""
+    last = pd.Period(today, freq="M") - 1
+    first = pd.Period(latest_own[:7], freq="M") if latest_own else last - 11
+    return [p.strftime("%Y-%m-01") for p in pd.period_range(first, last, freq="M")]
 
 
 def report_month(text: str) -> str:
@@ -75,11 +101,22 @@ class AaiTraffic(Source):
     series_ids = ("air_passengers_domestic", "air_passengers_international", "air_freight_total")
 
     def fetch(self) -> list[Raw]:
-        page = get(PAGE).text
-        links = list(dict.fromkeys(re.findall(r"https://www\.aai\.aero/sites/default/files/traffic-news/TR[^\"']+\.pdf", page)))
-        if not links:
-            raise RuntimeError("no traffic reports linked on the AAI page")
-        return [fetch_raw(u, suffix=".pdf") for u in links]
+        held = load_series("air_passengers_domestic")
+        own = held.loc[held["note"] == OWN_NOTE, "period"]
+        months = months_to_try(own.max() if len(own) else None, date.today())
+        raws = []
+        for month in months:
+            for name in candidate_names(month):
+                try:
+                    raw = fetch_raw(FILES + name, suffix=".pdf", challenge_waits=())
+                except Exception:  # noqa: BLE001 - a missing name may 404; try the next
+                    continue
+                if raw.content.startswith(b"%PDF"):
+                    raws.append(raw)
+                    break
+        if not raws:
+            raise RuntimeError(f"no AAI traffic report found under {FILES} for {months[0][:7]} to {months[-1][:7]}")
+        return raws
 
     def parse(self, raws: list[Raw]) -> pd.DataFrame:
         rows = []
@@ -88,7 +125,7 @@ class AaiTraffic(Source):
                 rows += parse_report(pdf.pages[0].extract_text() or "")
         df = pd.DataFrame(rows).sort_values("own", ascending=False)
         df = df.drop_duplicates(["series_id", "period"], keep="first")
-        df["note"] = df["own"].map({True: "AAI monthly report", False: "AAI, year-earlier column"})
+        df["note"] = df["own"].map({True: OWN_NOTE, False: "AAI, year-earlier column"})
         return df.drop(columns="own")
 
 
