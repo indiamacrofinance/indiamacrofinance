@@ -17,15 +17,15 @@
   "last_period": "2026-10-01",
   "last_value": 2.841,
   "observations": 31,
-  "updated_at": "2026-12-14T13:06:25+00:00",
+  "updated_at": "2026-12-15T10:45:03+00:00",
   "fetched_from": [
     "https://www.rbi.org.in/Scripts/ECBUserView.aspx?Id=275",
     "https://www.rbi.org.in/Scripts/ECBUserView.aspx?Id=276",
     "https://www.rbi.org.in/Scripts/ECBUserView.aspx?Id=277"
   ],
   "raw_files": [
-    "data/raw/rbi_ecb/20261214T130620-aca7638f4d.html",
-    "data/raw/rbi_ecb/20261214T130623-3ac7160184.html",
-    "data/raw/rbi_ecb/20261214T130625-83c09501b7.html"
+    "data/raw/rbi_ecb/20261215T104458-4afd243024.html",
+    "data/raw/rbi_ecb/20261215T104500-2307465efc.html",
+    "data/raw/rbi_ecb/20261215T104503-cc5e413ba5.html"
   ]
 }
