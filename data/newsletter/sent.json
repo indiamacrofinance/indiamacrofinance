@@ -288,5 +288,11 @@
     "subject": "Rupee strengthened 0.16% to \u20b992.17 per US dollar",
     "drafted_by": "AI (claude-opus-5-5), checked",
     "rupee_as_of": "2026-12-14"
+  },
+  "2026-12-16": {
+    "id": "em_0qpcecazcp893revp5cvv0mpqv",
+    "subject": "Rupee strengthened 0.21% to \u20b991.98 per US dollar, with the usual drivers roughly cancelling out",
+    "drafted_by": "AI (claude-opus-5-5), checked",
+    "rupee_as_of": "2026-12-15"
   }
 }
