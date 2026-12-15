@@ -282,5 +282,11 @@
     "subject": "The rupee strengthened on 11 Dec 2026: what moved it",
     "drafted_by": "template (no AI)",
     "rupee_as_of": "2026-12-11"
+  },
+  "2026-12-15": {
+    "id": "em_5n9yadc2xh9nfa7wh9bsvk49sq",
+    "subject": "Rupee strengthened 0.16% to \u20b992.17 per US dollar",
+    "drafted_by": "AI (claude-opus-5-5), checked",
+    "rupee_as_of": "2026-12-14"
   }
 }
