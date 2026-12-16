@@ -17,13 +17,13 @@
   "last_period": "2026-11-01",
   "last_value": 10.2,
   "observations": 14,
-  "updated_at": "2026-12-16T13:09:13+00:00",
+  "updated_at": "2026-12-16T21:39:36+00:00",
   "fetched_from": [
     "https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/IESH07102026E75386C45E0DD4F84B3343908B8590B11.PDF",
     "https://rbidocs.rbi.org.in/rdocs/Publications/PDFs/IESHNOC2604122026E079A8F326DB4B41B34BD7C45B5B1EFA.PDF"
   ],
   "raw_files": [
-    "data/raw/rbi_iesh/20261216T130903-da4efce55e.pdf",
-    "data/raw/rbi_iesh/20261216T130911-cec035bf57.pdf"
+    "data/raw/rbi_iesh/20261216T213927-da4efce55e.pdf",
+    "data/raw/rbi_iesh/20261216T213934-cec035bf57.pdf"
   ]
 }
