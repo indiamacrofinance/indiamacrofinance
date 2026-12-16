@@ -17,11 +17,11 @@
   "last_period": "2026-12-16",
   "last_value": 3.0,
   "observations": 512,
-  "updated_at": "2026-12-15T20:45:30+00:00",
+  "updated_at": "2026-12-16T01:30:56+00:00",
   "fetched_from": [
     "https://www.rbi.org.in/"
   ],
   "raw_files": [
-    "data/raw/rbi_home_rates/20261215T204530-9ba2c4617e.html"
+    "data/raw/rbi_home_rates/20261216T013056-8fd463472d.html"
   ]
 }

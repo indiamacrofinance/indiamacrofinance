@@ -2631,4 +2631,5 @@ period,value,vintage,note
 2026-12-10,6.6739,2026-12-11,Yahoo Finance close
 2026-12-11,6.6803,2026-12-11,"Yahoo Finance, last hourly price (nearer the ECB rate)"
 2026-12-14,6.6945,2026-12-14,"Yahoo Finance, last hourly price (nearer the ECB rate)"
-2026-12-15,6.6909,2026-12-15,Yahoo Finance close
+2026-12-15,6.6909,2026-12-15,"Yahoo Finance, last hourly price (nearer the ECB rate)"
+2026-12-16,6.6909,2026-12-16,"Yahoo Finance, live quote at 07:00 IST"
