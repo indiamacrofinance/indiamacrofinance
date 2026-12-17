@@ -17,13 +17,13 @@
   "last_period": "2026-10-01",
   "last_value": 5.8457,
   "observations": 41,
-  "updated_at": "2026-12-17T13:05:30+00:00",
+  "updated_at": "2026-12-17T18:18:06+00:00",
   "fetched_from": [
     "https://rbidocs.rbi.org.in/rdocs/content/docs/SIBC30102026E.xlsx",
     "https://rbidocs.rbi.org.in/rdocs/content/docs/SIBC30112026EN.xlsx"
   ],
   "raw_files": [
-    "data/raw/rbi_sectoral_credit/20261217T130527-3ff4c10c13.xlsx",
-    "data/raw/rbi_sectoral_credit/20261217T130530-ff0cf5d8b6.xlsx"
+    "data/raw/rbi_sectoral_credit/20261217T181803-3ff4c10c13.xlsx",
+    "data/raw/rbi_sectoral_credit/20261217T181805-ff0cf5d8b6.xlsx"
   ]
 }
