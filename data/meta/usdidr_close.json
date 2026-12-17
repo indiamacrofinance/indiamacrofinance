@@ -14,10 +14,10 @@
   "licence": "show-only",
   "downloadable": false,
   "first_period": "2016-11-02",
-  "last_period": "2026-12-16",
-  "last_value": 18400.9004,
-  "observations": 2633,
-  "updated_at": "2026-12-17T01:31:58+00:00",
+  "last_period": "2026-12-17",
+  "last_value": 18440.0,
+  "observations": 2634,
+  "updated_at": "2026-12-17T04:03:12+00:00",
   "fetched_from": [
     "yfinance:BZ=F?period=1mo",
     "yfinance:CNY=X?period=1mo",
@@ -33,17 +33,17 @@
     "yfinance:^VIX?period=1mo"
   ],
   "raw_files": [
-    "data/raw/yahoo_markets/20261217T013112-5e3e8d803a.json",
-    "data/raw/yahoo_markets/20261217T013112-e1738ecf1d.json",
-    "data/raw/yahoo_markets/20261217T013112-a71b4e3175.json",
-    "data/raw/yahoo_markets/20261217T013112-c208a1f30e.json",
-    "data/raw/yahoo_markets/20261217T013112-6d432e496a.json",
-    "data/raw/yahoo_markets/20261217T013136-580adf48c7.json",
-    "data/raw/yahoo_markets/20261217T013145-863a606d6c.json",
-    "data/raw/yahoo_markets/20261217T013152-1e3525674c.json",
-    "data/raw/yahoo_markets/20261217T013158-fe93aad56c.json",
-    "data/raw/yahoo_markets/20261217T013158-13d2da9ec7.json",
-    "data/raw/yahoo_markets/20261217T013158-07707ac727.json",
-    "data/raw/yahoo_markets/20261217T013158-4524bcf536.json"
+    "data/raw/yahoo_markets/20261217T040100-6bb3ad0c16.json",
+    "data/raw/yahoo_markets/20261217T040100-85516c0d40.json",
+    "data/raw/yahoo_markets/20261217T040100-e728f1ccf6.json",
+    "data/raw/yahoo_markets/20261217T040100-7e6f59535b.json",
+    "data/raw/yahoo_markets/20261217T040101-c20debd896.json",
+    "data/raw/yahoo_markets/20261217T040159-ea9db17a61.json",
+    "data/raw/yahoo_markets/20261217T040303-fb12a78aca.json",
+    "data/raw/yahoo_markets/20261217T040307-b66d78845f.json",
+    "data/raw/yahoo_markets/20261217T040311-33b1d54e71.json",
+    "data/raw/yahoo_markets/20261217T040311-9be3ae0a76.json",
+    "data/raw/yahoo_markets/20261217T040311-07707ac727.json",
+    "data/raw/yahoo_markets/20261217T040311-4524bcf536.json"
   ]
 }
