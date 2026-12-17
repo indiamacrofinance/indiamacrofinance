@@ -17,7 +17,7 @@
   "last_period": "2025-01-01",
   "last_value": 107.9831,
   "observations": 66,
-  "updated_at": "2026-12-17T14:04:35+00:00",
+  "updated_at": "2026-12-17T18:56:26+00:00",
   "fetched_from": [
     "https://api.worldbank.org/v2/country/IND/indicator/SP.POP.0014.TO?format=json&per_page=200",
     "https://api.worldbank.org/v2/country/IND/indicator/SP.POP.1564.TO?format=json&per_page=200",
@@ -25,9 +25,9 @@
     "https://api.worldbank.org/v2/country/IND/indicator/SP.POP.TOTL?format=json&per_page=200"
   ],
   "raw_files": [
-    "data/raw/worldbank_population/20261217T140432-233cb69b35.json",
-    "data/raw/worldbank_population/20261217T140433-19d1a57750.json",
-    "data/raw/worldbank_population/20261217T140434-cc33d2ee80.json",
-    "data/raw/worldbank_population/20261217T140435-13c2fa6410.json"
+    "data/raw/worldbank_population/20261217T185550-233cb69b35.json",
+    "data/raw/worldbank_population/20261217T185551-391a4eee38.json",
+    "data/raw/worldbank_population/20261217T185552-d4abe8fa55.json",
+    "data/raw/worldbank_population/20261217T185625-b2fbdb39fb.json"
   ]
 }
