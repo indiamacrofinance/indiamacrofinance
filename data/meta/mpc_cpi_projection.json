@@ -14,14 +14,16 @@
   "licence": "unverified",
   "downloadable": false,
   "first_period": "2021-08-01",
-  "last_period": "2026-10-01",
-  "last_value": 5.2,
-  "observations": 25,
-  "updated_at": "2026-12-17T18:21:07+00:00",
+  "last_period": "2026-12-01",
+  "last_value": 5.3,
+  "observations": 26,
+  "updated_at": "2026-12-18T13:14:21+00:00",
   "fetched_from": [
-    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63839"
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63839",
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64220"
   ],
   "raw_files": [
-    "data/raw/rbi_mpc_decisions/20261217T182107-0b2926d4e2.html"
+    "data/raw/rbi_mpc_decisions/20261218T131419-e79aa3272f.html",
+    "data/raw/rbi_mpc_decisions/20261218T131421-7ff3ca7460.html"
   ]
 }
