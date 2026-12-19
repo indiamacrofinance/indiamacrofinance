@@ -17,11 +17,11 @@
   "last_period": "2026-11-01",
   "last_value": 116.0,
   "observations": 44,
-  "updated_at": "2026-12-19T07:32:16+00:00",
+  "updated_at": "2026-12-19T13:30:31+00:00",
   "fetched_from": [
     "https://eaindustry.nic.in/indx_download_2223/wpi_monthly_index_202612.xlsx"
   ],
   "raw_files": [
-    "data/raw/oea_wpi/20261219T073216-afe2fd14b4.xlsx"
+    "data/raw/oea_wpi/20261219T133031-afe2fd14b4.xlsx"
   ]
 }
