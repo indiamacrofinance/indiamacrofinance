@@ -312,5 +312,11 @@
     "subject": "Rupee weakened 0.01% to \u20b992.30 per US dollar; December FPI buying is still positive but much smaller",
     "drafted_by": "AI (claude-opus-5-5), checked",
     "rupee_as_of": "2026-12-18"
+  },
+  "2026-12-20": {
+    "id": "em_42az4drj3m9shrwdm4pp4pmpsk",
+    "subject": "Rupee at \u20b992.30 per US dollar, strengthened 1.07% over the month",
+    "drafted_by": "AI (claude-opus-5-5), checked",
+    "rupee_as_of": "2026-12-18"
   }
 }
