@@ -318,5 +318,11 @@
     "subject": "Rupee at \u20b992.30 per US dollar, strengthened 1.07% over the month",
     "drafted_by": "AI (claude-opus-5-5), checked",
     "rupee_as_of": "2026-12-18"
+  },
+  "2026-12-21": {
+    "id": "em_7b9q03qgfq9enrgmrhh8063aah",
+    "subject": "Rupee strengthened 0.02% on the week, at \u20b992.30 per US dollar",
+    "drafted_by": "AI (claude-opus-5-5), checked",
+    "rupee_as_of": "2026-12-18"
   }
 }
