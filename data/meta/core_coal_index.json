@@ -14,14 +14,14 @@
   "licence": "GODL",
   "downloadable": true,
   "first_period": "2023-04-01",
-  "last_period": "2026-10-01",
-  "last_value": 128.1,
-  "observations": 43,
-  "updated_at": "2026-12-20T13:40:25+00:00",
+  "last_period": "2026-11-01",
+  "last_value": 130.9,
+  "observations": 44,
+  "updated_at": "2026-12-21T14:02:04+00:00",
   "fetched_from": [
-    "https://eaindustry.nic.in/eight_core_infra/Core_Industries_2022_23_20261120.xlsx"
+    "https://eaindustry.nic.in/eight_core_infra/Core_Industries_2022_23_20261221.xlsx"
   ],
   "raw_files": [
-    "data/raw/oea_core_industries/20261220T134025-e88e30b43b.xlsx"
+    "data/raw/oea_core_industries/20261221T140204-73840a78d7.xlsx"
   ]
 }
