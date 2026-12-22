@@ -17,7 +17,7 @@
   "last_period": "2026-07-01",
   "last_value": 15.653,
   "observations": 54,
-  "updated_at": "2026-12-22T13:05:53+00:00",
+  "updated_at": "2026-12-22T19:54:33+00:00",
   "fetched_from": [
     "https://rbidocs.rbi.org.in/rdocs/Publications/DOCs/195T_HBIE310720267C502CDA0EB74E848B3723F55968004A.XLSX",
     "https://rbidocs.rbi.org.in/rdocs/Publications/DOCs/197T_HBIE3107202602251BCC4CCF42298769F21195413D8C.XLSX",
@@ -27,11 +27,11 @@
     "https://rbidocs.rbi.org.in/rdocs/content/docs/BOPS01122026_2.xlsx"
   ],
   "raw_files": [
-    "data/raw/rbi_bop_quarterly/20261222T130530-b418229dde.xlsx",
-    "data/raw/rbi_bop_quarterly/20261222T130532-f000fb77d9.xlsx",
-    "data/raw/rbi_bop_quarterly/20261222T130544-5dd8760922.xlsx",
-    "data/raw/rbi_bop_quarterly/20261222T130547-277c0d7c24.xlsx",
-    "data/raw/rbi_bop_quarterly/20261222T130551-243b4994ba.xlsx",
-    "data/raw/rbi_bop_quarterly/20261222T130553-81343249ef.xlsx"
+    "data/raw/rbi_bop_quarterly/20261222T195414-b418229dde.xlsx",
+    "data/raw/rbi_bop_quarterly/20261222T195416-f000fb77d9.xlsx",
+    "data/raw/rbi_bop_quarterly/20261222T195424-5dd8760922.xlsx",
+    "data/raw/rbi_bop_quarterly/20261222T195426-277c0d7c24.xlsx",
+    "data/raw/rbi_bop_quarterly/20261222T195430-243b4994ba.xlsx",
+    "data/raw/rbi_bop_quarterly/20261222T195432-81343249ef.xlsx"
   ]
 }
