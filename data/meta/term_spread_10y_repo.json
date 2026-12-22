@@ -17,7 +17,7 @@
   "last_period": "2026-12-15",
   "last_value": 1.18,
   "observations": 473,
-  "updated_at": "2026-12-22T07:51:41+00:00",
+  "updated_at": "2026-12-22T08:02:54+00:00",
   "fetched_from": [
     "derived: derived_term_spread"
   ],
