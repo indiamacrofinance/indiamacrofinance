@@ -324,5 +324,11 @@
     "subject": "Rupee strengthened 0.02% on the week, at \u20b992.30 per US dollar",
     "drafted_by": "AI (claude-opus-5-5), checked",
     "rupee_as_of": "2026-12-18"
+  },
+  "2026-12-22": {
+    "id": "em_53pvhxgzkp89m9y94kphpn2r91",
+    "subject": "Rupee weakened 0.07% to \u20b992.36; foreign buying slows in December 2026",
+    "drafted_by": "AI (claude-opus-5-5), checked",
+    "rupee_as_of": "2026-12-21"
   }
 }
