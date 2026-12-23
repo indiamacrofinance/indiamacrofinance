@@ -14,14 +14,14 @@
   "licence": "unverified",
   "downloadable": false,
   "first_period": "2026-10-27",
-  "last_period": "2026-12-21",
-  "last_value": 7.2566,
-  "observations": 35,
-  "updated_at": "2026-12-23T04:00:58+00:00",
+  "last_period": "2026-12-22",
+  "last_value": 7.2825,
+  "observations": 36,
+  "updated_at": "2026-12-23T05:01:05+00:00",
   "fetched_from": [
     "https://www.rbi.org.in/"
   ],
   "raw_files": [
-    "data/raw/rbi_home_rates/20261223T040058-5ec85c03f6.html"
+    "data/raw/rbi_home_rates/20261223T050105-485d66be41.html"
   ]
 }
