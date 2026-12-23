@@ -14,10 +14,10 @@
   "licence": "show-only",
   "downloadable": false,
   "first_period": "2025-10-23",
-  "last_period": "2026-12-22",
-  "last_value": 8699.88,
-  "observations": 294,
-  "updated_at": "2026-12-23T12:04:17+00:00",
+  "last_period": "2026-12-23",
+  "last_value": 8228.69,
+  "observations": 295,
+  "updated_at": "2026-12-23T18:34:20+00:00",
   "fetched_from": [
     "derived: derived_brent_inr"
   ],
