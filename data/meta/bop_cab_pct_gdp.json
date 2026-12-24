@@ -17,7 +17,7 @@
   "last_period": "2026-07-01",
   "last_value": -2.0,
   "observations": 10,
-  "updated_at": "2026-12-23T13:05:53+00:00",
+  "updated_at": "2026-12-24T13:09:15+00:00",
   "fetched_from": [
     "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63493",
     "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63596",
@@ -27,11 +27,11 @@
     "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64172"
   ],
   "raw_files": [
-    "data/raw/rbi_bop/20261223T130538-d8b8b08a09.html",
-    "data/raw/rbi_bop/20261223T130541-19427b635d.html",
-    "data/raw/rbi_bop/20261223T130544-2239da92c6.html",
-    "data/raw/rbi_bop/20261223T130546-3d9ba73d03.html",
-    "data/raw/rbi_bop/20261223T130549-2d984cf1d4.html",
-    "data/raw/rbi_bop/20261223T130553-e940293d66.html"
+    "data/raw/rbi_bop/20261224T130902-d32aab9223.html",
+    "data/raw/rbi_bop/20261224T130904-a12c69130e.html",
+    "data/raw/rbi_bop/20261224T130908-d4b07668bc.html",
+    "data/raw/rbi_bop/20261224T130910-9e1d91373b.html",
+    "data/raw/rbi_bop/20261224T130913-4c88042a86.html",
+    "data/raw/rbi_bop/20261224T130915-f21be7dbee.html"
   ]
 }
