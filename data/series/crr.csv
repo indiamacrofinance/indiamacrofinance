@@ -1,4 +1,5 @@
 period,value,vintage,note
+2016-04-08,4.0,2026-12-25,RBI WSS
 2016-04-15,4.0,2026-12-05,RBI WSS
 2016-04-22,4.0,2026-11-19,RBI WSS
 2016-06-17,4.0,2026-11-19,RBI WSS
@@ -512,7 +513,7 @@ period,value,vintage,note
 2026-12-15,3.0,2026-12-14,snapshot of RBI's home page at 17:31 IST
 2026-12-16,3.0,2026-12-15,snapshot of RBI's home page at 20:30 IST
 2026-12-17,3.0,2026-12-17,snapshot of RBI's home page at 22:32 IST
-2026-12-18,3.0,2026-12-18,snapshot of RBI's home page at 22:05 IST
+2026-12-18,3.0,2026-12-18,RBI WSS
 2026-12-19,3.0,2026-12-19,snapshot of RBI's home page at 12:17 IST
 2026-12-21,3.0,2026-12-21,snapshot of RBI's home page at 17:31 IST
 2026-12-22,3.0,2026-12-21,snapshot of RBI's home page at 23:21 IST
