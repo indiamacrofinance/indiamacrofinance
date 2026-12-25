@@ -342,5 +342,11 @@
     "subject": "Rupee weakened 0.06% to \u20b992.83",
     "drafted_by": "AI (claude-opus-5-5), checked",
     "rupee_as_of": "2026-12-23"
+  },
+  "2026-12-25": {
+    "id": "em_03kbgw7vpj80erdzk9akdfm4gt",
+    "subject": "Rupee slips to \u20b992.85 as falling shares outweigh cheaper oil",
+    "drafted_by": "AI (claude-opus-5-5), checked",
+    "rupee_as_of": "2026-12-24"
   }
 }
