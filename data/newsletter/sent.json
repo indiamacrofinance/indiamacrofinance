@@ -354,5 +354,11 @@
     "subject": "Rupee weakened 0.61% over the week; no new session since the last email",
     "drafted_by": "AI (claude-opus-5-5), checked",
     "rupee_as_of": "2026-12-24"
+  },
+  "2026-12-27": {
+    "id": "em_2n90hgbn589bgasj2at07nc6eg",
+    "subject": "Rupee weakened 0.61% on the week to \u20b992.85 per US dollar",
+    "drafted_by": "AI (claude-opus-5-5), checked",
+    "rupee_as_of": "2026-12-24"
   }
 }
