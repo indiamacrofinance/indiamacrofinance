@@ -17,11 +17,11 @@
   "last_period": "2026-10-01",
   "last_value": 398.14,
   "observations": 20,
-  "updated_at": "2026-12-26T18:42:17+00:00",
+  "updated_at": "2026-12-27T07:34:00+00:00",
   "fetched_from": [
     "https://www.aai.aero/sites/default/files/traffic-news/TROct2k26.pdf"
   ],
   "raw_files": [
-    "data/raw/aai_traffic/20261226T184133-6bf84cab69.pdf"
+    "data/raw/aai_traffic/20261227T073312-6bf84cab69.pdf"
   ]
 }
