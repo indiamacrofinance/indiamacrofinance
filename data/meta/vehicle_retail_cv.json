@@ -17,7 +17,7 @@
   "last_period": "2026-11-01",
   "last_value": 99.769,
   "observations": 33,
-  "updated_at": "2026-12-27T07:32:30+00:00",
+  "updated_at": "2026-12-27T14:45:35+00:00",
   "fetched_from": [
     "https://fada.in/images/press-release/16a26372eac5e2FADA%20Releases%20May%202026%20Vehicle%20Retail%20Data.pdf",
     "https://fada.in/images/press-release/16a74145d12b0dFADA%20Releases%20June%202026%20Vehicle%20Retail%20Data.pdf",
@@ -29,13 +29,13 @@
     "https://fada.in/images/press-release/16b1629a8e2526FADA%20Releases%20November%202026%20Vehicle%20Retail%20Data.pdf"
   ],
   "raw_files": [
-    "data/raw/fada_retail/20261227T073214-d186f68ee3.pdf",
-    "data/raw/fada_retail/20261227T073215-9c165f163a.pdf",
-    "data/raw/fada_retail/20261227T073216-bea04404ba.pdf",
-    "data/raw/fada_retail/20261227T073218-4ec6c5ea5c.pdf",
-    "data/raw/fada_retail/20261227T073219-fa6d705302.pdf",
-    "data/raw/fada_retail/20261227T073220-c4c68eb5a2.pdf",
-    "data/raw/fada_retail/20261227T073221-6f50adbb1c.pdf",
-    "data/raw/fada_retail/20261227T073222-d30c756851.pdf"
+    "data/raw/fada_retail/20261227T144520-d186f68ee3.pdf",
+    "data/raw/fada_retail/20261227T144521-9c165f163a.pdf",
+    "data/raw/fada_retail/20261227T144522-bea04404ba.pdf",
+    "data/raw/fada_retail/20261227T144523-4ec6c5ea5c.pdf",
+    "data/raw/fada_retail/20261227T144524-fa6d705302.pdf",
+    "data/raw/fada_retail/20261227T144526-c4c68eb5a2.pdf",
+    "data/raw/fada_retail/20261227T144527-6f50adbb1c.pdf",
+    "data/raw/fada_retail/20261227T144528-d30c756851.pdf"
   ]
 }
