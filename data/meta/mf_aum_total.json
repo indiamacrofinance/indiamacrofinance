@@ -17,15 +17,15 @@
   "last_period": "2026-11-01",
   "last_value": 88.8884,
   "observations": 92,
-  "updated_at": "2026-12-28T07:34:15+00:00",
+  "updated_at": "2026-12-28T14:04:45+00:00",
   "fetched_from": [
     "https://portal.amfiindia.com/spages/amnov2026repo.xls",
     "https://portal.amfiindia.com/spages/amoct2026repo.xls",
     "https://portal.amfiindia.com/spages/amsep2026repo.xls"
   ],
   "raw_files": [
-    "data/raw/amfi_monthly/20261228T073410-b9949f2331.xls",
-    "data/raw/amfi_monthly/20261228T073413-de3efc47d8.xls",
-    "data/raw/amfi_monthly/20261228T073415-b1daaaf1a8.xls"
+    "data/raw/amfi_monthly/20261228T140440-b9949f2331.xls",
+    "data/raw/amfi_monthly/20261228T140443-de3efc47d8.xls",
+    "data/raw/amfi_monthly/20261228T140445-b1daaaf1a8.xls"
   ]
 }
