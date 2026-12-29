@@ -17,7 +17,7 @@
   "last_period": "2026-06-01",
   "last_value": 94.9695,
   "observations": 412,
-  "updated_at": "2026-12-28T23:17:54+00:00",
+  "updated_at": "2026-12-29T13:07:04+00:00",
   "fetched_from": [
     "https://rbidocs.rbi.org.in/rdocs/Publications/DOCs/205T_HBIE31072026B40F14BA1C1C40C9B8FDC62949CCB66B.XLSX",
     "https://rbidocs.rbi.org.in/rdocs/Publications/DOCs/211T_HBIE31072026CBBC73E404194616A0796989B0C2CD45.XLSX",
@@ -26,10 +26,10 @@
     "https://www.rbi.org.in/Scripts/BS_ViewBulletin.aspx?Id=24594"
   ],
   "raw_files": [
-    "data/raw/rbi_fx_operations/20261228T231741-46e6ea1410.xlsx",
-    "data/raw/rbi_fx_operations/20261228T231743-7b5bce2c17.xlsx",
-    "data/raw/rbi_fx_operations/20261228T231748-24401ef4d1.html",
-    "data/raw/rbi_fx_operations/20261228T231751-0b0d597ed4.html",
-    "data/raw/rbi_fx_operations/20261228T231753-daacd04ece.html"
+    "data/raw/rbi_fx_operations/20261229T130647-46e6ea1410.xlsx",
+    "data/raw/rbi_fx_operations/20261229T130649-7b5bce2c17.xlsx",
+    "data/raw/rbi_fx_operations/20261229T130658-823861500c.html",
+    "data/raw/rbi_fx_operations/20261229T130701-7e0640c1c3.html",
+    "data/raw/rbi_fx_operations/20261229T130703-b86dbe82c1.html"
   ]
 }
