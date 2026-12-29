@@ -15,15 +15,15 @@
   "downloadable": false,
   "first_period": "2015-01-01",
   "last_period": "2026-12-01",
-  "last_value": 30616.0,
+  "last_value": 32887.0,
   "observations": 144,
-  "updated_at": "2026-12-29T10:01:17+00:00",
+  "updated_at": "2026-12-29T11:01:18+00:00",
   "fetched_from": [
     "https://www.fpi.nsdl.co.in/web/Reports/Yearwise.aspx?RptType=6&year=2025",
     "https://www.fpi.nsdl.co.in/web/Reports/Yearwise.aspx?RptType=6&year=2026"
   ],
   "raw_files": [
-    "data/raw/nsdl_fpi/20261229T100117-3085a6e903.html",
-    "data/raw/nsdl_fpi/20261229T100117-4a8d26e0df.html"
+    "data/raw/nsdl_fpi/20261229T110118-31e2668720.html",
+    "data/raw/nsdl_fpi/20261229T110118-e6a4350878.html"
   ]
 }
