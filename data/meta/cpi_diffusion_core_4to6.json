@@ -17,7 +17,7 @@
   "last_period": "2026-11-01",
   "last_value": 20.02,
   "observations": 11,
-  "updated_at": "2026-12-29T14:40:09+00:00",
+  "updated_at": "2026-12-29T19:06:52+00:00",
   "fetched_from": [
     "derived: derived_cpi_underlying"
   ],
