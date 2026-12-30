@@ -17,11 +17,11 @@
   "last_period": "2026-04-01",
   "last_value": 20.8,
   "observations": 7,
-  "updated_at": "2026-12-30T13:06:57+00:00",
+  "updated_at": "2026-12-30T20:26:51+00:00",
   "fetched_from": [
     "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63700"
   ],
   "raw_files": [
-    "data/raw/rbi_external_debt/20261230T130657-3218f5271e.html"
+    "data/raw/rbi_external_debt/20261230T202651-440f94221f.html"
   ]
 }
