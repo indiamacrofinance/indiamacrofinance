@@ -17,11 +17,11 @@
   "last_period": "2026-12-30",
   "last_value": 93.6496,
   "observations": 288,
-  "updated_at": "2026-12-30T12:01:03+00:00",
+  "updated_at": "2026-12-30T13:09:16+00:00",
   "fetched_from": [
-    "https://www.rbi.org.in/"
+    "https://www.fbil.org.in/wasdm/refrates/fetchcommongraph/12M"
   ],
   "raw_files": [
-    "data/raw/rbi_home_rates/20261230T120103-d29978692d.html"
+    "data/raw/fbil_refrates/20261230T130916-5cfde0ecac.json"
   ]
 }
