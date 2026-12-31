@@ -14,16 +14,18 @@
   "licence": "unverified",
   "downloadable": false,
   "first_period": "2023-06-01",
-  "last_period": "2026-10-01",
-  "last_value": 28.2462,
-  "observations": 41,
-  "updated_at": "2026-12-30T20:25:39+00:00",
+  "last_period": "2026-11-01",
+  "last_value": 28.5149,
+  "observations": 42,
+  "updated_at": "2026-12-31T13:06:04+00:00",
   "fetched_from": [
     "https://rbidocs.rbi.org.in/rdocs/content/docs/SIBC30102026E.xlsx",
-    "https://rbidocs.rbi.org.in/rdocs/content/docs/SIBC30112026EN.xlsx"
+    "https://rbidocs.rbi.org.in/rdocs/content/docs/SIBC30112026EN.xlsx",
+    "https://rbidocs.rbi.org.in/rdocs/content/docs/SIBC31122026EN.xlsx"
   ],
   "raw_files": [
-    "data/raw/rbi_sectoral_credit/20261230T202537-3ff4c10c13.xlsx",
-    "data/raw/rbi_sectoral_credit/20261230T202539-ff0cf5d8b6.xlsx"
+    "data/raw/rbi_sectoral_credit/20261231T130558-3ff4c10c13.xlsx",
+    "data/raw/rbi_sectoral_credit/20261231T130601-ff0cf5d8b6.xlsx",
+    "data/raw/rbi_sectoral_credit/20261231T130604-cbf00dc18e.xlsx"
   ]
 }
