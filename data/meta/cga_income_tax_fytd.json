@@ -14,14 +14,14 @@
   "licence": "GODL",
   "downloadable": true,
   "first_period": "2015-04-01",
-  "last_period": "2026-10-01",
-  "last_value": 7.0421,
-  "observations": 139,
-  "updated_at": "2026-12-31T07:32:01+00:00",
+  "last_period": "2026-11-01",
+  "last_value": 7.8624,
+  "observations": 140,
+  "updated_at": "2026-12-31T14:02:11+00:00",
   "fetched_from": [
-    "https://cga.nic.in/writereaddata/MonthAccount/102026/DTL32627.HTM"
+    "https://cga.nic.in/writereaddata/MonthAccount/112026/DTL32627.HTM"
   ],
   "raw_files": [
-    "data/raw/cga_tax_heads/20261231T073201-ddb24afefa.htm"
+    "data/raw/cga_tax_heads/20261231T140211-dcddbba42c.htm"
   ]
 }

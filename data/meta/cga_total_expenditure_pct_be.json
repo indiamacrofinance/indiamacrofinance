@@ -14,16 +14,18 @@
   "licence": "GODL",
   "downloadable": true,
   "first_period": "2024-04-01",
-  "last_period": "2026-10-01",
-  "last_value": 54.3,
-  "observations": 31,
-  "updated_at": "2026-12-31T07:31:48+00:00",
+  "last_period": "2026-11-01",
+  "last_value": 59.9,
+  "observations": 32,
+  "updated_at": "2026-12-31T14:02:03+00:00",
   "fetched_from": [
     "https://cga.nic.in/writereaddata/MonthAccount/102026/DATA2627.htm",
+    "https://cga.nic.in/writereaddata/MonthAccount/112026/DATA2627.htm",
     "https://cga.nic.in/writereaddata/MonthAccount/92026/DATA2627.htm"
   ],
   "raw_files": [
-    "data/raw/cga_monthly_accounts/20261231T073136-107637441b.htm",
-    "data/raw/cga_monthly_accounts/20261231T073138-cb714576f4.htm"
+    "data/raw/cga_monthly_accounts/20261231T140152-107637441b.htm",
+    "data/raw/cga_monthly_accounts/20261231T140155-cb714576f4.htm",
+    "data/raw/cga_monthly_accounts/20261231T140158-68606c8e2a.htm"
   ]
 }
