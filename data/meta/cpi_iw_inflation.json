@@ -14,14 +14,14 @@
   "licence": "GODL",
   "downloadable": true,
   "first_period": "2025-08-01",
-  "last_period": "2026-10-01",
-  "last_value": 6.09,
-  "observations": 6,
-  "updated_at": "2026-12-31T11:38:19+00:00",
+  "last_period": "2026-11-01",
+  "last_value": 6.28,
+  "observations": 8,
+  "updated_at": "2026-12-31T14:38:27+00:00",
   "fetched_from": [
-    "https://labourbureau.gov.in/lb-web-api/api/v1/public/media/13bc4c99-0947-4252-bbe1-4b90c77cf4ff"
+    "https://labourbureau.gov.in/lb-web-api/api/v1/public/media/7d61ab9e-3248-46cf-a905-cea02ab4f902"
   ],
   "raw_files": [
-    "data/raw/labourbureau_cpi_iw/20261231T113819-20d3b6becf.pdf"
+    "data/raw/labourbureau_cpi_iw/20261231T143827-b4e7726a17.pdf"
   ]
 }
