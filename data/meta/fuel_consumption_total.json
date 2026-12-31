@@ -17,13 +17,13 @@
   "last_period": "2026-11-01",
   "last_value": 19752.0,
   "observations": 44,
-  "updated_at": "2026-12-31T15:38:12+00:00",
+  "updated_at": "2026-12-31T20:49:21+00:00",
   "fetched_from": [
     "https://ppac.gov.in/AjaxController/getConsumptionPetroleumProductsData?financialYear=2025-2026",
     "https://ppac.gov.in/AjaxController/getConsumptionPetroleumProductsData?financialYear=2026-2027"
   ],
   "raw_files": [
-    "data/raw/ppac_consumption/20261231T153812-433fd55c6b.json",
-    "data/raw/ppac_consumption/20261231T153812-7a18aef1c8.json"
+    "data/raw/ppac_consumption/20261231T204921-433fd55c6b.json",
+    "data/raw/ppac_consumption/20261231T204921-7a18aef1c8.json"
   ]
 }
