@@ -14,16 +14,16 @@
   "licence": "unverified",
   "downloadable": false,
   "first_period": "2015-01-01",
-  "last_period": "2026-12-01",
-  "last_value": 37589.0,
-  "observations": 144,
-  "updated_at": "2026-12-31T19:24:50+00:00",
+  "last_period": "2027-01-01",
+  "last_value": 720.0,
+  "observations": 145,
+  "updated_at": "2027-01-01T10:01:23+00:00",
   "fetched_from": [
-    "https://www.fpi.nsdl.co.in/web/Reports/Yearwise.aspx?RptType=6&year=2025",
-    "https://www.fpi.nsdl.co.in/web/Reports/Yearwise.aspx?RptType=6&year=2026"
+    "https://www.fpi.nsdl.co.in/web/Reports/Yearwise.aspx?RptType=6&year=2026",
+    "https://www.fpi.nsdl.co.in/web/Reports/Yearwise.aspx?RptType=6&year=2027"
   ],
   "raw_files": [
-    "data/raw/nsdl_fpi/20261231T192450-d291d38155.html",
-    "data/raw/nsdl_fpi/20261231T192450-2c26244bbf.html"
+    "data/raw/nsdl_fpi/20270101T100123-126d7c23ff.html",
+    "data/raw/nsdl_fpi/20270101T100123-ebf662cb5b.html"
   ]
 }
