@@ -17,11 +17,11 @@
   "last_period": "2026-12-31",
   "last_value": 93.7658,
   "observations": 289,
-  "updated_at": "2027-01-01T13:01:55+00:00",
+  "updated_at": "2027-01-01T20:42:30+00:00",
   "fetched_from": [
     "https://www.fbil.org.in/wasdm/refrates/fetchcommongraph/12M"
   ],
   "raw_files": [
-    "data/raw/fbil_refrates/20270101T130155-e49919a34d.json"
+    "data/raw/fbil_refrates/20270101T204230-e49919a34d.json"
   ]
 }
