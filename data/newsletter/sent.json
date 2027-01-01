@@ -384,5 +384,11 @@
     "subject": "Rupee weakened 0.12% to \u20b993.67 per US dollar as Indian shares slipped",
     "drafted_by": "AI (claude-opus-5-5), checked",
     "rupee_as_of": "2026-12-30"
+  },
+  "2027-01-01": {
+    "id": "em_4z24v1rsns8cxahq8ryzpwtfvh",
+    "subject": "Rupee strengthened 0.10% to \u20b993.58 per US dollar, but weaker over the week and month",
+    "drafted_by": "AI (claude-opus-5-5), checked",
+    "rupee_as_of": "2026-12-31"
   }
 }
