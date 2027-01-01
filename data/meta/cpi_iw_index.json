@@ -17,11 +17,11 @@
   "last_period": "2026-11-01",
   "last_value": 157.5,
   "observations": 5,
-  "updated_at": "2027-01-01T19:04:34+00:00",
+  "updated_at": "2027-01-01T21:32:40+00:00",
   "fetched_from": [
     "https://labourbureau.gov.in/lb-web-api/api/v1/public/media/7d61ab9e-3248-46cf-a905-cea02ab4f902"
   ],
   "raw_files": [
-    "data/raw/labourbureau_cpi_iw/20270101T190434-b4e7726a17.pdf"
+    "data/raw/labourbureau_cpi_iw/20270101T213240-b4e7726a17.pdf"
   ]
 }
