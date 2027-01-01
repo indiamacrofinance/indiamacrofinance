@@ -17,11 +17,11 @@
   "last_period": "2026-11-01",
   "last_value": 2.0146,
   "observations": 140,
-  "updated_at": "2026-12-31T20:49:08+00:00",
+  "updated_at": "2027-01-01T07:31:56+00:00",
   "fetched_from": [
     "https://cga.nic.in/writereaddata/MonthAccount/112026/DTL32627.HTM"
   ],
   "raw_files": [
-    "data/raw/cga_tax_heads/20261231T204908-dcddbba42c.htm"
+    "data/raw/cga_tax_heads/20270101T073156-dcddbba42c.htm"
   ]
 }
