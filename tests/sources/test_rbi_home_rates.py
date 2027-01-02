@@ -28,3 +28,21 @@ def test_same_day_rows_are_snapshots_and_raise_no_alert(raw_from):
     assert "snapshot" not in df.loc["usdinr_ref", "note"]        # dated by the page itself
     old = pd.DataFrame({"period": ["2026-12-04"], "value": [5.5], "note": [df.loc["repo_rate", "note"]]})
     assert revisions(old, pd.DataFrame({"period": ["2026-12-04"], "value": [6.0]}), 0.1).empty
+
+
+def test_parse_rebuilt_home_page(raw_from):
+    # Saved 2027-01-02. The rebuilt page renders the rates panel client-side;
+    # the values and dates are in the embedded <script id="ng-state"> JSON.
+    df = SOURCE.parse([raw_from("rbi/home_rates/2027-01-02.html")]).set_index("series_id")
+    assert df.loc["repo_rate", "value"] == 6.00 and df.loc["repo_rate", "period"] == "2026-10-28"
+    assert df.loc["sdf_rate", "value"] == 5.75   # label is now "Standing Deposit Facility (SDF) Rate"
+    assert df.loc["msf_rate", "value"] == 6.25   # label is now "Marginal Standing Facility (MSF) Rate"
+    assert df.loc["crr", "value"] == 3.00 and df.loc["slr", "value"] == 18.00
+    assert df.loc["usdinr_ref", "value"] == 93.6409 and df.loc["usdinr_ref", "period"] == "2027-01-01"
+    assert df.loc["gsec_10y_yield", "value"] == 7.2699
+    assert df.loc["gsec_10y_yield", "period"] == "2027-01-01"
+    assert "6.94% GS 2036" in df.loc["gsec_10y_yield", "note"]
+    assert df.loc["tbill_91d", "value"] == 6.1077
+    assert df.loc["sensex_close", "value"] == 82965.33 and df.loc["sensex_close", "period"] == "2027-01-01"
+    assert df.loc["nifty50_close", "value"] == 25526.00
+    assert len(df) == len(SOURCE.series_ids)
