@@ -17,7 +17,7 @@
   "last_period": "2026-11-01",
   "last_value": -0.67,
   "observations": 128,
-  "updated_at": "2027-01-01T20:42:35+00:00",
+  "updated_at": "2027-01-02T13:09:23+00:00",
   "fetched_from": [
     "derived: derived_real_rate"
   ],
